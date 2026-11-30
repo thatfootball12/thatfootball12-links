@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- analytics:start -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+</script>
+<!-- Google tag (gtag.js) with Consent Mode v2: everything denied by default, analytics_storage granted only after Accept. See add_analytics.py. -->
+<script>
+(function () {
+  var ID = 'G-E3HV1TFPEN', KEY = 'tf12_consent', VERSION = 3, MAX_AGE = 365 * 864e5;
+  var PRIVACY = '../../privacy/', LABELS = { granted: 'Accepted', denied: 'Declined' };
+  var bar = null;
+  function stored() {
+    try {
+      var c = JSON.parse(localStorage.getItem(KEY));
+      if (c && c.v === VERSION && Date.now() - c.ts < MAX_AGE && LABELS[c.choice]) return c.choice;
+    } catch (e) {}
+    return null;
+  }
+  function store(choice) {
+    try { localStorage.setItem(KEY, JSON.stringify({ v: VERSION, choice: choice, ts: Date.now() })); } catch (e) {}
+  }
+  // Consent Mode v2: every signal starts denied, then a stored Accept
+  // grants analytics_storage (only) before config sends the page_view.
+  // gtag.js loads for everyone; while analytics_storage is denied it sets
+  // no cookies and sends cookieless pings. Ad signals stay denied always.
+  var initial = stored();
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  if (initial === 'granted') gtag('consent', 'update', { analytics_storage: 'granted' });
+  gtag('js', new Date());
+  gtag('config', ID);
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+  document.head.appendChild(s);
+  function clearCookies() {
+    var host = location.hostname;
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (!/^_ga(_|$)/.test(name)) return;
+      ['', host, '.' + host].forEach(function (d) {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+  // Affiliate banners (the homepage's Moosehill/Awin one): an empty
+  // [data-tf12-awin] box gets its image and link only after Accept.
+  function banners(on) {
+    var els = document.querySelectorAll('[data-tf12-awin]');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      el.innerHTML = '';
+      el.hidden = !on;
+      if (!on) continue;
+      var a = document.createElement('a'), img = document.createElement('img');
+      a.className = 'affiliate-banner';
+      a.href = el.getAttribute('data-tf12-awin-href');
+      a.target = '_blank';
+      a.rel = 'nofollow sponsored noopener';
+      img.alt = el.getAttribute('data-tf12-awin-alt') || '';
+      img.width = 300;
+      img.height = 250;
+      img.src = el.getAttribute('data-tf12-awin');
+      a.appendChild(img);
+      el.appendChild(a);
+    }
+  }
+  function showStatus() {
+    var choice = stored(), els = document.querySelectorAll('[data-tf12-consent-status]');
+    for (var i = 0; i < els.length; i++) els[i].textContent = LABELS[choice] || 'Not chosen yet';
+    if (bar) bar.querySelector('.tf12-consent-now').hidden = !choice;
+  }
+  function hide() {
+    if (!bar) return;
+    bar.hidden = true;
+    document.body.style.paddingBottom = '';
+  }
+  function show(focus) {
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.className = 'tf12-consent';
+      bar.setAttribute('role', 'region');
+      bar.setAttribute('aria-label', 'Cookie choice');
+      bar.innerHTML = '<p>We use Google Analytics to count visits and see which pages and products get checked out. If you decline, we only receive anonymous counts with no cookies. Accept to also allow the Moosehill banner from Awin. <a href="' + PRIVACY + '">Privacy policy</a></p>' +
+        '<p class="tf12-consent-now">Current choice: <b data-tf12-consent-status></b></p>' +
+        '<div class="tf12-consent-btns"><button type="button" data-tf12-choice="denied">Decline</button>' +
+        '<button type="button" data-tf12-choice="granted">Accept</button></div>';
+      document.body.appendChild(bar);
+    }
+    bar.hidden = false;
+    showStatus();
+    pad();
+    if (focus) bar.querySelector('button').focus();
+  }
+  function pad() {
+    if (bar && !bar.hidden) document.body.style.paddingBottom = (bar.offsetHeight + 24) + 'px';
+  }
+  window.addEventListener('resize', pad);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(pad);
+  function choose(choice) {
+    store(choice);
+    hide();
+    showStatus();
+    banners(choice === 'granted');
+    gtag('consent', 'update', { analytics_storage: choice });
+    if (choice !== 'granted') clearCookies();
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-tf12-choice], [data-tf12-consent-open]') : null;
+    if (!t) return;
+    if (t.hasAttribute('data-tf12-consent-open')) show(true);
+    else choose(t.getAttribute('data-tf12-choice'));
+  });
+  function ready() {
+    showStatus();
+    if (initial === 'granted') banners(true);
+    if (!initial) show(false);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready);
+  else ready();
+})();
+</script>
+<style>
+  .tf12-consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:560px;margin:0 auto;padding:14px 16px;background:#18140F;color:#F3EFE6;border:1px solid #2A2620;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.55);font:13px/1.5 'Poppins',system-ui,sans-serif;text-align:left;}
+  .tf12-consent[hidden],.tf12-consent [hidden]{display:none;}
+  .tf12-consent p{margin:0 0 12px;font-size:13px;line-height:1.5;color:#F3EFE6;}
+  .tf12-consent a{color:#D4A017;}
+  .tf12-consent .tf12-consent-now{color:#B8B2A4;}
+  .tf12-consent-btns{display:flex;gap:10px;}
+  .tf12-consent-btns button{flex:1 1 0;min-height:44px;padding:10px 12px;border:1px solid #F3EFE6;border-radius:8px;background:transparent;color:#F3EFE6;font:600 14px/1 'Oswald',system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer;}
+  .tf12-consent-btns button:hover,.tf12-consent-btns button:focus-visible{background:#F3EFE6;color:#0D0D0D;}
+  body{flex-wrap:wrap;align-content:flex-start;}
+  .tf12-foot{flex:0 0 100%;margin-top:32px;text-align:center;font:11px/1.6 'Poppins',system-ui,sans-serif;color:#B8B2A4;}
+  .tf12-foot p{max-width:520px;margin:0 auto 4px;font-size:11px;line-height:1.6;color:#B8B2A4;}
+  .tf12-foot .tf12-foot-links{font-size:13px;}
+  .tf12-foot a,.tf12-foot button{display:inline-block;padding:6px 4px;color:#B8B2A4;text-decoration:underline;text-underline-offset:2px;}
+  .tf12-foot button{background:none;border:0;font:inherit;cursor:pointer;}
+  .tf12-foot a:hover,.tf12-foot button:hover{color:#D4A017;}
+</style>
+<script>
+(function () {
+  var P = null, C = "blog/nhl-nba-jersey-outfits-2026", SEL = "a.bp-shop, a.bp-aff", T = "blog";
+  var SKIP = /(^|\.)(tiktok\.com|instagram\.com|pin\.it|pinterest\.[a-z.]+)$/;
+  function retailer(host) {
+    if (/(^|\.)amazon\.|(^|\.)amzn\.to$/.test(host)) return 'Amazon';
+    if (/(^|\.)shein\.com$/.test(host)) return 'SHEIN';
+    if (/(^|\.)awin1\.com$|(^|\.)tidd\.ly$/.test(host)) return 'Awin';
+    if (/(^|\.)tee\.pub$|(^|\.)teepublic\.com$/.test(host)) return 'TeePublic';
+    if (/(^|\.)redbubble\.com$/.test(host)) return 'Redbubble';
+    return host;
+  }
+  // The outbound destination without its query string or fragment, which
+  // is where affiliate tags live (Amazon ?tag=, Awin's ids). An Awin
+  // cread.php link reports the merchant page it forwards to (ued).
+  function linkUrl(a) {
+    var u = a;
+    try {
+      if (/(^|\.)awin1\.com$/.test(a.hostname)) {
+        var ued = new URL(a.href).searchParams.get('ued');
+        if (ued) u = new URL(ued);
+      }
+    } catch (err) {}
+    return u.protocol + '//' + u.hostname + u.pathname;
+  }
+  function linkParams(a) {
+    var host = a.hostname.replace(/^www\./, '');
+    if (SKIP.test(host)) return null;
+    var t = a.querySelector('.link-text'), img = a.querySelector('img[alt]');
+    var name = (t ? t.textContent : img ? img.alt : a.textContent).replace(/\s+/g, ' ').trim();
+    var slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    return { retailer: retailer(host), product_id: C + '/' + slug, product_name: name };
+  }
+  function track(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    var a = e.target && e.target.closest ? e.target.closest(SEL) : null;
+    if (!a || !/^https?:$/.test(a.protocol)) return;
+    var base = P || linkParams(a);
+    if (!base) return;
+    var params = {}, k;
+    for (k in base) params[k] = base[k];
+    params.link_url = linkUrl(a);
+    params.link_domain = a.hostname.replace(/^www\./, '');
+    params.outbound = true;
+    params.page_path = location.pathname;
+    params.page_type = T;
+    try { gtag('event', 'affiliate_click', params); } catch (err) {}
+  }
+  document.addEventListener('click', track);
+  document.addEventListener('auxclick', track);
+})();
+</script>
+<script>
+(function () {
+  function track(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    var a = e.target && e.target.closest ? e.target.closest('a[data-work-location]') : null;
+    if (!a) return;
+    try { gtag('event', 'work_with_me_click', { location: a.getAttribute('data-work-location') }); } catch (err) {}
+  }
+  document.addEventListener('click', track);
+  document.addEventListener('auxclick', track);
+})();
+</script>
+<!-- analytics:end -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5 NHL and NBA Jersey Outfits for Men (2026) • ThatFootball12</title>
+<meta name="description" content="How to wear a hockey or basketball jersey to the game or the bar: five complete men&#x27;s jersey outfits built around Canadiens, Oilers, Jets, Raptors and 76ers jerseys.">
+<link rel="canonical" href="https://thatfootball12.github.io/thatfootball12-links/blog/nhl-nba-jersey-outfits-2026/">
+<meta property="og:title" content="5 NHL and NBA Jersey Outfits for Men (2026)">
+<meta property="og:description" content="How to wear a hockey or basketball jersey to the game or the bar: five complete men&#x27;s jersey outfits built around Canadiens, Oilers, Jets, Raptors and 76ers jerseys.">
+<meta property="og:image" content="https://thatfootball12.github.io/thatfootball12-links/blog/nhl-nba-jersey-outfits-2026/img/hero-500.jpg">
+<meta property="og:url" content="https://thatfootball12.github.io/thatfootball12-links/blog/nhl-nba-jersey-outfits-2026/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ThatFootball12">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="5 NHL and NBA Jersey Outfits for Men (2026)">
+<meta name="twitter:description" content="How to wear a hockey or basketball jersey to the game or the bar: five complete men&#x27;s jersey outfits built around Canadiens, Oilers, Jets, Raptors and 76ers jerseys.">
+<meta name="twitter:image" content="https://thatfootball12.github.io/thatfootball12-links/blog/nhl-nba-jersey-outfits-2026/img/hero-500.jpg">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:modified_time" content="2026-11-30">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "BlogPosting",
+   "@id": "https://thatfootball12.github.io/thatfootball12-links/blog/nhl-nba-jersey-outfits-2026/#article",
+   "headline": "5 NHL and NBA Jersey Outfits for Men (2026)",
+   "description": "How to wear a hockey or basketball jersey to the game or the bar: five complete men's jersey outfits built around Canadiens, Oilers, Jets, Raptors and 76ers jerseys.",
+   "author": {
+    "@type": "Person",
+    "name": "Jesse",
+    "url": "https://thatfootball12.github.io/thatfootball12-links/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "ThatFootball12",
+    "url": "https://thatfootball12.github.io/thatfootball12-links/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://thatfootball12.github.io/thatfootball12-links/assets/icons/icon-192.png"
+    }
+   },
+   "datePublished": "2026-11-30",
+   "dateModified": "2026-11-30",
+   "image": "https://thatfootball12.github.io/thatfootball12-links/blog/nhl-nba-jersey-outfits-2026/img/hero-500.jpg",
+   "articleSection": "Style guides",
+   "mainEntityOfPage": "https://thatfootball12.github.io/thatfootball12-links/blog/nhl-nba-jersey-outfits-2026/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://thatfootball12.github.io/thatfootball12-links/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Blog",
+     "item": "https://thatfootball12.github.io/thatfootball12-links/blog/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "5 NHL and NBA Jersey Outfits for Men (2026)"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thatfootball12.github.io/thatfootball12-links/blog/nhl-nba-jersey-outfits-2026/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Are these jerseys officially licensed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Four of them are. The Canadiens, McDavid and Kyle Connor jerseys are officially licensed Fanatics NHL jerseys, and the Vince Carter jersey is an officially licensed Mitchell & Ness NBA Hardwood Classics Swingman jersey. The Iverson is a Mitchell & Ness NBA Hardwood Classics Swingman jersey."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What do you wear under a hockey jersey?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A plain tee or a thin hoodie. Breakaway jerseys are cut loose enough for a hoodie, but size up if you want room for a thick one."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can you wear a basketball jersey in winter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, as a layer. Put a long sleeve tee under it or a jacket over it, like the Raptors look above. See all of our gameday outfits for more looks."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0D0D0D;
+    --panel:#18140F;
+    --panel-line:#2A2620;
+    --gold:#D4A017;
+    --crimson:#C8102E;
+    --bone:#F3EFE6;
+    --bone-dim:#B8B2A4;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--ink);
+    color:var(--bone);
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:32px 16px 64px;
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(212,160,23,0.08), transparent 40%),
+      radial-gradient(circle at 90% 20%, rgba(200,16,46,0.08), transparent 45%);
+  }
+  .wrap{width:100%;max-width:480px;min-width:0;}
+  @media (min-width:768px){
+    .wrap{max-width:1080px;}
+    .post-wrap{max-width:720px;}
+  }
+  .crumbs{margin-bottom:20px;font-size:13px;}
+  .crumbs ol{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:4px;color:var(--bone-dim);}
+  .crumbs li{min-width:0;overflow-wrap:anywhere;}
+  .crumbs li + li::before{content:'›';margin-right:4px;color:var(--bone-dim);}
+  .crumbs a{color:var(--gold);text-decoration:none;}
+  .crumbs a:hover{text-decoration:underline;}
+  header{text-align:center;margin-bottom:20px;}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid var(--panel-line);
+    padding:5px 14px;border-radius:999px;
+    font-family:'Oswald',sans-serif;
+    font-size:11px;letter-spacing:2px;text-transform:uppercase;
+    color:var(--gold);margin-bottom:14px;
+  }
+  .badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--crimson);display:inline-block;}
+  h1{
+    font-family:'Anton',sans-serif;
+    font-size:34px;
+    letter-spacing:1px;
+    line-height:1.05;
+    color:var(--bone);
+    text-transform:uppercase;
+    overflow-wrap:anywhere;
+  }
+  h1 span{color:var(--gold);}
+  @media (min-width:768px){
+    h1{font-size:46px;}
+  }
+  .tagline{
+    font-family:'Oswald',sans-serif;
+    font-weight:500;
+    font-size:13px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:var(--bone-dim);
+    margin-top:10px;
+  }
+  .byline{font-size:12px;color:var(--bone-dim);margin-top:12px;}
+  .back{
+    display:block;
+    text-align:center;
+    margin-top:28px;
+    color:var(--gold);
+    font-size:13px;
+    text-decoration:none;
+  }
+  .bp-draft{
+    margin-bottom:16px;padding:8px 12px;border-radius:8px;
+    background:var(--crimson);color:#FFFFFF;text-align:center;
+    font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:1px;text-transform:uppercase;
+  }
+  .bp-disclosure{
+    text-align:center;font-size:12px;line-height:1.6;color:var(--bone-dim);
+    max-width:640px;margin:0 auto 20px;
+  }
+  .bp-hero,.bp-figure{margin:0 auto 22px;max-width:500px;}
+  .bp-hero picture,.bp-figure picture{display:block;}
+  .bp-figure-small{max-width:240px;}
+  .bp-photo{
+    display:block;width:100%;height:auto;
+    border-radius:12px;border:1px solid var(--panel-line);background:var(--panel);
+  }
+  .bp-figure figcaption{margin-top:8px;text-align:center;font-size:12px;line-height:1.5;color:var(--bone-dim);}
+  .intro p,.post-body p,.post-body li{font-size:16px;line-height:1.7;color:var(--bone);}
+  .intro p{margin-bottom:14px;}
+  .post-body p,.post-body ul,.post-body ol{margin-bottom:16px;}
+  .post-body ul,.post-body ol{padding-left:22px;}
+  .post-body li + li{margin-top:6px;}
+  .post-body h2{
+    font-family:'Oswald',sans-serif;font-size:22px;font-weight:600;letter-spacing:1px;
+    text-transform:uppercase;color:var(--gold);margin:32px 0 12px;line-height:1.25;
+    scroll-margin-top:16px;
+  }
+  .post-body h3{
+    font-family:'Oswald',sans-serif;font-size:18px;font-weight:600;letter-spacing:.5px;
+    color:var(--bone);margin:22px 0 8px;line-height:1.3;scroll-margin-top:16px;
+  }
+  .intro a,.post-body a:not(.bp-shop):not(.bp-details){color:var(--gold);text-underline-offset:2px;}
+  .bp-price{font-weight:600;color:var(--gold);white-space:nowrap;}
+  .toc{
+    background:var(--panel);border:1px solid var(--panel-line);border-radius:12px;
+    padding:14px 16px;margin-bottom:18px;
+  }
+  .toc-title{
+    font-family:'Oswald',sans-serif;font-size:12px;font-weight:600;
+    letter-spacing:1.5px;text-transform:uppercase;color:var(--bone-dim);margin-bottom:8px;
+  }
+  .toc ol{list-style:none;display:flex;flex-direction:column;gap:2px;}
+  .toc a{display:inline-block;padding:4px 0;color:var(--gold);font-size:14px;text-decoration:none;}
+  .toc a:hover{text-decoration:underline;}
+  .bp-products{
+    display:grid;grid-template-columns:repeat(2, minmax(0,1fr));gap:12px;margin:0 0 20px;
+  }
+  @media (min-width:768px){
+    .bp-products{grid-template-columns:repeat(3, minmax(0,1fr));gap:16px;}
+  }
+  .bp-card{
+    display:flex;flex-direction:column;background:var(--panel);
+    border:1px solid var(--panel-line);border-radius:12px;overflow:hidden;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .bp-card:hover{border-color:var(--gold);transform:translateY(-3px);}
+  .bp-card picture{display:block;}
+  .bp-thumb{
+    width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;display:block;
+    background:var(--ink);border-bottom:1px solid var(--panel-line);
+  }
+  .bp-card-body{padding:10px 12px 12px;flex:1 1 auto;display:flex;flex-direction:column;}
+  .card-meta{
+    margin-bottom:4px;font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;
+    letter-spacing:1px;text-transform:uppercase;
+  }
+  .retailer{color:var(--bone-dim);}
+  .post-body .prod-name{
+    font-family:'Poppins',sans-serif;font-size:12px;font-weight:500;line-height:1.35;
+    letter-spacing:0;color:var(--bone);margin:0 0 8px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .post-body .bp-card-price{font-size:14px;font-weight:600;color:var(--gold);margin:0 0 10px;}
+  a.bp-shop{
+    margin-top:auto;padding:6px 8px;display:flex;align-items:center;justify-content:center;
+    min-height:38px;border-radius:8px;background:var(--gold);color:var(--ink);
+    font-family:'Oswald',sans-serif;font-size:13px;font-weight:600;letter-spacing:.5px;
+    text-transform:uppercase;text-decoration:none;text-align:center;
+  }
+  a.bp-shop:hover{filter:brightness(1.08);}
+  a.bp-shop:focus-visible{outline:2px solid var(--bone);outline-offset:2px;}
+  a.bp-details{
+    display:block;margin-top:6px;padding:4px 0;text-align:center;font-size:12px;
+    color:var(--bone-dim);text-decoration:underline;text-underline-offset:2px;
+  }
+  .bp-faq .faq-item{
+    background:var(--panel);border:1px solid var(--panel-line);border-radius:12px;padding:14px 16px;
+  }
+  .bp-faq .faq-item + .faq-item{margin-top:12px;}
+  .bp-faq .faq-item h3{margin:0 0 6px;}
+  .bp-faq .faq-item p{font-size:15px;margin-bottom:8px;}
+  .bp-faq .faq-item p:last-child{margin-bottom:0;}
+  .explore{
+    margin-top:32px;background:var(--panel);border:1px solid var(--panel-line);
+    border-radius:12px;padding:16px;
+  }
+  .explore h2{
+    font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--gold);margin-bottom:12px;text-align:center;
+  }
+  .explore ul{list-style:none;display:grid;gap:10px;}
+  .explore-link{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    min-height:48px;padding:12px 14px;border:1px solid var(--panel-line);border-radius:10px;
+    background:var(--ink);color:var(--bone);text-decoration:none;
+    font-family:'Oswald',sans-serif;font-size:15px;font-weight:500;letter-spacing:.5px;
+  }
+  .explore-link span{color:var(--gold);}
+  .explore-link:hover{border-color:var(--gold);}
+  .bl-section{
+    font-family:'Oswald',sans-serif;font-size:17px;font-weight:600;letter-spacing:1.5px;
+    text-transform:uppercase;color:var(--gold);margin:8px 0 14px;text-align:center;
+  }
+  .bl-grid{display:grid;gap:16px;margin-bottom:28px;}
+  @media (min-width:768px){
+    .bl-grid{grid-template-columns:repeat(3, minmax(0,1fr));}
+  }
+  .bl-card{
+    background:var(--panel);border:1px solid var(--panel-line);border-radius:12px;overflow:hidden;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .bl-card:hover{border-color:var(--gold);transform:translateY(-3px);}
+  .bl-link{display:block;color:inherit;text-decoration:none;}
+  .bl-link picture{display:block;}
+  .bl-thumb{
+    width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;
+    background:var(--ink);border-bottom:1px solid var(--panel-line);
+  }
+  .bl-body{padding:12px 14px 16px;}
+  .bl-cat{
+    display:inline-block;margin-bottom:6px;font-family:'Oswald',sans-serif;font-size:11px;
+    font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold);
+  }
+  .bl-title{font-family:'Oswald',sans-serif;font-size:19px;font-weight:600;line-height:1.25;color:var(--bone);}
+  .bl-date{margin-top:6px;font-size:12px;color:var(--bone-dim);}
+  .bl-desc{margin-top:8px;font-size:14px;line-height:1.55;color:var(--bone-dim);}
+  .bl-empty{
+    text-align:center;font-size:15px;color:var(--bone-dim);padding:28px 16px;
+    background:var(--panel);border:1px solid var(--panel-line);border-radius:12px;
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    .bp-card,.bp-card:hover,.bl-card,.bl-card:hover{transition:none;transform:none;}
+  }
+</style>
+<!-- fonts:start -->
+<link rel="preload" href="../../assets/fonts/web/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/web/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(../../assets/fonts/web/anton-400-latin.woff2) format('woff2');}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:500 600;font-display:swap;src:url(../../assets/fonts/web/oswald-latin.woff2) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(../../assets/fonts/web/poppins-400-latin.woff2) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(../../assets/fonts/web/poppins-500-latin.woff2) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(../../assets/fonts/web/poppins-600-latin.woff2) format('woff2');}
+</style>
+<!-- fonts:end -->
+<!-- favicons:start -->
+<link rel="icon" href="../../assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../assets/icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../assets/icons/apple-touch-icon.png">
+<!-- favicons:end -->
+</head>
+<body>
+<!-- generated by build_blog.py from blog-src/nhl-nba-jersey-outfits-2026/post.md: edit the source, not this file -->
+<div class="wrap post-wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../">Home</a></li><li><a href="../../blog/">Blog</a></li><li><span aria-current="page">5 NHL and NBA Jersey Outfits for Men (2026)</span></li></ol></nav>
+<article class="post">
+<header>
+  <div class="badge">Style guides</div>
+  <h1>5 NHL and NBA Jersey Outfits for Men (2026)</h1>
+  <p class="byline">By Jesse, ThatFootball12 · <time datetime="2026-11-30">November 30, 2026</time></p>
+</header>
+<p class="bp-disclosure">As an Amazon Associate, SHEIN affiliate, and Moosehill and House of Blanks (Awin) affiliate, ThatFootball12 earns from qualifying purchases made through links on this site. Prices and availability may have changed since this was published.</p>
+<figure class="bp-hero"><picture><source type="image/webp" srcset="img/hero-500.webp"><img class="bp-photo" src="img/hero-500.jpg" alt="A man in a royal blue Edmonton Oilers McDavid jersey and black padded coat on a snowy street outside a hockey arena (AI-generated illustration)" width="500" height="745" fetchpriority="high" decoding="async"></picture></figure>
+<div class="intro">
+<p><em>Image created with AI.</em></p>
+<p><em>Updated November 2026</em></p>
+<p>When it comes to styling jerseys for any day fits, sometimes the best rule is to keep it simple. Think hoodie, some sweats, and a pair of white shoes. But depending on what exactly you&#x27;re styling for, it might not cut it. Below, you&#x27;ll be able to read how to style different jerseys, giving you inspiration for your wardrobe.</p>
+<p>A jersey is the loudest thing you can wear to a game, so the rest of the outfit should stay quiet. Each of these five looks is built around one jersey, and everything else is a basic: jeans or sweatpants, winter boots or clean sneakers, and one extra that keeps you warm or finishes the look.</p>
+<p>The Canadiens, McDavid, Kyle Connor and Vince Carter jerseys are officially licensed (Fanatics for the NHL, Mitchell &amp; Ness NBA Hardwood Classics for the Raptors), and the Iverson is a Mitchell &amp; Ness NBA Hardwood Classics Swingman jersey. The other pieces all come from outfits already on the site.</p>
+</div>
+<nav class="toc" aria-labelledby="toc-title">
+  <p class="toc-title" id="toc-title">In this post</p>
+  <ol>
+    <li><a href="#how-to-style-a-jersey">How to style a jersey</a></li>
+    <li><a href="#1-canadiens-home-red">1. Canadiens home red</a></li>
+    <li><a href="#2-mcdavid-oilers-royal">2. McDavid Oilers royal</a></li>
+    <li><a href="#3-vince-carter-raptors-purple">3. Vince Carter Raptors purple</a></li>
+    <li><a href="#4-iverson-76ers-black-road">4. Iverson 76ers black road</a></li>
+    <li><a href="#5-kyle-connor-jets-navy">5. Kyle Connor Jets navy</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ol>
+</nav>
+<div class="post-body">
+<h2 id="how-to-style-a-jersey">How to style a jersey</h2>
+<ul><li><strong>Let the jersey be the only statement piece.</strong> Logos, loud graphics and bright colours elsewhere fight with it. Stick to denim, black, grey and navy.</li><li><strong>Size for what&#x27;s underneath.</strong> Fanatics Breakaway jerseys fit loose: wear your usual size over a tee, or size up if you&#x27;ll layer a hoodie under it. Both Mitchell &amp; Ness Swingman jerseys here (Vince Carter and Iverson) run small, so size up one.</li><li><strong>Dress for the arena, not the couch.</strong> Rinks and outdoor lineups are cold. Boots and a warm extra make a jersey work in December.</li></ul>
+<h2 id="1-canadiens-home-red">1. Canadiens home red</h2>
+<p>The classic red Canadiens home jersey with straight blue jeans, waterproof snow boots and a plain black knit beanie.</p>
+<div class="bp-products"><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-30-2/jersey/jersey-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-30-2/jersey/jersey-424.jpg" alt="Fanatics Montreal Canadiens NHL Breakaway Home Jersey (Red)" width="424" height="571" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Fanatics Montreal Canadiens NHL Breakaway Home Jersey (Red)</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B07G1DXJSK?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Fanatics Montreal Canadiens NHL Breakaway Home Jersey (Red) on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Fanatics Montreal Canadiens NHL Breakaway Home Jersey (Red)</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-30-2/jersey/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-9/jeans/jeans-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-9/jeans/jeans-424.jpg" alt="Levi&#x27;s 505 Regular Fit Jeans" width="424" height="632" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Levi&#x27;s 505 Regular Fit Jeans</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B0018OKNWM?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Levi&#x27;s 505 Regular Fit Jeans on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Levi&#x27;s 505 Regular Fit Jeans</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-9/jeans/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-9/snow-boots/snow-boots-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-9/snow-boots/snow-boots-424.jpg" alt="Kamik Forester Snow Boot" width="424" height="632" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Kamik Forester Snow Boot</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B07N1J7RFV?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Kamik Forester Snow Boot on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Kamik Forester Snow Boot</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-9/snow-boots/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-oct-26-2/beanie/beanie-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-oct-26-2/beanie/beanie-424.jpg" alt="Men Solid Beanie Casual" width="424" height="565" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">SHEIN</span></div><h3 class="prod-name">Men Solid Beanie Casual</h3><p class="bp-card-price">$3.90 CAD</p><a class="bp-shop" href="https://onelink.shein.com/57/65k1ncl9423m?ismg_ol=HMbgRuZMuib_01_KOC-C" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Men Solid Beanie Casual on SHEIN (opens in a new tab)">Shop on SHEIN<span class="link-text" hidden>Men Solid Beanie Casual</span></a><a class="bp-details" href="../../outfits/gameday/gameday-oct-26-2/beanie/">Details</a></div></article></div>
+<h2 id="2-mcdavid-oilers-royal">2. McDavid Oilers royal</h2>
+<p>Connor McDavid&#x27;s royal home Premium jersey over light wash jeans, with black thermal lined snow boots and a padded coat for the walk to Rogers Place.</p>
+<div class="bp-products"><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-30-3/jersey/jersey-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-30-3/jersey/jersey-424.jpg" alt="Fanatics Connor McDavid Edmonton Oilers NHL Home Premium Jersey (Royal)" width="424" height="424" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Fanatics Connor McDavid Edmonton Oilers NHL Home Premium Jersey (Royal)</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B0DHSZRPFR?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Fanatics Connor McDavid Edmonton Oilers NHL Home Premium Jersey (Royal) on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Fanatics Connor McDavid Edmonton Oilers NHL Home Premium Jersey (Royal)</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-30-3/jersey/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/business-casual/business-casual-oct-12/jeans/jeans-424.webp"><img class="bp-thumb" src="../../outfits/business-casual/business-casual-oct-12/jeans/jeans-424.jpg" alt="Manfinity Homme Men Washed Faded Denim Jeans" width="424" height="565" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">SHEIN</span></div><h3 class="prod-name">Manfinity Homme Men Washed Faded Denim Jeans</h3><p class="bp-card-price">$41.88 CAD</p><a class="bp-shop" href="https://onelink.shein.com/56/64or6sacppaw?ismg_ol=FPUYZEvjDrc_01_KOC-C" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Manfinity Homme Men Washed Faded Denim Jeans on SHEIN (opens in a new tab)">Shop on SHEIN<span class="link-text" hidden>Manfinity Homme Men Washed Faded Denim Jeans</span></a><a class="bp-details" href="../../outfits/business-casual/business-casual-oct-12/jeans/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/streetwear/streetwear-outfit-oct-12-2/boots/boots-424.webp"><img class="bp-thumb" src="../../outfits/streetwear/streetwear-outfit-oct-12-2/boots/boots-424.jpg" alt="Men&#x27;s Thermal Lined Warm High-Top Snow Boots" width="424" height="565" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">SHEIN</span></div><h3 class="prod-name">Men&#x27;s Thermal Lined Warm High-Top Snow Boots</h3><p class="bp-card-price">$24.25 CAD</p><a class="bp-shop" href="https://onelink.shein.com/55/641uc1397iub?ismg_ol=4TPfZlMgtDu_01_KOC-C" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Men&#x27;s Thermal Lined Warm High-Top Snow Boots on SHEIN (opens in a new tab)">Shop on SHEIN<span class="link-text" hidden>Men&#x27;s Thermal Lined Warm High-Top Snow Boots</span></a><a class="bp-details" href="../../outfits/streetwear/streetwear-outfit-oct-12-2/boots/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-9-2/padded-coat/padded-coat-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-9-2/padded-coat/padded-coat-424.jpg" alt="Manfinity Homme Thickened Thermal Lined Padded Coat" width="424" height="565" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">SHEIN</span></div><h3 class="prod-name">Manfinity Homme Thickened Thermal Lined Padded Coat</h3><p class="bp-card-price">$36.32 CAD</p><a class="bp-shop" href="https://onelink.shein.com/59/66zb6ihwrwdn?ismg_ol=HmC4GBsfVXv_01_KOC-C" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Manfinity Homme Thickened Thermal Lined Padded Coat on SHEIN (opens in a new tab)">Shop on SHEIN<span class="link-text" hidden>Manfinity Homme Thickened Thermal Lined Padded Coat</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-9-2/padded-coat/">Details</a></div></article></div>
+<h2 id="3-vince-carter-raptors-purple">3. Vince Carter Raptors purple</h2>
+<p>The 1998-99 purple dinosaur jersey is the most recognisable Raptors throwback there is. Layer it under a faux suede baseball jacket with charcoal sweatpants and Cole Haan Grand Court sneakers for a 90s courtside look.</p>
+<div class="bp-products"><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-30-4/jersey/jersey-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-30-4/jersey/jersey-424.jpg" alt="Mitchell &amp; Ness Vince Carter Toronto Raptors NBA 1998-99 Swingman Jersey (Purple)" width="424" height="568" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Mitchell &amp; Ness Vince Carter Toronto Raptors NBA 1998-99 Swingman Jersey (Purple)</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B000AZ4EWA?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Mitchell &amp; Ness Vince Carter Toronto Raptors NBA 1998-99 Swingman Jersey (Purple) on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Mitchell &amp; Ness Vince Carter Toronto Raptors NBA 1998-99 Swingman Jersey (Purple)</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-30-4/jersey/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/budget/budget-outfit-nov-16/suede-jacket/suede-jacket-424.webp"><img class="bp-thumb" src="../../outfits/budget/budget-outfit-nov-16/suede-jacket/suede-jacket-424.jpg" alt="Manfinity CasualCool Faux Suede Baseball Jacket" width="424" height="565" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">SHEIN</span></div><h3 class="prod-name">Manfinity CasualCool Faux Suede Baseball Jacket</h3><p class="bp-card-price">$24.77 CAD</p><a class="bp-shop" href="https://onelink.shein.com/59/67lpbgn46bnm?ismg_ol=Cqd4S06stcI_01_KOC-C" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Manfinity CasualCool Faux Suede Baseball Jacket on SHEIN (opens in a new tab)">Shop on SHEIN<span class="link-text" hidden>Manfinity CasualCool Faux Suede Baseball Jacket</span></a><a class="bp-details" href="../../outfits/budget/budget-outfit-nov-16/suede-jacket/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/streetwear/streetwear-outfit-nov-16/sweatpants/sweatpants-424.webp"><img class="bp-thumb" src="../../outfits/streetwear/streetwear-outfit-nov-16/sweatpants/sweatpants-424.jpg" alt="House of Blanks 7011 Recycled Cotton Sweatpant (Charcoal)" width="424" height="424" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">House of Blanks</span></div><h3 class="prod-name">House of Blanks 7011 Recycled Cotton Sweatpant (Charcoal)</h3><a class="bp-shop" href="https://www.awin1.com/cread.php?awinmid=117971&amp;awinaffid=2968527&amp;ued=https%3A%2F%2Fwww.houseofblanks.com%2Fproducts%2F7011-recycled-cotton-sweatpant-charcoal" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop House of Blanks 7011 Recycled Cotton Sweatpant (Charcoal) on House of Blanks (opens in a new tab)">Shop House of Blanks<span class="link-text" hidden>House of Blanks 7011 Recycled Cotton Sweatpant (Charcoal)</span></a><a class="bp-details" href="../../outfits/streetwear/streetwear-outfit-nov-16/sweatpants/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-16-3/sneakers/sneakers-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-16-3/sneakers/sneakers-424.jpg" alt="Cole Haan Men&#x27;s Grand Court Sneaker" width="424" height="424" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Cole Haan Men&#x27;s Grand Court Sneaker</h3><a class="bp-shop" href="https://www.amazon.com/dp/B0CDZJ5QV8?tag=thatfootbal01-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Cole Haan Men&#x27;s Grand Court Sneaker on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Cole Haan Men&#x27;s Grand Court Sneaker</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-16-3/sneakers/">Details</a></div></article></div>
+<h2 id="4-iverson-76ers-black-road">4. Iverson 76ers black road</h2>
+<p>Allen Iverson&#x27;s black road jersey from his 2000-01 MVP season with medium wash jeans, Reebok Club C sneakers and a diver style watch. Plain denim and clean court shoes keep it true to the era, and the lighter jeans break up the black.</p>
+<div class="bp-products"><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-30-5/jersey/jersey-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-30-5/jersey/jersey-424.jpg" alt="Mitchell &amp; Ness Allen Iverson Philadelphia 76ers NBA 2000-01 Black Road Swingman Jersey" width="424" height="569" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Mitchell &amp; Ness Allen Iverson Philadelphia 76ers NBA 2000-01 Black Road Swingman Jersey</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B000AS5YNK?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Mitchell &amp; Ness Allen Iverson Philadelphia 76ers NBA 2000-01 Black Road Swingman Jersey on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Mitchell &amp; Ness Allen Iverson Philadelphia 76ers NBA 2000-01 Black Road Swingman Jersey</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-30-5/jersey/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/casual/casual-outfit-nov-2/jeans/jeans-424.webp"><img class="bp-thumb" src="../../outfits/casual/casual-outfit-nov-2/jeans/jeans-424.jpg" alt="Manfinity Homme Men&#x27;s Simple Casual Jeans" width="424" height="565" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">SHEIN</span></div><h3 class="prod-name">Manfinity Homme Men&#x27;s Simple Casual Jeans</h3><p class="bp-card-price">$39.28 CAD</p><a class="bp-shop" href="https://onelink.shein.com/57/65jvmb6xyput?ismg_ol=3Oy7ZXfXalw_01_KOC-C" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Manfinity Homme Men&#x27;s Simple Casual Jeans on SHEIN (opens in a new tab)">Shop on SHEIN<span class="link-text" hidden>Manfinity Homme Men&#x27;s Simple Casual Jeans</span></a><a class="bp-details" href="../../outfits/casual/casual-outfit-nov-2/jeans/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/streetwear/streetwear-outfit-nov-9/sneakers/sneakers-424.webp"><img class="bp-thumb" src="../../outfits/streetwear/streetwear-outfit-nov-9/sneakers/sneakers-424.jpg" alt="Reebok Club C Sneakers" width="424" height="632" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Reebok Club C Sneakers</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B07DPCDSWS?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Reebok Club C Sneakers on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Reebok Club C Sneakers</span></a><a class="bp-details" href="../../outfits/streetwear/streetwear-outfit-nov-9/sneakers/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-9-5/watch/watch-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-9-5/watch/watch-424.jpg" alt="Casio Diver Style Stainless Steel Watch" width="424" height="632" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Casio Diver Style Stainless Steel Watch</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B09NDZ41M1?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Casio Diver Style Stainless Steel Watch on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Casio Diver Style Stainless Steel Watch</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-9-5/watch/">Details</a></div></article></div>
+<h2 id="5-kyle-connor-jets-navy">5. Kyle Connor Jets navy</h2>
+<p>The navy alternate jersey with black straight leg sweatpants, Columbia Firecamp boots and a knit beanie. Comfortable enough for a long night at Canada Life Centre.</p>
+<div class="bp-products"><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-30-6/jersey/jersey-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-30-6/jersey/jersey-424.jpg" alt="Fanatics Kyle Connor Winnipeg Jets NHL Alternate Breakaway Jersey (Navy)" width="424" height="429" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Fanatics Kyle Connor Winnipeg Jets NHL Alternate Breakaway Jersey (Navy)</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B0GCX4YGKB?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Fanatics Kyle Connor Winnipeg Jets NHL Alternate Breakaway Jersey (Navy) on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Fanatics Kyle Connor Winnipeg Jets NHL Alternate Breakaway Jersey (Navy)</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-30-6/jersey/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-9-4/sweatpants/sweatpants-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-9-4/sweatpants/sweatpants-424.jpg" alt="House of Blanks 7013 Straight Leg Sweatpant" width="424" height="424" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">House of Blanks</span></div><h3 class="prod-name">House of Blanks 7013 Straight Leg Sweatpant</h3><a class="bp-shop" href="https://www.awin1.com/cread.php?awinmid=117971&amp;awinaffid=2968527&amp;ued=https%3A%2F%2Fwww.houseofblanks.com%2Fproducts%2F7013-straight-leg-sweatpant-black" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop House of Blanks 7013 Straight Leg Sweatpant on House of Blanks (opens in a new tab)">Shop House of Blanks<span class="link-text" hidden>House of Blanks 7013 Straight Leg Sweatpant</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-9-4/sweatpants/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-9-4/boots/boots-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-9-4/boots/boots-424.jpg" alt="Columbia Firecamp Boot" width="424" height="632" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Columbia Firecamp Boot</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B0CLW1PFSF?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Columbia Firecamp Boot on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Columbia Firecamp Boot</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-9-4/boots/">Details</a></div></article><article class="bp-card"><picture><source type="image/webp" srcset="../../outfits/gameday/gameday-nov-9/beanie/beanie-424.webp"><img class="bp-thumb" src="../../outfits/gameday/gameday-nov-9/beanie/beanie-424.jpg" alt="Carhartt Knit Cuffed Beanie" width="424" height="632" loading="lazy" decoding="async"></picture><div class="bp-card-body"><div class="card-meta"><span class="retailer">Amazon</span></div><h3 class="prod-name">Carhartt Knit Cuffed Beanie</h3><a class="bp-shop" href="https://www.amazon.ca/dp/B002G9UDYG?tag=thatfootballg-ca-20" target="_blank" rel="nofollow sponsored noopener" aria-label="Shop Carhartt Knit Cuffed Beanie on Amazon (opens in a new tab)">Shop on Amazon<span class="link-text" hidden>Carhartt Knit Cuffed Beanie</span></a><a class="bp-details" href="../../outfits/gameday/gameday-nov-9/beanie/">Details</a></div></article></div>
+<section class="bp-faq">
+<h2 id="faq">FAQ</h2>
+<div class="faq-item">
+<h3 id="are-these-jerseys-officially-licensed">Are these jerseys officially licensed?</h3>
+<p>Four of them are. The Canadiens, McDavid and Kyle Connor jerseys are officially licensed Fanatics NHL jerseys, and the Vince Carter jersey is an officially licensed Mitchell &amp; Ness NBA Hardwood Classics Swingman jersey. The Iverson is a Mitchell &amp; Ness NBA Hardwood Classics Swingman jersey.</p>
+</div>
+<div class="faq-item">
+<h3 id="what-do-you-wear-under-a-hockey-jersey">What do you wear under a hockey jersey?</h3>
+<p>A plain tee or a thin hoodie. Breakaway jerseys are cut loose enough for a hoodie, but size up if you want room for a thick one.</p>
+</div>
+<div class="faq-item">
+<h3 id="can-you-wear-a-basketball-jersey-in-winter">Can you wear a basketball jersey in winter?</h3>
+<p>Yes, as a layer. Put a long sleeve tee under it or a jacket over it, like the Raptors look above.</p>
+<p>See all of our <a href="../../outfits/gameday/">gameday outfits</a> for more looks.</p>
+</div>
+</section>
+</div>
+<aside class="explore" aria-labelledby="explore-title">
+  <h2 id="explore-title">Explore more</h2>
+  <ul>
+    <li><a class="explore-link" href="../../outfits/gameday/">Gameday Outfits<span aria-hidden="true">→</span></a></li>
+    <li><a class="explore-link" href="../../blog/hockey-fan-gifts-2026/">The Hockey Fan Gift Guide: Gifts for Him That Actually Get Used<span aria-hidden="true">→</span></a></li>
+    <li><a class="explore-link" href="../../products/">Shop All Products<span aria-hidden="true">→</span></a></li>
+  </ul>
+</aside>
+</article>
+<a class="back" href="../../blog/">← All blog posts</a>
+</div>
+<!-- site-footer:start -->
+<div class="tf12-foot">
+  <p class="tf12-foot-links"><a href="../../gift-guide/">Holiday Gift Guide</a> · <a href="../../work-with-me/" data-work-location="footer">Work with me</a> · <a href="../../privacy/">Privacy</a> · <button type="button" data-tf12-consent-open>Cookie settings</button></p>
+</div>
+<!-- site-footer:end -->
+</body>
+</html>

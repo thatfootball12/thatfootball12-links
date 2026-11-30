@@ -111,6 +111,7 @@ from write_sitemap import SITE, sitemap_urls
 SRC_DIR = "blog-src"
 OUT_DIR = "blog"
 DRAFTS = "drafts"
+JESSE_LINE_RE = re.compile(r"JESSE[\s_-]*LINE", re.IGNORECASE)
 LISTING = "blog/index.html"
 IMG_WIDTH = 500
 FEATURED = 3
@@ -365,6 +366,12 @@ def validate(post, blocks, products, dead):
             post.err(f"{field} must be a YYYY-MM-DD date, not {v!r}")
     if _date(meta.get("updated")) and _date(meta.get("date")) and meta["updated"] < meta["date"]:
         post.err("updated is earlier than date")
+    # Placeholder for Jesse's own copy: fine while drafting, an error once
+    # the post is published (so --check and sync_catalog item 15 fail).
+    for i, line in enumerate(post.body_lines):
+        if JESSE_LINE_RE.search(line):
+            strict(f"post.md:{post.body_start + i}: JESSE LINE placeholder still in the post; "
+                   "replace it with the real copy before publishing")
     hero = meta.get("hero")
     if isinstance(hero, str) and hero:
         check_photo(post, hero, "hero")
