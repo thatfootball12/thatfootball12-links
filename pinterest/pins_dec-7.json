@@ -1,0 +1,1433 @@
+{
+ "batch": "dec-7",
+ "week_start": "2026-12-07",
+ "hashtags_first": true,
+ "note": "Dec 7 batch: 80 products + 15 outfits (95 pins). AI-image pins: all outfits + Amazon products using Gemini photos.",
+ "pins": [
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7/amazon-essentials-packable-water",
+   "title": "Packable Puffer That Stuffs Into Your Bag 🧥",
+   "description": "A water-resistant puffer that packs down small and still takes the edge off a cold walk to the arena. An easy game day layer under a jacket or on its own. Winter stock thins out fast once the first real cold snap hits.",
+   "hashtags": [
+    "#ColdWeatherOutfits",
+    "#WinterOutfitsMen",
+    "#GameDayFit",
+    "#Under50Finds"
+   ],
+   "alt_text": "Men's packable water-resistant puffer jacket in a cold weather outfit",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/eddie-bauer-cirruslite-down",
+   "title": "Eddie Bauer Down Jacket — Gift-Worthy Warmth 🔥",
+   "description": "Real down warmth from Eddie Bauer in a lightweight jacket that works for the commute or the arena. Fits true to the brand's usual sizing and doubles as a gift. Down jackets at this level rarely stay in stock through December.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensWinterCoat",
+    "#WinterOutfitsMen",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's lightweight Eddie Bauer down jacket for winter",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$25–$60"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-4/columbia-voodoo-falls-590",
+   "title": "Columbia Turbodown Puffer — Warm Without the Bulk",
+   "description": "A Columbia puffer with Turbodown insulation: warm, light and built for real cold. Great for outdoor games, or a gift for the guy who always says he's fine. Sizes tend to move quickly once temps drop.",
+   "hashtags": [
+    "#MensWinterCoat",
+    "#ColdWeatherOutfits",
+    "#GiftsForHim",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's Columbia Voodoo Falls Turbodown puffer jacket",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$60–$100"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-2/pioneer-camp-down-puffer",
+   "title": "Hooded Down Puffer That's Actually Waterproof 💧",
+   "description": "A waterproof hooded down puffer that handles wet snow at an outdoor game and still looks clean with jeans. Rare to find real waterproofing in a puffer this easy to style. Cold-weather pieces sell through early.",
+   "hashtags": [
+    "#ColdWeatherOutfits",
+    "#WinterOutfitsMen",
+    "#HockeyGameOutfitMen",
+    "#Under50Finds"
+   ],
+   "alt_text": "Men's hooded waterproof down puffer jacket for outdoor winter games",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-5/reebok-stretch-quilted-hooded",
+   "title": "Reebok Quilted Puffer With Built-In Stretch",
+   "description": "A Reebok quilted hooded puffer with a bit of stretch so it moves with you. An easy game day or everyday layer under your winter jacket. Budget puffers in popular sizes go quickly in winter.",
+   "hashtags": [
+    "#Under50Finds",
+    "#WinterOutfitsMen",
+    "#MensWinterCoat",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Reebok stretch quilted hooded puffer jacket",
+   "board": "Game Day Outfits for Men",
+   "section": "Under $50"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-7/tacvasen-jacket-water-repellent",
+   "title": "Water-Repellent Hooded Jacket — Gift Idea Too 🎁",
+   "description": "A water-repellent hooded winter jacket that's practical, clean-looking and an easy gift for the guy who needs a real coat. Marked down right now. Discounted winter jackets disappear before the holidays.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#WinterOutfitsMen",
+    "#ColdWeatherOutfits",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's TACVASEN water-repellent hooded winter jacket",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$25–$60"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/alpine-swiss-luke-wool",
+   "title": "The Wool-Blend Overcoat That Looks Like It Cost More 🧥",
+   "description": "A wool-blend overcoat that dresses up jeans or a turtleneck instantly: sharp enough for dinner, warm enough for the walk home. Priced well under most overcoats. Good ones in common sizes go first once winter sets in.",
+   "hashtags": [
+    "#MensOvercoat",
+    "#WinterOutfitsMen",
+    "#DateNightOutfitMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's wool-blend overcoat styled for winter",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$60–$100"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/alpine-swiss-mason-wool",
+   "title": "Wool-Blend Pea Coat — The Classic Winter Layer",
+   "description": "A wool-blend pea coat with a timeless shape that layers easily over a sweater or hoodie. Works for the office, dinner or a holiday party. Pea coats in common sizes tend to sell out.",
+   "hashtags": [
+    "#MensWinterCoatOutfits",
+    "#WinterOutfitsMen",
+    "#MensStyle",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's wool-blend pea coat for winter dressing",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$60–$100"
+  },
+  {
+   "type": "product",
+   "id": "date-night/date-night-dec-7/wenven-stand-collar-fleece",
+   "title": "Faux Leather Jacket With a Fleece Lining 🖤",
+   "description": "A stand-collar faux leather jacket with a fleece lining: date-night sharp but warm enough for a Canadian winter. Black leather-look jackets move fast around the holidays.",
+   "hashtags": [
+    "#DateNightOutfitMen",
+    "#WinterOutfitsMen",
+    "#MensStyle",
+    "#Under50Finds"
+   ],
+   "alt_text": "Men's stand collar fleece-lined faux leather jacket for date night",
+   "board": "Business Casual Outfits for Men",
+   "section": "Date Night/Night Out"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/dockers-james-faux-leather",
+   "title": "Dockers Faux Leather Jacket — Date Night Ready",
+   "description": "A Dockers faux leather jacket with clean lines that pairs with a turtleneck or a tee. A night-out layer that doesn't look like it's trying too hard. Popular sizes in this style don't stay in stock long.",
+   "hashtags": [
+    "#DateNightOutfitMen",
+    "#NightOutOutfitsMen",
+    "#MensStyle",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Dockers faux leather jacket for night out",
+   "board": "Business Casual Outfits for Men",
+   "section": "Date Night/Night Out"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/alpine-swiss-letterman-varsity",
+   "title": "Varsity Letterman Jacket for Game Day 🏈",
+   "description": "A letterman varsity jacket that reads as an outfit, not a costume. Throw it over a hoodie for hockey nights, football Sundays or cold campus days. Varsity styles move fast every winter.",
+   "hashtags": [
+    "#GameDayFit",
+    "#WinterOutfitsMen",
+    "#MensStyle",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's letterman varsity jacket for game day",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Jersey Styling"
+  },
+  {
+   "type": "product",
+   "id": "budget/budget-dec-7/nautica-quarter-zip-sweater",
+   "title": "Nautica Quarter-Zip — The Easy Everyday Layer",
+   "description": "A Nautica quarter-zip sweater in a soft knit that dresses up or down. Wear it under a coat at game day or solo at the office. Name-brand layers at this level sell out in common sizes.",
+   "hashtags": [
+    "#Under50Finds",
+    "#MensOutfitUnder50",
+    "#WinterOutfitsMen",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's Nautica quarter-zip sweater",
+   "board": "Game Day Outfits for Men",
+   "section": "Under $50"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/lands-end-bedford-rib",
+   "title": "Lands' End Quarter Zip — Cozy Christmas Dinner Layer",
+   "description": "A Lands' End Bedford rib quarter zip with a soft, textured knit that looks sharp at family dinner. Great gift for the guy who lives in sweaters. Holiday knit sizes go quickly.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#WinterOutfitsMen",
+    "#MensStyle",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's Lands' End ribbed quarter zip pullover sweater",
+   "board": "Men's Fall Style Essentials",
+   "section": "Sweaters & Layers"
+  },
+  {
+   "type": "product",
+   "id": "business-casual/business-casual-dec-7/tommy-hilfiger-ribbed-1",
+   "title": "Tommy Hilfiger Ribbed Quarter-Zip for the Office 👔",
+   "description": "A Tommy Hilfiger ribbed quarter-zip that's office-ready and just as good over a collared shirt. Smart-casual without a tie. Name-brand knits like this don't last long.",
+   "hashtags": [
+    "#BusinessCasualOutfitsMen",
+    "#MensStyle",
+    "#WinterOutfitsMen",
+    "#GiftsForHim"
+   ],
+   "alt_text": "Men's Tommy Hilfiger ribbed quarter-zip sweater for business casual",
+   "board": "Business Casual Outfits for Men",
+   "section": "Shirts, Sweaters & Layers"
+  },
+  {
+   "type": "product",
+   "id": "casual/casual-dec-7/runcati-shawl-collar-cable",
+   "title": "Cable-Knit Shawl Cardigan — Cozy Dinner Fit 🎄",
+   "description": "A shawl collar cable knit cardigan: the grandpa-core layer that suddenly looks very put together. Great for family dinners and as a gift. Cardigan sizes sell out around the holidays.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#WinterOutfitsMen",
+    "#MensStyle",
+    "#OutfitIdeasMen"
+   ],
+   "alt_text": "Men's shawl collar cable knit cardigan for Christmas dinner",
+   "board": "Men's Fall Style Essentials",
+   "section": "Sweaters & Layers"
+  },
+  {
+   "type": "product",
+   "id": "casual/casual-dec-7/amazon-brand-listing-thermal",
+   "title": "Thermal Mock Turtleneck — The Layer Under Everything",
+   "description": "A thermal mock turtleneck slim enough to layer under a blazer or hoodie and warm enough to wear solo. Marked down right now. Basics like this restock slowly in winter.",
+   "hashtags": [
+    "#TurtleneckOutfitsMen",
+    "#WinterOutfitsMen",
+    "#Under20Finds",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's thermal mock turtleneck base layer",
+   "board": "Business Casual Outfits for Men",
+   "section": "Shirts, Sweaters & Layers"
+  },
+  {
+   "type": "product",
+   "id": "night-out/night-out-dec-7/herberton-fleece-lined-mock",
+   "title": "Fleece-Lined Mock Turtleneck — Warmth Inside 🔥",
+   "description": "A fleece-lined mock turtleneck: soft inside, clean outside. Dresses up under a blazer for NYE and works under a jacket day to day. Winter basics at this level don't hang around.",
+   "hashtags": [
+    "#TurtleneckOutfitsMen",
+    "#WinterOutfitsMen",
+    "#Under20Finds",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's fleece-lined mock turtleneck for layering",
+   "board": "Business Casual Outfits for Men",
+   "section": "Shirts, Sweaters & Layers"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-2/plaid-plain-baggy-wide",
+   "title": "Baggy Wide-Leg Jeans Everyone's Pairing With Boots",
+   "description": "Baggy wide-leg jeans, roomy through the leg and made for boots and chunky sneakers. The jean that makes any winter outfit look current. Popular washes go quickly in common sizes.",
+   "hashtags": [
+    "#StreetStyleMen",
+    "#MensStreetwear",
+    "#OutfitIdeasMen",
+    "#Under50Finds"
+   ],
+   "alt_text": "Men's baggy wide-leg jeans styled with winter boots",
+   "board": "Men's Fall Style Essentials",
+   "section": "Fall Pants & Bottoms"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7/comdecevis-relaxed-fit-baggy",
+   "title": "Relaxed Barrel Jeans — Easy Winter Layering 👖",
+   "description": "Relaxed fit baggy barrel jeans with a roomy, clean shape that works with winter layers. Pairs with Chelsea boots, sneakers and puffers. Barrel-cut styles sell through quickly.",
+   "hashtags": [
+    "#StreetStyleMen",
+    "#OutfitIdeasMen",
+    "#Under30Finds",
+    "#MensStyle"
+   ],
+   "alt_text": "Men's relaxed fit baggy barrel jeans",
+   "board": "Men's Fall Style Essentials",
+   "section": "Fall Pants & Bottoms"
+  },
+  {
+   "type": "product",
+   "id": "casual/casual-dec-7/kenneth-cole-york-tully",
+   "title": "Kenneth Cole Chelsea Boots That Do It All 🥾",
+   "description": "Kenneth Cole Tully Chelsea boots: sharp enough for dinner, solid enough for winter commutes. The one boot that works with jeans or chinos. Boot sizes in this style move quickly.",
+   "hashtags": [
+    "#ChelseaBootsMen",
+    "#MensWinterBoots",
+    "#DateNightOutfitMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Kenneth Cole Tully black leather Chelsea boots",
+   "board": "Business Casual Outfits for Men",
+   "section": "Shoes & Accessories"
+  },
+  {
+   "type": "product",
+   "id": "night-out/night-out-dec-7/calvin-klein-volminer-chelsea",
+   "title": "Calvin Klein Chelsea Boots — Black Leather, Clean Lines",
+   "description": "Calvin Klein black leather Chelsea boots with a dressy-casual look for work and weekends. Pairs with jeans, trousers and everything between. Sizes in this style go quickly.",
+   "hashtags": [
+    "#ChelseaBootsMen",
+    "#BusinessCasualOutfitsMen",
+    "#DateNightOutfitMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Calvin Klein black leather Chelsea boots",
+   "board": "Business Casual Outfits for Men",
+   "section": "Shoes & Accessories"
+  },
+  {
+   "type": "product",
+   "id": "formal/formal-dec-7/cole-haan-newmark-grand",
+   "title": "Cole Haan Water-Resistant Chelsea Boot — A Worthy Splurge",
+   "description": "Cole Haan Newmark Grand Chelsea boots, water resistant and built to last, now marked down. A splurge that dresses up any winter outfit. Premium boots in common sizes sell out.",
+   "hashtags": [
+    "#ChelseaBootsMen",
+    "#MensWinterBoots",
+    "#BusinessCasualOutfitsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Cole Haan Newmark Grand water-resistant Chelsea boots",
+   "board": "Business Casual Outfits for Men",
+   "section": "Shoes & Accessories"
+  },
+  {
+   "type": "product",
+   "id": "date-night/date-night-dec-7/kenneth-cole-reaction-hulard",
+   "title": "Chelsea Boots That Look Like They Cost Double",
+   "description": "Kenneth Cole Reaction Hulard Chelsea boots in black: sleek and easy to wear daily. A budget boot that doesn't look budget, marked down by about half. Sizes move quickly.",
+   "hashtags": [
+    "#ChelseaBootsMen",
+    "#MensWinterBoots",
+    "#Under100Finds",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Kenneth Cole Reaction Hulard black Chelsea boots",
+   "board": "Business Casual Outfits for Men",
+   "section": "Shoes & Accessories"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7/columbia-fairbanks-omni-heat",
+   "title": "Columbia Omni-Heat Boots — Hockey Game Ready 🏒",
+   "description": "Columbia Fairbanks Omni-Heat boots with reflective lining that holds heat through long standing-around game days. A solid pick for tailgates and winter hikes. Winter boot sizes sell out early.",
+   "hashtags": [
+    "#MensWinterBoots",
+    "#HockeyGameOutfitMen",
+    "#ColdWeatherOutfits",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's Columbia Fairbanks Omni-Heat winter boots",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-2/aleader-waterproof-insulated-boots",
+   "title": "Waterproof Insulated Winter Boots — Warm Feet ❄️",
+   "description": "ALEADER waterproof insulated winter boots: warm, grippy and ready for slush. A serious boot at a friendly price. Common sizes sell out before January.",
+   "hashtags": [
+    "#WaterproofWinterBootsMen",
+    "#MensWinterBoots",
+    "#Under50Finds",
+    "#ColdWeatherOutfits"
+   ],
+   "alt_text": "Men's ALEADER waterproof insulated winter boots",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-4/lands-end-waterproof-insulated",
+   "title": "Lands' End Snow Boots — Waterproof and Insulated",
+   "description": "Lands' End waterproof insulated snow boots from a brand known for cold-weather gear. Handles slush, ice and long walks. Snow boots at this level don't stay in stock for long.",
+   "hashtags": [
+    "#WaterproofWinterBootsMen",
+    "#MensWinterBoots",
+    "#Under50Finds",
+    "#ColdWeatherOutfits"
+   ],
+   "alt_text": "Men's Lands' End waterproof insulated snow boots",
+   "board": "Men's Fall Style Essentials",
+   "section": "Fall Footwear"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-3/nortiv-8-waterproof-snow",
+   "title": "Waterproof Snow Boots That Handle Icy Sidewalks ❄️",
+   "description": "NORTIV 8 waterproof winter snow boots: insulated and grippy for icy sidewalks. A budget-friendly boot for shoveling, game days and commuting. Popular sizes sell out as soon as it snows.",
+   "hashtags": [
+    "#WaterproofWinterBootsMen",
+    "#MensWinterBoots",
+    "#Under50Finds",
+    "#ColdWeatherOutfits"
+   ],
+   "alt_text": "Men's NORTIV 8 waterproof winter snow boots",
+   "board": "Men's Fall Style Essentials",
+   "section": "Fall Footwear"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-5/lacoste-carnaby-sneakers",
+   "title": "Lacoste Carnaby Sneakers — The Clean White Sneaker",
+   "description": "Lacoste Carnaby sneakers: a clean white sneaker that goes with everything from jeans to chinos. A great gift or everyday upgrade, marked down now. Popular sizes sell out fast.",
+   "hashtags": [
+    "#MensSneakers",
+    "#GiftsForHim",
+    "#OutfitIdeasMen",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's Lacoste Carnaby white sneakers",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$60–$100"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/bison-denim-sheepskin-leather",
+   "title": "Sheepskin Gloves With Touchscreen Fingertips 🧤",
+   "description": "Genuine sheepskin winter gloves with a warm lining and fingertips that work with your phone. A real stocking stuffer upgrade. Leather gloves sell quickly in December.",
+   "hashtags": [
+    "#MensLeatherGloves",
+    "#GiftsForHim",
+    "#Under25Gifts",
+    "#WinterOutfitsMen"
+   ],
+   "alt_text": "Men's sheepskin leather winter gloves with touchscreen fingertips",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "Under $25"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/amazon-brand-listing-genuine",
+   "title": "Cashmere-Feel Sheepskin Gloves — A Gift That Works 🎁",
+   "description": "Genuine sheepskin gloves with a soft cashmere-feel lining. A gift that feels premium without the premium price. Popular sizes run out near the holidays.",
+   "hashtags": [
+    "#MensLeatherGloves",
+    "#GiftsForHim",
+    "#WinterOutfitsMen",
+    "#Under50Finds"
+   ],
+   "alt_text": "Men's genuine sheepskin leather winter gloves",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$25–$60"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-2/isotoner-spandex-touchscreen-gloves",
+   "title": "Isotoner Touchscreen Gloves for Everyday Cold 🧤",
+   "description": "Isotoner stretch touchscreen gloves, water repellent and easy to wear all season. Light enough for commuting, warm enough for game days. Common sizes go quickly.",
+   "hashtags": [
+    "#MensWinterGloves",
+    "#Under25Gifts",
+    "#GiftsForHim",
+    "#ColdWeatherOutfits"
+   ],
+   "alt_text": "Men's isotoner water-repellent touchscreen gloves",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Stocking Stuffers Under $25"
+  },
+  {
+   "type": "product",
+   "id": "date-night/date-night-dec-7/fossil-minimalist-quartz-watch",
+   "title": "Fossil Minimalist Watch — A Gift That Looks Pricier ⌚",
+   "description": "A Fossil minimalist quartz watch with a clean face and black leather strap that works with a hoodie or a blazer. A gift that looks like it cost more, marked down now. Popular colourways run out around the holidays.",
+   "hashtags": [
+    "#MensWatchGift",
+    "#GiftsForHim",
+    "#MensWatchesUnder100",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's Fossil minimalist quartz watch with black leather strap",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$60–$100"
+  },
+  {
+   "type": "product",
+   "id": "business-casual/business-casual-dec-7/ben-nevis-minimalist-watch",
+   "title": "Minimalist Watch With a Leather Strap ⌚",
+   "description": "BEN NEVIS minimalist watch with an analog dial, date window and leather strap. An easy gift for dad, a boyfriend or yourself. Watches at this level rarely stay in stock around Christmas.",
+   "hashtags": [
+    "#MensWatchGift",
+    "#MensWatchesUnder100",
+    "#GiftsForHim",
+    "#Under50Finds"
+   ],
+   "alt_text": "Men's BEN NEVIS minimalist analog watch with leather strap",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$25–$60"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/golden-hour-slim-minimalist",
+   "title": "GOLDEN HOUR Slim Watch — Black Steel, Grey Hands",
+   "description": "A GOLDEN HOUR slim minimalist watch in black stainless steel with grey hands, marked down now. A gift that looks sharper than the price tag. Slim watches like this sell out in December.",
+   "hashtags": [
+    "#MensWatchGift",
+    "#MensWatchesUnder100",
+    "#GiftsForHim",
+    "#Under50Finds"
+   ],
+   "alt_text": "Men's GOLDEN HOUR slim black stainless steel watch",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$25–$60"
+  },
+  {
+   "type": "product",
+   "id": "budget/budget-dec-7/amazon-brand-listing-cashmere",
+   "title": "Cashmere-Feel Scarf — Stocking Stuffer Win 🧣",
+   "description": "A cashmere-feel winter scarf that's soft, long enough to wrap and an easy stocking stuffer. Looks like it costs three times more. Scarves like this move quickly in December.",
+   "hashtags": [
+    "#MensWinterScarf",
+    "#GiftsForHim",
+    "#Under25Gifts",
+    "#StockingStuffers"
+   ],
+   "alt_text": "Men's cashmere-feel winter scarf",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Stocking Stuffers Under $25"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7/amazon-brand-listing-beanie",
+   "title": "Beanie + Touchscreen Gloves Set — Gift Ready 🧤",
+   "description": "A beanie and touchscreen gloves set: matching, warm and a complete cold-weather gift. Easy stocking stuffer or last-minute present. Sets like this sell out in December.",
+   "hashtags": [
+    "#MensBeanie",
+    "#GiftsForHim",
+    "#Under25Gifts",
+    "#ColdWeatherOutfits"
+   ],
+   "alt_text": "Men's beanie and touchscreen gloves winter set",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Stocking Stuffers Under $25"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7/lallier-merino-wool-scarf",
+   "title": "Merino Wool Scarf in a Gift Box — Done in One Click 🎁",
+   "description": "A Lallier merino wool scarf in a gift box: soft, warm and ready to wrap. A premium-feeling gift without browsing for an hour. Gift-boxed scarves go fast around the holidays.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensWinterScarf",
+    "#Under50Gifts",
+    "#StockingStuffers"
+   ],
+   "alt_text": "Men's merino wool scarf in a gift box",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$25–$60"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-3/american-needle-officially-licensed",
+   "title": "NHL Terrain Knit Beanie — Rep Your Team 🏒",
+   "description": "An officially licensed NHL knit beanie: pick your team on the listing. Warm enough for outdoor games and a gift for the hockey guy. Team variants run out quickly midseason.",
+   "hashtags": [
+    "#HockeyGameOutfitMen",
+    "#MensBeanie",
+    "#GiftsForHim",
+    "#GameDayFit"
+   ],
+   "alt_text": "Officially licensed NHL knit beanie in team colours",
+   "board": "Game Day Outfits for Men",
+   "section": "Hockey Night"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-6/nba-premium-midtown-hoodie",
+   "title": "NBA Premium Hoodie — Pick Your Team 🏀",
+   "description": "An NBA Premium Midtown hoodie, marked down now: choose your team on the listing. Comfortable for court-side nights or couch-side games. Popular teams sell out fast.",
+   "hashtags": [
+    "#NBAJerseyOutfitMen",
+    "#GameDayFit",
+    "#GiftsForHim",
+    "#Under50Finds"
+   ],
+   "alt_text": "NBA Premium Midtown hoodie in team colours",
+   "board": "Game Day Outfits for Men",
+   "section": "Basketball Styling"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-7/nfl-charcoal-pullover-gameday",
+   "title": "NFL Gameday Fleece Hoodie — Playoff-Ready 🏈",
+   "description": "An NFL charcoal pullover gameday fleece hoodie, marked down now: choose your team. Fan gear that still looks like an outfit. Playoff-week stock tends to disappear.",
+   "hashtags": [
+    "#NFLPlayoffOutfitMen",
+    "#GameDayFit",
+    "#GiftsForHim",
+    "#FootballGameOutfit"
+   ],
+   "alt_text": "NFL charcoal pullover gameday fleece hoodie",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Gear"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/ultra-game-nfl-premium",
+   "title": "NFL Ultra Soft Hoodie — Team Pride, Zero Cringe 🏈",
+   "description": "An NFL Premium Ultra Soft hoodie in a super soft feel, marked down now: pick your team. A gift for the fan who lives in a hoodie. Team sizes get limited near playoffs.",
+   "hashtags": [
+    "#NFLPlayoffOutfitMen",
+    "#GiftsForHim",
+    "#GameDayFit",
+    "#SundayFootballOutfit"
+   ],
+   "alt_text": "NFL premium ultra soft team hoodie",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Gear"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-7/foco-nfl-team-logo",
+   "title": "NFL Team Gaiter — Keep Your Face Warm at the Game 🧣",
+   "description": "An NFL team logo winter gaiter/balaclava that covers neck and face on freezing tailgates. An easy fan gift too. Team variants sell out fast in playoff season.",
+   "hashtags": [
+    "#FootballGameOutfitWinter",
+    "#GiftsForHim",
+    "#TailgateOutfitMen",
+    "#GameDayFit"
+   ],
+   "alt_text": "NFL team logo winter gaiter and balaclava",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Gear"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7/fanatics-montreal-canadiens-breakaway",
+   "title": "Canadiens Home Jersey — The Red Every Habs Fan Wants 🏒",
+   "description": "A Montreal Canadiens Breakaway home jersey, marked down now. Pair it with jeans and boots for the arena. Home jerseys sell out fast near playoff time.",
+   "hashtags": [
+    "#HockeyJerseyOutfitMen",
+    "#CanadiensJerseyOutfit",
+    "#GameDayFit",
+    "#GiftsForHim"
+   ],
+   "alt_text": "Montreal Canadiens red Breakaway home jersey",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Jersey Styling"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-2/fanatics-connor-mcdavid-edmonton",
+   "title": "McDavid Oilers Jersey — The Real Deal 🏒",
+   "description": "A Connor McDavid Edmonton Oilers Home Premium jersey: the one everyone's looking for and an easy gift for the Oilers fan. McDavid jerseys sell through quickly.",
+   "hashtags": [
+    "#HockeyJerseyOutfitMen",
+    "#OilersJerseyOutfit",
+    "#GameDayFit",
+    "#GiftsForHim"
+   ],
+   "alt_text": "Connor McDavid Edmonton Oilers royal blue home premium jersey",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Jersey Styling"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-5/mitchell-ness-vince-carter",
+   "title": "Vince Carter Raptors Throwback Jersey 🏀",
+   "description": "A Vince Carter Toronto Raptors 1998-99 Swingman jersey from Mitchell & Ness: a throwback that still turns heads. Pair it with jeans and a bomber. Throwback sizes sell out fast.",
+   "hashtags": [
+    "#NBAJerseyOutfitMen",
+    "#RaptorsJerseyOutfit",
+    "#GameDayFit",
+    "#GiftsForHim"
+   ],
+   "alt_text": "Vince Carter Toronto Raptors 1998-99 purple swingman jersey",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Jersey Styling"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-4/47-vancouver-canucks-mvp",
+   "title": "'47 Canucks MVP Cap — A Subtle Fan Piece 🏒",
+   "description": "A '47 Vancouver Canucks MVP cap in black, marked down now: a subtle fan piece that works with any outfit and an easy gift for the Canucks fan. Popular caps sell out fast.",
+   "hashtags": [
+    "#HockeyGameOutfitMen",
+    "#CanucksGear",
+    "#GiftsForHim",
+    "#GameDayFit"
+   ],
+   "alt_text": "Black '47 Vancouver Canucks MVP cap",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Gear"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-3/47-pittsburgh-penguins-headline",
+   "title": "Penguins Pullover Hoodie — Black and Gold Game Day 🏒",
+   "description": "A '47 Pittsburgh Penguins Headline pullover hoodie: warm, comfy and ready for the arena. A great gift for a Pens fan. Sizes in team hoodies go quickly.",
+   "hashtags": [
+    "#HockeyJerseyOutfitMen",
+    "#GameDayFit",
+    "#GiftsForHim",
+    "#HockeyGameOutfitMen"
+   ],
+   "alt_text": "'47 Pittsburgh Penguins pullover hoodie",
+   "board": "Game Day Outfits for Men",
+   "section": "Hockey Night"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/every-man-jack-daily",
+   "title": "Every Man Jack Face Wash + Moisturizer Duo 🧴",
+   "description": "A face wash and moisturizer bundle from Every Man Jack: a simple routine for guys who skip skincare and an easy stocking stuffer. Marked down now. Grooming gift sets sell fast in December.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensSkincare",
+    "#StockingStuffers",
+    "#Under25Gifts"
+   ],
+   "alt_text": "Every Man Jack men's daily face wash and moisturizer bundle",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Skincare for Men"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/hommeface-daily-trio-3",
+   "title": "3-Step Skincare Trio — Simple Routine for Guys",
+   "description": "HOMMEFACE Daily Trio: a 3-step skincare routine to cleanse, treat and moisturize in minutes. A gift for the guy who has everything, marked down now. Sets like this sell out around the holidays.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensSkincare",
+    "#BirthdayGiftsForHim",
+    "#Under50Gifts"
+   ],
+   "alt_text": "HOMMEFACE men's 3-step daily skincare trio",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Skincare for Men"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/tiege-hanley-essential-skin",
+   "title": "Tiege Hanley 30-Day Skincare Set — Gift Idea 🎁",
+   "description": "Tiege Hanley's essential 30-day men's skin care set: a full routine in one box, marked down now. Skip the guesswork for the guy on your list. Skincare gift sets sell out fast in December.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensSkincare",
+    "#BirthdayGiftsForHim",
+    "#Under50Gifts"
+   ],
+   "alt_text": "Tiege Hanley essential men's 30-day skin care set",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Skincare for Men"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/every-man-jack-beard",
+   "title": "Sandalwood Beard Care Kit — Wash, Oil & Balm 🧔",
+   "description": "Every Man Jack's sandalwood beard care kit with wash, oil and balm in one set, marked down now. A gift for the bearded guy who's always borrowing yours. Beard sets sell fast near Christmas.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#BeardCareKit",
+    "#MensGrooming",
+    "#Under50Gifts"
+   ],
+   "alt_text": "Every Man Jack sandalwood beard care kit",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Beard & Shaving Kits"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/proraso-beard-care-kit",
+   "title": "Proraso Beard Care Gift Set — Italian Classic 🧔",
+   "description": "The Proraso beard care gift set: a barbershop-style classic, marked down now. A gift for the guy with a serious beard. Gift sets sell out fast in December.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#BeardCareKit",
+    "#MensGrooming",
+    "#Under50Gifts"
+   ],
+   "alt_text": "Proraso men's beard care gift set",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Beard & Shaving Kits"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/viking-revolution-solid-cologne",
+   "title": "8-Piece Solid Cologne Set — Easy Gift 🎁",
+   "description": "Viking Revolution solid cologne set (8 pieces): small, travel-friendly and easy to gift. A stocking stuffer with lots of variety, marked down now. Solid cologne sets sell out near Christmas.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#ColognesForMen",
+    "#StockingStuffers",
+    "#Under25Gifts"
+   ],
+   "alt_text": "Viking Revolution 8-piece solid cologne set",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Cologne & Fragrance"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/gb-manicure-kit-tsa",
+   "title": "TSA-Friendly Manicure Kit — Travel Gift 🧳",
+   "description": "A GB for Men TSA-compliant manicure kit: compact, travel-ready and a real stocking stuffer, marked down now. For the guy who always has a hangnail. Small gifts like this sell out in December.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#StockingStuffers",
+    "#Under25Gifts",
+    "#MensGrooming"
+   ],
+   "alt_text": "GB for Men TSA compliant manicure kit",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Stocking Stuffers Under $25"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/zitahli-adjustable-leather-ratchet",
+   "title": "Leather Ratchet Belt — No Holes, Perfect Fit",
+   "description": "A Zitahli adjustable leather ratchet belt with no holes, so it fits perfectly. An easy stocking stuffer that gets used every day, marked down now. Belts at this level don't stay long.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#StockingStuffers",
+    "#Under25Gifts",
+    "#MensAccessories"
+   ],
+   "alt_text": "Zitahli adjustable leather ratchet belt for men",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Stocking Stuffers Under $25"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-2/rockdove-sherpa-lined-memory",
+   "title": "RockDove Sherpa Slippers — The Comfiest Gift",
+   "description": "RockDove sherpa-lined memory foam clog slippers: warm, soft and easy to wear, marked down now. A comfy gift. Slippers sell out in popular sizes around Christmas.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensSlippers",
+    "#Under25Gifts",
+    "#StockingStuffers"
+   ],
+   "alt_text": "Men's RockDove sherpa-lined memory foam clog slippers",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Slippers & Loungewear"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/project-cloud-genuine-leather",
+   "title": "Genuine Leather Slippers — Dad's Gift Sorted 🎁",
+   "description": "PROJECT CLOUD genuine leather memory foam slippers: a nicer slipper for the guy who deserves it, marked down now. Leather slippers sell out near Christmas.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensSlippers",
+    "#Under50Gifts",
+    "#ChristmasGiftsForDad"
+   ],
+   "alt_text": "Men's PROJECT CLOUD genuine leather memory foam moccasin slippers",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Slippers & Loungewear"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/veracosy-corduroy-memory-foam",
+   "title": "Corduroy Slippers — Cozy Gift That Gets Used",
+   "description": "VeraCosy corduroy memory foam slip-on slippers: machine washable, non-slip and warm, marked down now. A gift that's cheap and actually used. Sizes sell out in December.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensSlippers",
+    "#Under25Gifts",
+    "#StockingStuffers"
+   ],
+   "alt_text": "Men's VeraCosy corduroy memory foam slippers",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Slippers & Loungewear"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/coofandy-slim-fit-sport",
+   "title": "COOFANDY Slim Blazer — NYE Fit Done 🥂",
+   "description": "A COOFANDY slim-fit one-button sport coat, marked down now: sharp, comfortable and ready for NYE. Pair it with a turtleneck and boots. Popular blazers sell out fast near the holidays.",
+   "hashtags": [
+    "#NewYearsEveOutfitMen",
+    "#BlazerOutfitsMen",
+    "#MensStyle",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's COOFANDY slim fit one-button sport coat for New Year's Eve",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "New Year's Eve Style"
+  },
+  {
+   "type": "product",
+   "id": "formal/formal-dec-7/coofandy-casual-knit-blazer",
+   "title": "Knit Blazer for Holiday Parties 🎄",
+   "description": "A COOFANDY casual knit blazer, marked down now: structured but comfy for long party nights. Works with jeans or chinos. Holiday-ready sizes sell out quickly.",
+   "hashtags": [
+    "#HolidayPartyOutfitMen",
+    "#BlazerOutfitsMen",
+    "#MensStyle",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's COOFANDY casual knit blazer for holiday party",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "Holiday Party Style"
+  },
+  {
+   "type": "product",
+   "id": "night-out/night-out-dec-7/coofandy-slim-fit-suit",
+   "title": "Navy Slim-Fit Suit Jacket — NYE Ready 🥂",
+   "description": "A COOFANDY slim-fit suit jacket, marked down now: sharp on its own or with jeans. A clean option for NYE or dinner. Blazers in common sizes go quickly.",
+   "hashtags": [
+    "#NewYearsEveOutfitMen",
+    "#BlazerOutfitsMen",
+    "#MensStyle",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's COOFANDY navy slim fit suit jacket",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "New Year's Eve Style"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/amazon-brand-listing-slim",
+   "title": "Slim Blazer for NYE — The Budget Win 🥂",
+   "description": "A slim-fit one-button blazer, marked down now: an easy upgrade for a party outfit that wears with jeans or dress pants. Budget blazers sell out in December.",
+   "hashtags": [
+    "#NewYearsEveOutfitMen",
+    "#BlazerOutfitsMen",
+    "#Under50Finds",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's slim fit one-button blazer for New Year's Eve",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "New Year's Eve Style"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-3/marvello-homme-outdoor-padded",
+   "title": "Padded Winter Coat at CA$50.23 — Warm for Game Day 🧥",
+   "description": "A SHEIN Marvello Homme padded winter coat for CA$50.23, down from CA$51.78. Thick fill for freezing arenas and tailgates, easy over a hoodie. Winter coats in common sizes sell out quickly.",
+   "hashtags": [
+    "#ColdWeatherOutfits",
+    "#MensWinterCoat",
+    "#WinterOutfitsMen",
+    "#Under100Finds"
+   ],
+   "alt_text": "Men's SHEIN Marvello Homme winter padded coat",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "product",
+   "id": "streetwear/streetwear-dec-7-2/shein-unbranded-thermal-lined",
+   "title": "Thermal-Lined Outdoor Jacket CA$52.06 — Gift Idea 🎁",
+   "description": "A thermal-lined outdoor jacket for CA$52.06, down from CA$65.08 — built for cold-weather outdoor days. An easy gift for the guy who's always outside. Winter jackets sell through quickly in December.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#WinterOutfitsMen",
+    "#ColdWeatherOutfits",
+    "#DealAlert"
+   ],
+   "alt_text": "Men's SHEIN thermal lined outdoor winter jacket",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/manfinity-mode-black-double",
+   "title": "Belted Double-Breasted Trench at CA$46.49 — Holiday Party Layer",
+   "description": "A Manfinity Mode double-breasted belted trench for CA$46.49, down from CA$61.98. Instantly dresses up a turtleneck and dark jeans for holiday parties. Dressy outerwear like this sells out near the holidays.",
+   "hashtags": [
+    "#HolidayPartyOutfitMen",
+    "#MensOvercoat",
+    "#WinterOutfitsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's double-breasted belted trench coat for holiday party",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "Holiday Party Style"
+  },
+  {
+   "type": "product",
+   "id": "business-casual/business-casual-dec-7/manfinity-homme-pocket-button",
+   "title": "Business Casual Overcoat at CA$57.90 👔",
+   "description": "A Manfinity Homme pocket button overcoat for CA$57.90, down from CA$59.08. Clean lines for the office commute over a sweater and chinos. Overcoats in common sizes go quickly in winter.",
+   "hashtags": [
+    "#BusinessCasualOutfitsMen",
+    "#MensOvercoat",
+    "#WinterOutfitsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Manfinity Homme button overcoat for business casual",
+   "board": "Business Casual Outfits for Men",
+   "section": "Business Casual Outfits"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/calvornis-long-sleeve-lapel",
+   "title": "Lapel Overcoat for CA$35.76 — Under CA$40 Winter Look",
+   "description": "A Calvornis lapel overcoat for CA$35.76, down from CA$47.68. Tailored shape that makes a basic outfit look put together. Overcoats this cheap sell out fast.",
+   "hashtags": [
+    "#MensOvercoat",
+    "#WinterOutfitsMen",
+    "#Under50Finds",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Calvornis lapel overcoat for winter",
+   "board": "Game Day Outfits for Men",
+   "section": "Under $50"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-4/calvornis-half-zipper-stand",
+   "title": "Half-Zip Sweatshirt for CA$18.86 — Game Day Layer",
+   "description": "A Calvornis half-zip stand collar sweatshirt for CA$18.86, down from CA$23.58. A comfy layer under a puffer or by itself at the arena. Under-CA$20 basics sell out quickly.",
+   "hashtags": [
+    "#MensOutfitUnder50",
+    "#WinterOutfitsMen",
+    "#Under20Finds",
+    "#GameDayFit"
+   ],
+   "alt_text": "Men's Calvornis half-zip stand collar sweatshirt",
+   "board": "Game Day Outfits for Men",
+   "section": "Under $50"
+  },
+  {
+   "type": "product",
+   "id": "formal/formal-dec-7/calvornis-brown-turtleneck-sweater",
+   "title": "Brown Turtleneck at CA$26.22 — Thermal Lined for Winter",
+   "description": "A Calvornis brown thermal-lined turtleneck for CA$26.22, down from CA$32.78. Warm, clean and ready for Christmas dinner or a date night. Popular colours sell out in December.",
+   "hashtags": [
+    "#TurtleneckOutfitsMen",
+    "#DateNightOutfitMen",
+    "#WinterOutfitsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Calvornis brown thermal-lined turtleneck sweater",
+   "board": "Men's Fall Style Essentials",
+   "section": "Sweaters & Layers"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/manfinity-homme-knitted-sweater",
+   "title": "Thermal Knit Sweater for CA$32.86 👔",
+   "description": "A Manfinity Homme thermal knit sweater for CA$32.86, down from CA$41.68. Layers well under a blazer or coat for the office. Knitwear sizes sell out through winter.",
+   "hashtags": [
+    "#BusinessCasualOutfitsMen",
+    "#WinterOutfitsMen",
+    "#MensStyle",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Manfinity Homme thermal knit sweater for business casual",
+   "board": "Business Casual Outfits for Men",
+   "section": "Shirts, Sweaters & Layers"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/shein-unbranded-leather-upper",
+   "title": "Leather Upper Slippers CA$11.78 — Stocking Stuffer Win",
+   "description": "SHEIN leather upper slippers for CA$11.78, down from CA$15.70. A cheap, comfy gift that actually gets worn. Slippers at this price sell out in December.",
+   "hashtags": [
+    "#GiftsForHim",
+    "#MensSlippers",
+    "#Under25Gifts",
+    "#StockingStuffers"
+   ],
+   "alt_text": "Men's SHEIN leather upper slippers",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Slippers & Loungewear"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-6/shein-unbranded-1pc-ribbed",
+   "title": "Knit Fisherman Beanie for CA$4.96 — Under CA$5 Toque 🧢",
+   "description": "A ribbed knit fisherman beanie (toque) for CA$4.96, down from CA$5.50. Cheap enough to buy two and warm enough for outdoor games. Beanies like this go fast in winter.",
+   "hashtags": [
+    "#MensBeanie",
+    "#Under20Finds",
+    "#StockingStuffers",
+    "#WinterOutfitsMen"
+   ],
+   "alt_text": "Men's ribbed knit fisherman beanie toque",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "product",
+   "id": "streetwear/streetwear-dec-7-2/shein-unbranded-1-pair",
+   "title": "Ski Gloves for CA$8.72 — Under CA$10 Gift 🧤",
+   "description": "SHEIN ski gloves for CA$8.72, down from CA$10.90 — warm, grippy and ideal for snow days. A stocking stuffer under CA$10. Cold-weather gear at this price sells out quickly.",
+   "hashtags": [
+    "#MensWinterGloves",
+    "#StockingStuffers",
+    "#Under25Gifts",
+    "#GiftsForHim"
+   ],
+   "alt_text": "Men's SHEIN ski gloves for winter",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/calvornis-pointed-lapel-single",
+   "title": "Pointed Lapel Suit Blazer at CA$24.58 🥂",
+   "description": "A Calvornis pointed lapel suit blazer for CA$24.58 — a party-ready layer at a low price. Pair with a turtleneck and jeans for a holiday party. Budget blazers sell out in December.",
+   "hashtags": [
+    "#HolidayPartyOutfitMen",
+    "#BlazerOutfitsMen",
+    "#Under50Finds",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Men's Calvornis pointed lapel suit blazer for holiday party",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "Holiday Party Style"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-3/house-blanks-4007-quarter",
+   "title": "House of Blanks Quarter-Zip at CA$135 — Canadian-Made Splurge 🍁",
+   "description": "The House of Blanks 4007 quarter zip sweatshirt in Forest Green for CA$135. Premium heavyweight basics from a Canadian brand — a splurge gift. Colourways sell out around the holidays.",
+   "hashtags": [
+    "#MadeInCanadaGifts",
+    "#GiftsForHim",
+    "#CanadianMensClothingBrands",
+    "#MensStyle"
+   ],
+   "alt_text": "Men's House of Blanks forest green quarter zip sweatshirt",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "Splurge $100+"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-4/house-blanks-4009-relaxed",
+   "title": "Relaxed Fleece Crewneck CA$90 (Down From CA$120) 🍁",
+   "description": "The House of Blanks 4009 relaxed fit fleece crewneck in Off Black for CA$90, down from CA$120. A cosy, quality Canadian-brand crewneck that works as a gift. Sizes sell out at this discount.",
+   "hashtags": [
+    "#MadeInCanadaGifts",
+    "#GiftsForHim",
+    "#CanadianMensClothingBrands",
+    "#MensStyle"
+   ],
+   "alt_text": "Men's House of Blanks off black relaxed fleece crewneck",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$60–$100"
+  },
+  {
+   "type": "product",
+   "id": "streetwear/streetwear-dec-7/house-blanks-3008-pullover",
+   "title": "Black Pullover Hoodie CA$101.25 — 25% Off 🍁",
+   "description": "The House of Blanks 3008 pullover hoodie in Off Black for CA$101.25, down from CA$135. Heavyweight, clean and easy to wear all winter. Discounted sizes move quickly.",
+   "hashtags": [
+    "#MadeInCanadaGifts",
+    "#GiftsForHim",
+    "#CanadianMensClothingBrands",
+    "#MensStyle"
+   ],
+   "alt_text": "Men's House of Blanks off black pullover hoodie",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "Splurge $100+"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-4/house-blanks-3013-relaxed",
+   "title": "Sage Fleece Hoodie CA$101.25 — Canadian Brand 🍁",
+   "description": "The House of Blanks 3013 relaxed fit fleece hoodie in Sage for CA$101.25, down from CA$135. A soft, muted colour that goes with everything. Popular colourways run out around Christmas.",
+   "hashtags": [
+    "#MadeInCanadaGifts",
+    "#GiftsForHim",
+    "#CanadianMensClothingBrands",
+    "#MensStyle"
+   ],
+   "alt_text": "Men's House of Blanks sage relaxed fleece hoodie",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "Splurge $100+"
+  },
+  {
+   "type": "product",
+   "id": "gameday/gameday-dec-7-6/house-blanks-7013-straight",
+   "title": "Straight-Leg Navy Sweatpants CA$97.50 🍁",
+   "description": "The House of Blanks 7013 straight leg sweatpant in Navy for CA$97.50, down from CA$130. A cleaner sweatpant that works for lounging or errands. Discounted sizes sell out quickly.",
+   "hashtags": [
+    "#MadeInCanadaGifts",
+    "#GiftsForHim",
+    "#CanadianMensClothingBrands",
+    "#MensStyle"
+   ],
+   "alt_text": "Men's House of Blanks navy straight leg sweatpants",
+   "board": "Christmas Gifts for Men 2026",
+   "section": "$60–$100"
+  },
+  {
+   "type": "product",
+   "id": "trending-products/trending-products-dec-7-4/house-blanks-9005-fine",
+   "title": "Knit Beanie (Toque) for CA$10 — Canadian Stocking Stuffer 🍁",
+   "description": "The House of Blanks fine knit beanie (toque) in Grey Neon for CA$10, down from CA$25. A bold stocking stuffer under CA$15. Colour pops like this sell out in December.",
+   "hashtags": [
+    "#StockingStuffers",
+    "#MadeInCanadaGifts",
+    "#GiftsForHim",
+    "#Under25Gifts"
+   ],
+   "alt_text": "Men's House of Blanks grey fine knit beanie toque",
+   "board": "Men's Grooming & Gift Sets",
+   "section": "Stocking Stuffers Under $25"
+  },
+  {
+   "type": "outfit",
+   "id": "gameday/gameday-dec-7",
+   "title": "Habs Game Night Fit: Jersey, Baggy Jeans & Boots 🏒",
+   "description": "What to wear to a hockey game in a Canadiens jersey: baggy jeans, insulated boots and a packable puffer for the walk in. Already own the jeans? Just add the jersey. Cold-weather arena season is here, so build the look now.",
+   "hashtags": [
+    "#HockeyJerseyOutfitMen",
+    "#WhatToWearToAHockeyGame",
+    "#CanadiensJerseyOutfit",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Canadiens jersey outfit with puffer, baggy jeans and winter boots",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Jersey Styling"
+  },
+  {
+   "type": "outfit",
+   "id": "gameday/gameday-dec-7-2",
+   "title": "Oilers Jersey Outfit: Wear It Like You Mean It 🏒",
+   "description": "A Connor McDavid Oilers jersey styled with a hooded puffer, wide-leg jeans and warm waterproof boots — dressed up enough to look like an outfit, warm enough for the walk in. Already own the jeans? Just add the jersey. Playoff-push season is the time to lock in your game night look.",
+   "hashtags": [
+    "#HockeyJerseyOutfitMen",
+    "#OilersJerseyOutfit",
+    "#WhatToWearToAHockeyGame",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Oilers McDavid jersey outfit with puffer, wide-leg jeans and winter boots",
+   "board": "Game Day Outfits for Men",
+   "section": "Team Jersey Styling"
+  },
+  {
+   "type": "outfit",
+   "id": "gameday/gameday-dec-7-3",
+   "title": "Black & Gold Penguins Hockey Night Look 🏒",
+   "description": "A Penguins hoodie, padded coat, baggy jeans and snow boots in black and gold — warm, comfy and clearly on your team. Already own the jeans? Just swap in the hoodie. Cold-weather hockey season is here, so get your arena layers sorted.",
+   "hashtags": [
+    "#HockeyGameOutfitMen",
+    "#HockeyJerseyOutfitMen",
+    "#ColdWeatherOutfits",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Penguins black and gold hoodie outfit with padded coat and snow boots",
+   "board": "Game Day Outfits for Men",
+   "section": "Hockey Night"
+  },
+  {
+   "type": "outfit",
+   "id": "gameday/gameday-dec-7-4",
+   "title": "Canucks Blue & Green: Cold-Weather Hockey Fit 🧢",
+   "description": "A Canucks cap, Turbodown puffer, half-zip, barrel jeans and waterproof boots — a team-colour outfit that doesn't feel like a costume. Already own the jeans? Just add the cap. Hockey winter is the right time to lock in a warm look.",
+   "hashtags": [
+    "#HockeyGameOutfitMen",
+    "#WhatToWearToAHockeyGame",
+    "#ColdWeatherOutfits",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Canucks cap outfit with puffer, half-zip sweatshirt and barrel jeans",
+   "board": "Game Day Outfits for Men",
+   "section": "Hockey Night"
+  },
+  {
+   "type": "outfit",
+   "id": "gameday/gameday-dec-7-5",
+   "title": "Raptors Throwback Jersey Fit — Basketball Game Night 🏀",
+   "description": "A Vince Carter Raptors throwback with baggy jeans, a quilted puffer and clean white sneakers — an easy basketball game outfit. Already own the jeans? Just add the jersey. Raptors winter home games are the moment to wear it.",
+   "hashtags": [
+    "#BasketballGameOutfitMen",
+    "#NBAJerseyOutfitMen",
+    "#RaptorsJerseyOutfit",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Raptors Vince Carter throwback jersey outfit with puffer, jeans and white sneakers",
+   "board": "Game Day Outfits for Men",
+   "section": "Basketball Styling"
+  },
+  {
+   "type": "outfit",
+   "id": "gameday/gameday-dec-7-6",
+   "title": "Court-Side Comfort: NBA Hoodie, Sweats & Sneakers 🏀",
+   "description": "An NBA hoodie, navy sweatpants, white sneakers and a ribbed beanie for relaxed court-side style. Comfortable, clean and easy to repeat all winter. Already own the sweats? Just add the hoodie. Mid-season is the best time to refresh your game day look.",
+   "hashtags": [
+    "#BasketballGameOutfitMen",
+    "#NBAJerseyOutfitMen",
+    "#GameDayStreetwearMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "NBA hoodie outfit with navy sweatpants, white sneakers and beanie",
+   "board": "Game Day Outfits for Men",
+   "section": "Basketball Styling"
+  },
+  {
+   "type": "outfit",
+   "id": "gameday/gameday-dec-7-7",
+   "title": "NFL Playoff Watch Day Fit: Hoodie, Jacket & Boots 🏈",
+   "description": "An NFL gameday hoodie under a water-repellent jacket with baggy jeans, snow boots and a team gaiter — warm for the tailgate, no social risk about what to wear. Already own the jeans? Just add the hoodie. Playoff season is the time to lock in your watch day look.",
+   "hashtags": [
+    "#NFLPlayoffOutfitMen",
+    "#FootballGameOutfitWinter",
+    "#SuperBowlPartyOutfitMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "NFL playoff watch day outfit with hoodie, water-repellent jacket and snow boots",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "outfit",
+   "id": "casual/casual-dec-7",
+   "title": "Christmas Dinner Outfit: Cardigan, Turtleneck & Chelsea Boots 🎄",
+   "description": "A cable knit cardigan over a thermal turtleneck with relaxed jeans and Chelsea boots — cozy, put-together and easy to wear all night. Already own the jeans? Just add the cardigan. Holiday dinners are coming, so plan the look now.",
+   "hashtags": [
+    "#ChristmasOutfitMen",
+    "#FamilyDinnerOutfitMen",
+    "#ChelseaBootsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Christmas dinner outfit with cardigan, mock turtleneck, jeans and Chelsea boots",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "Holiday Party Style"
+  },
+  {
+   "type": "outfit",
+   "id": "formal/formal-dec-7",
+   "title": "Office Holiday Party Outfit: Knit Blazer + Turtleneck 🥂",
+   "description": "A knit blazer over a brown turtleneck with wide-leg jeans and Chelsea boots — party-ready without a full suit. Already own the jeans? Just add the blazer. Holiday party season is on, so get the look sorted early.",
+   "hashtags": [
+    "#HolidayPartyOutfitMen",
+    "#BlazerOutfitsMen",
+    "#TurtleneckOutfitsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Office holiday party outfit with knit blazer, turtleneck, jeans and Chelsea boots",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "Holiday Party Style"
+  },
+  {
+   "type": "outfit",
+   "id": "night-out/night-out-dec-7",
+   "title": "New Year's Eve Look: Navy Blazer, Turtleneck & Boots ✨",
+   "description": "A slim navy blazer over a fleece-lined turtleneck with barrel jeans and black Chelsea boots — sharp for the countdown and warm for the walk to the party. Already own the jeans? Just add the blazer. NYE is a few weeks out, so plan the look now.",
+   "hashtags": [
+    "#NewYearsEveOutfitMen",
+    "#BlazerOutfitsMen",
+    "#ChelseaBootsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "New Year's Eve outfit with navy blazer, turtleneck, jeans and Chelsea boots",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "New Year's Eve Style"
+  },
+  {
+   "type": "outfit",
+   "id": "date-night/date-night-dec-7",
+   "title": "Winter Date Night Outfit: Leather Jacket & Chelsea Boots 🖤",
+   "description": "A fleece-lined faux leather jacket over a turtleneck with wide-leg jeans, Chelsea boots and a minimalist watch — confident without trying too hard. Already own the jeans? Just add the jacket. Date night season runs right through Valentine's, so build it now.",
+   "hashtags": [
+    "#DateNightOutfitMen",
+    "#ValentinesDayOutfitMen",
+    "#ChelseaBootsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Winter date night outfit with faux leather jacket, turtleneck, jeans and Chelsea boots",
+   "board": "Business Casual Outfits for Men",
+   "section": "Date Night/Night Out"
+  },
+  {
+   "type": "outfit",
+   "id": "business-casual/business-casual-dec-7",
+   "title": "Business Casual Winter Outfit: Overcoat, Quarter-Zip & Chelseas 👔",
+   "description": "An overcoat, ribbed quarter-zip, barrel jeans and Cole Haan Chelsea boots with a minimalist watch — a smart-casual workday look that handles the cold. Already own the jeans? Just add the quarter-zip. Winter work weeks are here, so plan your rotation.",
+   "hashtags": [
+    "#BusinessCasualOutfitsMen",
+    "#WorkOutfitsMen",
+    "#WinterOutfitsMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Business casual winter outfit with overcoat, quarter-zip, jeans and Chelsea boots",
+   "board": "Business Casual Outfits for Men",
+   "section": "Business Casual Outfits"
+  },
+  {
+   "type": "outfit",
+   "id": "streetwear/streetwear-dec-7",
+   "title": "Winter Skate-Style Streetwear: Hoodie, Baggy Jeans, Sneakers",
+   "description": "A black hoodie, wide-leg jeans, white sneakers, a ribbed beanie and a quilted puffer — layered streetwear that handles cold days. Already own the jeans? Just add the hoodie. Winter streetwear is trending, so layer up now.",
+   "hashtags": [
+    "#StreetStyleMen",
+    "#MensStreetwear",
+    "#SkaterOutfitMen",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Winter skate streetwear outfit with hoodie, baggy jeans, sneakers and beanie",
+   "board": "Fall Casual Outfits for Men",
+   "section": "Layered Casual Looks"
+  },
+  {
+   "type": "outfit",
+   "id": "streetwear/streetwear-dec-7-2",
+   "title": "Ski Day Streetwear: Thermal Jacket, Gloves & Snow Boots ❄️",
+   "description": "A thermal-lined outdoor jacket, half-zip, ski gloves, insulated boots and a team gaiter — a ski day or snowy tailgate look that still looks styled. Already own the jacket? Swap in the layers you like. Snow season is starting, so get the layers ready.",
+   "hashtags": [
+    "#StreetStyleMen",
+    "#ColdWeatherOutfits",
+    "#MensWinterBoots",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Ski day streetwear outfit with thermal jacket, ski gloves and insulated boots",
+   "board": "Game Day Outfits for Men",
+   "section": "Cold Weather Game Day"
+  },
+  {
+   "type": "outfit",
+   "id": "budget/budget-dec-7",
+   "title": "Budget Winter Outfit: Quarter-Zip, Jeans & Boots Done Right 🧣",
+   "description": "A Nautica quarter-zip, relaxed barrel jeans, waterproof snow boots and a cashmere-feel scarf — an affordable winter outfit that doesn't look cheap. Already own the jeans? Just add the quarter-zip. Cold weather isn't going anywhere, so lock in a go-to look.",
+   "hashtags": [
+    "#MensOutfitUnder100",
+    "#WinterOutfitsMen",
+    "#ColdWeatherOutfits",
+    "#ShopThisLook"
+   ],
+   "alt_text": "Budget winter outfit with quarter-zip, barrel jeans, snow boots and scarf",
+   "board": "Fall Casual Outfits for Men",
+   "section": "Under $50"
+  }
+ ]
+}
