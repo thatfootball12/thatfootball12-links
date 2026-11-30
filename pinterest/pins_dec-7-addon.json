@@ -1,0 +1,24 @@
+{
+  "batch": "dec-7-addon",
+  "week_start": "2026-12-07",
+  "hashtags_first": true,
+  "note": "1 add-on Amazon product pin for the Dec 7 week: P23 Kenneth Cole Reaction Hulard Chelsea boot (B0F9V48RJJ), real Amazon photo approved by Jesse as a one-off exception (ai_image false). Fixed publish time in a gap between the Dec 7 CSV slots.",
+  "pins": [
+    {
+      "type": "product",
+      "id": "date-night/date-night-dec-7/kenneth-cole-reaction-hulard",
+      "title": "Chelsea Boots That Look Like They Cost Double",
+      "description": "Kenneth Cole Reaction Hulard Chelsea boots in black: sleek and easy to wear daily. A budget boot that doesn't look budget, marked down by about half. Sizes move quickly.",
+      "hashtags": [
+        "#ChelseaBootsMen",
+        "#MensWinterBoots",
+        "#Under100Finds",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Men's Kenneth Cole Reaction Hulard black Chelsea boots",
+      "board": "Business Casual Outfits for Men",
+      "section": "Shoes & Accessories",
+      "publish": "2026-12-08T16:30"
+    }
+  ]
+}
