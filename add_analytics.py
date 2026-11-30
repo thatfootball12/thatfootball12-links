@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Writes the consent-gated Google Analytics 4 tag (and, where there are
+Writes the Google Analytics 4 tag (Consent Mode v2) (and, where there are
 affiliate links, affiliate_click tracking) into every site page's <head>,
 plus the site footer (privacy link, "Cookie settings", affiliate
 disclosure) before </body>. Safe to re-run: both blocks live between
@@ -29,24 +29,29 @@ The head block goes right after <meta charset>, not immediately after
 a detail page's block alone is longer than that.
 
 Consent (see privacy/index.html for the visitor-facing explanation):
-  - gtag.js is not loaded at all until the visitor clicks Accept (Google
-    calls this "basic" consent mode). No cookieless pings are sent before
-    that, which is what Quebec's Law 25 s. 8.1 ("off by default") and
-    GDPR opt-in require. Declining means it never loads, on any page,
-    until the choice is changed.
+  - Google Consent Mode v2, "advanced" mode: gtag.js loads for every
+    visitor, after a consent default of analytics_storage, ad_storage,
+    ad_user_data and ad_personalization all 'denied' (wait_for_update
+    500). With analytics denied, GA sets no cookies and sends cookieless
+    pings (no client ID), which GA4 counts and models, so visitors who
+    decline or never choose still show up as anonymous counts. Before
+    Nov 30 2026 this was "basic" mode (gtag.js loaded only after Accept);
+    it changed so GA counts the visitors who decline.
+  - A stored Accept runs consent update analytics_storage 'granted'
+    straight after the default, before config, so the page_view goes out
+    with cookies. The three ad signals stay denied in every state.
   - The choice is kept in localStorage under tf12_consent as
     {v, choice, ts}. There's no backend to read a cookie, so a cookie
     would only add request weight. A choice older than 12 months, or
     saved under an older CONSENT_VERSION, counts as no choice and the
     banner asks again: bump CONSENT_VERSION when the privacy page
     changes materially. If storage is blocked the banner shows on every
-    page and GA never loads.
-  - Accept: clears anything the click tracker queued in dataLayer before
-    consent (so pre-consent clicks are never sent), sets consent defaults
-    with analytics granted and all ad signals denied, then loads gtag.js.
+    page and GA stays cookieless.
+  - Accept: stores the choice and runs consent update with
+    analytics_storage 'granted' (no reload; gtag.js is already running).
   - Decline (from the banner or later via "Cookie settings"): stores the
-    choice, deletes the _ga / _ga_<id> cookies, and reloads the page if
-    gtag.js was already running, since it can't be unloaded.
+    choice, runs consent update with analytics_storage 'denied' (a no-op
+    unless it was granted) and deletes the _ga / _ga_<id> cookies.
   - Accept also covers the homepage's Moosehill banner from Awin: its
     image (awin1.com/cshow.php, which counts an ad view and sets Awin's
     AWSESS session cookie) is never in the HTML. index.html has an empty
@@ -121,14 +126,14 @@ fiverr_click tracking: every a[data-fiverr-gig] link on work-with-me/
 sends fiverr_click with gig_name set to that attribute ("Profile" for the
 closing button). A link that also has data-fiverr-position sends it as
 button_position, which tells apart two buttons for the same gig ("card"
-or "packages" on the outfit list buttons). It goes through the same
-consent gate: nothing is sent unless the visitor accepted.
+or "packages" on the outfit list buttons). Like every event here it is
+sent in both consent states (cookieless while analytics is denied).
 
 work_with_me_click tracking: every a[data-work-location] link sends
 work_with_me_click with location set to that attribute: "footer" on the
 site footer link (written by expected_footer), "home_header" on the
 homepage header button (in index.html by hand). Every page with the
-footer link gets the handler, and the same consent gate applies.
+footer link gets the handler, and it too is sent in both consent states.
 
 Every tracked link except work_with_me_click's opens in a new tab
 (target="_blank"), so the page isn't unloading when the event is sent.
@@ -140,8 +145,10 @@ from a callback/setTimeout (the old analytics.js outbound-link pattern)
 would get new tabs caught by popup blockers and ties the link to GA
 loading. The call is wrapped in try/catch so a tracking error can never
 stop the link. gtag() is defined inline by the snippet itself, so it
-exists even when consent hasn't been given or an ad blocker stops
-gtag.js from loading (the events just go nowhere). Middle-clicks are
+exists before gtag.js arrives or when an ad blocker stops it loading
+(the events just go nowhere). Nothing in the handlers checks the consent
+choice: affiliate_click is sent whether analytics_storage is granted
+(with the _ga client ID) or denied (as a cookieless ping). Middle-clicks are
 caught via auxclick; "open in new tab" from the context menu can't be
 tracked by any method.
 """
@@ -189,12 +196,12 @@ GTAG = """<script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
 </script>
-<!-- Google tag (gtag.js): loaded only after the visitor accepts analytics cookies. See add_analytics.py. -->
+<!-- Google tag (gtag.js) with Consent Mode v2: everything denied by default, analytics_storage granted only after Accept. See add_analytics.py. -->
 <script>
 (function () {
   var ID = 'G-E3HV1TFPEN', KEY = 'tf12_consent', VERSION = __VERSION__, MAX_AGE = 365 * 864e5;
   var PRIVACY = '__PRIVACY__', LABELS = { granted: 'Accepted', denied: 'Declined' };
-  var loaded = false, bar = null;
+  var bar = null;
   function stored() {
     try {
       var c = JSON.parse(localStorage.getItem(KEY));
@@ -205,18 +212,19 @@ GTAG = """<script>
   function store(choice) {
     try { localStorage.setItem(KEY, JSON.stringify({ v: VERSION, choice: choice, ts: Date.now() })); } catch (e) {}
   }
-  function load() {
-    if (loaded) return;
-    loaded = true;
-    dataLayer.length = 0;
-    gtag('consent', 'default', { analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
-    gtag('js', new Date());
-    gtag('config', ID);
-    var s = document.createElement('script');
-    s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
-    document.head.appendChild(s);
-  }
+  // Consent Mode v2: every signal starts denied, then a stored Accept
+  // grants analytics_storage (only) before config sends the page_view.
+  // gtag.js loads for everyone; while analytics_storage is denied it sets
+  // no cookies and sends cookieless pings. Ad signals stay denied always.
+  var initial = stored();
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  if (initial === 'granted') gtag('consent', 'update', { analytics_storage: 'granted' });
+  gtag('js', new Date());
+  gtag('config', ID);
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+  document.head.appendChild(s);
   function clearCookies() {
     var host = location.hostname;
     document.cookie.split(';').forEach(function (c) {
@@ -265,7 +273,7 @@ GTAG = """<script>
       bar.className = 'tf12-consent';
       bar.setAttribute('role', 'region');
       bar.setAttribute('aria-label', 'Cookie choice');
-      bar.innerHTML = '<p>Can we use Google Analytics cookies to count visits and see which pages and products get checked out, and show a Moosehill banner from Awin on the homepage (Awin sets its own cookie)? Neither happens unless you accept. <a href="' + PRIVACY + '">Privacy policy</a></p>' +
+      bar.innerHTML = '<p>We use Google Analytics to count visits and see which pages and products get checked out. If you decline, we only receive anonymous counts with no cookies. Accept to also allow the Moosehill banner from Awin. <a href="' + PRIVACY + '">Privacy policy</a></p>' +
         '<p class="tf12-consent-now">Current choice: <b data-tf12-consent-status></b></p>' +
         '<div class="tf12-consent-btns"><button type="button" data-tf12-choice="denied">Decline</button>' +
         '<button type="button" data-tf12-choice="granted">Accept</button></div>';
@@ -286,10 +294,8 @@ GTAG = """<script>
     hide();
     showStatus();
     banners(choice === 'granted');
-    if (choice === 'granted') return load();
-    if (loaded) gtag('consent', 'update', { analytics_storage: 'denied' });
-    clearCookies();
-    if (loaded) location.reload();
+    gtag('consent', 'update', { analytics_storage: choice });
+    if (choice !== 'granted') clearCookies();
   }
   document.addEventListener('click', function (e) {
     var t = e.target && e.target.closest ? e.target.closest('[data-tf12-choice], [data-tf12-consent-open]') : null;
@@ -297,8 +303,6 @@ GTAG = """<script>
     if (t.hasAttribute('data-tf12-consent-open')) show(true);
     else choose(t.getAttribute('data-tf12-choice'));
   });
-  var initial = stored();
-  if (initial === 'granted') load();
   function ready() {
     showStatus();
     if (initial === 'granted') banners(true);
