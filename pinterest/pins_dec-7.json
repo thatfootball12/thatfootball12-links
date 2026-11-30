@@ -2,7 +2,7 @@
  "batch": "dec-7",
  "week_start": "2026-12-07",
  "hashtags_first": true,
- "note": "Dec 7 batch: 80 products + 15 outfits (95 pins). AI-image pins: all outfits + Amazon products using Gemini photos.",
+ "note": "Dec 7 batch: 79 products + 15 outfits (94 pins); #23 Kenneth Cole Hulard boots pin removed (no AI image). AI-image pins: all outfits + Amazon products using Gemini photos.",
  "pins": [
   {
    "type": "product",
@@ -331,21 +331,6 @@
     "#ShopThisLook"
    ],
    "alt_text": "Men's Cole Haan Newmark Grand water-resistant Chelsea boots",
-   "board": "Business Casual Outfits for Men",
-   "section": "Shoes & Accessories"
-  },
-  {
-   "type": "product",
-   "id": "date-night/date-night-dec-7/kenneth-cole-reaction-hulard",
-   "title": "Chelsea Boots That Look Like They Cost Double",
-   "description": "Kenneth Cole Reaction Hulard Chelsea boots in black: sleek and easy to wear daily. A budget boot that doesn't look budget, marked down by about half. Sizes move quickly.",
-   "hashtags": [
-    "#ChelseaBootsMen",
-    "#MensWinterBoots",
-    "#Under100Finds",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Men's Kenneth Cole Reaction Hulard black Chelsea boots",
    "board": "Business Casual Outfits for Men",
    "section": "Shoes & Accessories"
   },
