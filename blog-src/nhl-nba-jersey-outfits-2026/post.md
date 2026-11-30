@@ -7,7 +7,7 @@ category: Style guides
 search_phrase: jersey outfits for men
 hero: hero.jpg
 hero_alt: A man in a royal blue Edmonton Oilers McDavid jersey and black padded coat on a snowy street outside a hockey arena (AI-generated illustration)
-draft: true
+draft: false
 related:
   - /outfits/gameday/
   - /blog/hockey-fan-gifts-2026/
