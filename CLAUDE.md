@@ -215,7 +215,9 @@ disclosure, a link to `privacy/`, and a "Cookie settings" button to
 change the choice. Never paste a raw Google tag into a page: it would
 skip the consent default, and report item 6 flags it.
 If `privacy/index.html` changes materially, bump `CONSENT_VERSION` in
-`add_analytics.py` so every visitor gets asked again.
+`add_analytics.py` so every visitor gets asked again. It is 3 (since the
+Nov 30 2026 Consent Mode switch): a stored `tf12_consent` with any other
+`v` counts as no choice, so the banner shows and consent stays denied.
 `sync_catalog.py`'s report item 6 flags any page whose block is missing
 or stale, and any detail page with no outbound `.shop` link.
 

@@ -184,7 +184,7 @@ REFRESH_RE = re.compile(r'http-equiv="refresh"', re.I)
 GTM_RE = re.compile(r"googletagmanager\.com", re.I)
 
 PRIVACY_PAGE = "privacy/index.html"
-CONSENT_VERSION = 2
+CONSENT_VERSION = 3  # 3 since Nov 30 2026 (Consent Mode v2): every v2 choice is asked again
 # Pages whose own markup already says this don't get the footer's copy.
 DISCLOSURE_MARK = "earns from qualifying purchases"
 DISCLOSURE = ("As an Amazon Associate, SHEIN affiliate, and Moosehill and House of Blanks (Awin) affiliate, "
