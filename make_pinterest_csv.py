@@ -39,7 +39,9 @@ Inputs (all in pinterest/):
       disclosure_awin_only, _awin_amazon, _awin_shein or disclosure_awin
       for all three; the wording names House of Blanks, and a pin whose
       Awin items are another merchant gets that merchant's name instead,
-      which must be listed in awin_merchants); else disclosure; a pin with a retailer
+      which must be listed in awin_merchants); with any Fanatics item,
+      disclosure_template filled with disclosure_partner_names for the
+      partners present; else disclosure; a pin with a retailer
       outside disclosure_retailers is an error), the AI line added for AI-image pins (every outfit pin, and product
       pins whose retailer is in ai_image_retailers, unless the record
       says "ai_image": false), and the account's
@@ -412,6 +414,8 @@ def disclosure(pin, settings):
     any Awin item, the line naming only the partners present; else the
     full one (SHEIN + Amazon)."""
     retailers = pin["retailers"]
+    if "Fanatics" in retailers:
+        return partner_disclosure(pin, settings)
     if retailers == {"SHEIN"}:
         return settings["disclosure_shein_only"].strip()
     if "Awin" in retailers:
@@ -426,6 +430,29 @@ def disclosure(pin, settings):
             line = line.replace(AWIN_DEFAULT_MERCHANT, " and ".join(names))
         return line
     return settings["disclosure"].strip()
+
+
+# Order the partners are named in by partner_disclosure.
+PARTNER_ORDER = ("SHEIN", "Amazon", "Awin", "Fanatics")
+
+
+def partner_disclosure(pin, settings):
+    """A pin with a Fanatics item: one line naming only the partners in
+    the pin, from disclosure_partner_names and disclosure_template, in
+    the same style as the fixed lines ("As an Amazon Associate and
+    Fanatics affiliate, ..."). Awin is named by its merchants."""
+    names = settings["disclosure_partner_names"]
+    parts = []
+    for r in PARTNER_ORDER:
+        if r not in pin["retailers"]:
+            continue
+        if r == "Awin":
+            parts.append(" and ".join(awin_merchants(pin)) + " affiliate")
+        else:
+            parts.append(names[r])
+    joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+    article = "an" if joined[0].lower() in "aeiou" else "a"
+    return settings["disclosure_template"].strip().replace("{partners}", f"{article} {joined}")
 
 
 # The merchant the disclosure_awin* lines in pin_settings.json name.

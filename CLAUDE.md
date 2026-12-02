@@ -99,6 +99,7 @@ stops the job if any host isn't on its `ALLOWED_HOSTS` list. So a new
 retailer or affiliate network fails the check until you add it: to the
 excludes if a request could count as a click, else to `ALLOWED_HOSTS`.
 Don't add `--verbose`: it prints every excluded URL in the log.
+Fanatics links (Impact's `93n6tx.net`) are in the excludes.
 
 **Amazon links must carry one of Jesse's tags.** amazon.ca:
 `thatfootballg-ca-20`, `thatfootballg-us-20` or `thatfootballg-20`;
@@ -171,6 +172,25 @@ has a price, its `asin` or `merchant` is missing, or a pin it names has
 no image. A gift guide product whose goods_id is already in the catalog
 keeps that record and just gets `holiday_pin` added. Don't create a
 second record for it.
+
+**Fanatics jerseys (Impact).** Fanatics products link through the
+Impact tracking domain only (`https://fanatics.93n6tx.net/...`), never
+to fanatics.com or fanatics.ca directly (those earn nothing), and never
+open an Impact link to check it (it counts as a click).
+`sync_catalog.py` classifies them as retailer `"Fanatics"`
+(`FANATICS_HOSTS`). The record's `price` is the regular Fanatics.ca CAD
+price (never a promo-code or sale price), `currency` `"CAD"`, and the
+detail page shows it with `product:price:amount` / `product:price:currency`
+meta tags like a SHEIN page. Fanatics records have no `seller`, no
+schema block and no product pin (`make_product_pin.py` is SHEIN-only).
+The photo is the Fanatics product photo (`"ai_image": false`). Add a
+licensed jersey whose name doesn't show it's licensed to
+`categories.json` `fan_gear.include`. The site footer
+(`add_analytics.DISCLOSURE`) names Fanatics, and a pin with a Fanatics
+item gets a disclosure naming only the partners in it, built from
+`disclosure_template` and `disclosure_partner_names` in
+`pin_settings.json` (e.g. "As an Amazon Associate and Fanatics
+affiliate, I earn from qualifying purchases. Prices may change.").
 
 Then run `python add_product_schema.py` (after any `--append`, since it
 reads `products.json`). It writes the schema.org Product JSON-LD block

@@ -187,7 +187,7 @@ PRIVACY_PAGE = "privacy/index.html"
 CONSENT_VERSION = 3  # 3 since Nov 30 2026 (Consent Mode v2): every v2 choice is asked again
 # Pages whose own markup already says this don't get the footer's copy.
 DISCLOSURE_MARK = "earns from qualifying purchases"
-DISCLOSURE = ("As an Amazon Associate, SHEIN affiliate, and Moosehill and House of Blanks (Awin) affiliate, "
+DISCLOSURE = ("As an Amazon Associate, SHEIN affiliate, Fanatics affiliate, and Moosehill and House of Blanks (Awin) affiliate, "
               "ThatFootball12 earns from qualifying purchases made through links on this site.")
 
 # __PRIVACY__ and __VERSION__ are substituted per page (str.replace, not %:
@@ -338,6 +338,7 @@ TRACKER = """<script>
     if (/(^|\\.)amazon\\.|(^|\\.)amzn\\.to$/.test(host)) return 'Amazon';
     if (/(^|\\.)shein\\.com$/.test(host)) return 'SHEIN';
     if (/(^|\\.)awin1\\.com$|(^|\\.)tidd\\.ly$/.test(host)) return 'Awin';
+    if (/(^|\\.)93n6tx\\.net$/.test(host)) return 'Fanatics';
     if (/(^|\\.)tee\\.pub$|(^|\\.)teepublic\\.com$/.test(host)) return 'TeePublic';
     if (/(^|\\.)redbubble\\.com$/.test(host)) return 'Redbubble';
     return host;

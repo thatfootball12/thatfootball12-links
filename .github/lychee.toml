@@ -28,6 +28,7 @@ exclude = [
   '(?i)^https?://([^/?#]+\.)?awin1\.com([:/?#]|$)',
   '(?i)^https?://([^/?#]+\.)?tidd\.ly([:/?#]|$)',
   '(?i)^https?://([^/?#]+\.)?tee\.pub([:/?#]|$)',
+  '(?i)^https?://([^/?#]+\.)?93n6tx\.net([:/?#]|$)',  # Fanatics (Impact)
 
   # Known failures that aren't broken pages on this site.
   '(?i)^https?://([^/?#]+\.)?redbubble\.com([:/?#]|$)',    # 410 Gone
