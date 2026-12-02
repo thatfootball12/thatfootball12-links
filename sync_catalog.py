@@ -131,7 +131,13 @@ Report (always runs):
      link to amazon.ca. An amazon.ca link without "ca-only", "com" on a
      link that isn't amazon.com + thatfootbal01-20, or a missing or unknown
      amazon_store on such a record is an error; so is amazon_store on a
-     record that isn't Amazon. Older records and page links may stay on
+     record that isn't Amazon. An older record that has amazon_store must
+     match its link the same way. A tag from the other store's set (US
+     tag on amazon.ca, CA tag on amazon.com) is called out as a mismatch.
+     A link whose store contradicts data/amazon_asin_marketplace.json
+     (amazon_us_links.py: amazon.ca for an ASIN that's on amazon.com, or
+     amazon.com for one that isn't) is an error; ASINs not in that file
+     are pending and not checked against it. Older records and page links may stay on
      amazon.ca: a WARNING line counts the amazon.com, amazon.ca, amzn.to and
      link.amazon links (unique URLs across tracked files) to track the move
      to US tags. link.amazon links are only counted, not tag-checked.
@@ -262,6 +268,13 @@ AMAZON_STORES = ("com", "ca-only")
 # a short link's tag without the network. New short links are resolved one
 # hop (amzn.to only, Amazon itself is never fetched) and added here.
 AMAZON_SHORT_LINKS = os.path.join(REPO, "data", "amazon_short_links.json")
+# ASIN -> {"marketplace": "com" | "ca", ...}, written by amazon_us_links.py
+# check (#110). A link whose store contradicts its ASIN's result fails
+# item 16. ASINs not in the file (pending) aren't checked against it.
+AMAZON_ASIN_RESULTS = os.path.join(REPO, "data", "amazon_asin_marketplace.json")
+# The before/after log of amazon_us_links.py apply: old URLs by design.
+AMAZON_SWITCH_LOG = os.path.join(REPO, "data", "amazon_us_switch.csv")
+AMAZON_ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?=[/?#]|$)")
 AMAZON_URL_RE = re.compile(r'''https?://(?:www\.)?(?:amzn\.to|amazon\.(?:ca|com))/[^\s"'<>)\],\\]*''', re.I)
 LINK_AMAZON_URL_RE = re.compile(r'''https?://link\.amazon/[^\s"'<>)\],\\]*''', re.I)
 AMAZON_SCAN_EXTS = (".html", ".json", ".md", ".csv", ".xml")
@@ -621,10 +634,17 @@ def amazon_tag_issues():
             cache = json.load(f)
     except (OSError, ValueError):
         cache = {}
+    switch_rel = os.path.relpath(AMAZON_SWITCH_LOG, REPO).replace(os.sep, "/")
+    results_rel = os.path.relpath(AMAZON_ASIN_RESULTS, REPO).replace(os.sep, "/")
+    try:
+        with open(AMAZON_ASIN_RESULTS, encoding="utf-8") as f:
+            asin_results = json.load(f)
+    except (OSError, ValueError):
+        asin_results = {}
     errors, resolved_new = [], False
     seen = {"amazon.com": set(), "amazon.ca": set(), "amzn.to": set(), "link.amazon": set()}
     for rel in sorted(files):
-        if not rel.endswith(AMAZON_SCAN_EXTS) or rel == cache_rel:
+        if not rel.endswith(AMAZON_SCAN_EXTS) or rel in (cache_rel, switch_rel):
             continue
         try:
             with open(os.path.join(REPO, rel), encoding="utf-8") as f:
@@ -659,7 +679,21 @@ def amazon_tag_issues():
                 errors.append(f"{rel}: {url} -> {store} (not amazon.ca or amazon.com)")
             elif tag not in VALID_AMAZON_TAGS[store]:
                 shown = f" -> {final}" if final != url else ""
-                errors.append(f"{rel}: {url}{shown} (tag {tag or 'missing'})")
+                other = next((s for s, tags in VALID_AMAZON_TAGS.items()
+                              if s != store and tag in tags), None)
+                why = (f"tag {tag} is the {other} tag, not valid on {store}" if other
+                       else f"tag {tag or 'missing'}")
+                errors.append(f"{rel}: {url}{shown} ({why})")
+            else:
+                a = AMAZON_ASIN_RE.search(parsed.path)
+                mkt = asin_results.get(a.group(1), {}).get("marketplace") if a else None
+                if mkt == "com" and store == "amazon.ca":
+                    errors.append(f"{rel}: {url} is amazon.ca but {a.group(1)} is on amazon.com "
+                                  f"({results_rel}): use https://www.amazon.com/dp/{a.group(1)}"
+                                  f"?tag={AMAZON_US_TAG}")
+                elif mkt == "ca" and store == "amazon.com":
+                    errors.append(f"{rel}: {url} is amazon.com but {a.group(1)} isn't on "
+                                  f"amazon.com ({results_rel}): use amazon.ca")
     if resolved_new:
         with open(AMAZON_SHORT_LINKS, "w", encoding="utf-8", newline="\n") as f:
             json.dump(dict(sorted(cache.items())), f, indent=1)
@@ -709,9 +743,9 @@ def amazon_store_issues(products):
             if "amazon_store" in p:
                 errors.append(f"{p['id']}: amazon_store on a {p.get('retailer')} record (Amazon only)")
             continue
-        if not amazon_us_rule_applies(p):
-            if "amazon_store" in p and store_field not in AMAZON_STORES:
-                errors.append(f"{p['id']}: amazon_store {store_field!r} (must be \"com\" or \"ca-only\")")
+        # Older records may go without amazon_store (pending #110), but one
+        # that has it must match its link like a record under the rule.
+        if not amazon_us_rule_applies(p) and "amazon_store" not in p:
             continue
         url = p.get("outbound_url") or ""
         final = cache.get(url, url) if "amzn.to" in url.lower() else url

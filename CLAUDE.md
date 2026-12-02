@@ -121,6 +121,20 @@ without `ca-only`, or it says `com` but the link isn't amazon.com with
 pass: item 16 just prints one WARNING line counting amazon.com,
 amazon.ca, amzn.to and link.amazon links, to track the switch (action
 item #110).
+**Older links (#110): `amazon_us_links.py`.** `check` loads the plain
+`amazon.com/dp/<ASIN>` page (no tag, so not a click) 20–30 s apart, stops at
+the first CAPTCHA or block, and saves each result to
+`data/amazon_asin_marketplace.json` (`com` / `ca`), so it resumes without
+re-checking. `apply` rewrites every link whose ASIN has a result, sets
+`amazon_store`, and appends the before/after rows to
+`data/amazon_us_switch.csv`. Item 16 fails on a link whose store
+contradicts that file, on a tag from the other store, and on any record
+whose `amazon_store` doesn't match its link. The first run (Dec 1 2026)
+hit a CAPTCHA at once: the ASINs still to check are in
+`data/amazon_us_pending.csv`. Don't retry from a blocked machine in a
+loop, and never use third-party ASIN checkers or proxies (Associates
+terms). `link.amazon` links carry no ASIN and resolving one counts as a
+click, so those 16 products need their ASIN from Associates Central.
 It reads amzn.to links through
 `data/amazon_short_links.json`, resolving and adding any new one (one
 redirect hop, Amazon itself is never fetched), so commit that file when
