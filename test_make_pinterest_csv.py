@@ -319,6 +319,42 @@ class FanaticsDisclosureTests(unittest.TestCase):
                          "Prices may change.")
 
 
+class OwnDisclosureTests(unittest.TestCase):
+    """A pin's own "disclosure" line replaces the generated one, but must
+    still name every partner in the pin."""
+    def pin(self, line, *retailers, merchants=()):
+        items = [{"retailer": r} for r in retailers] + [{"retailer": "Awin", "merchant": x} for x in merchants]
+        return {"retailers": {i["retailer"] for i in items}, "items": items, "disclosure": line}
+
+    def test_override_used(self):
+        line = "As a Fanatics affiliate and Amazon Associate, I earn from qualifying purchases. Prices may change."
+        p = self.pin(line, "Fanatics", "Amazon")
+        self.assertEqual(m.disclosure(p, FanaticsDisclosureTests.SETTINGS), line)
+        self.assertEqual(m.disclosure_problems(p), [])
+
+    def test_missing_partner_fails(self):
+        p = self.pin("As a Fanatics affiliate, I earn from qualifying purchases. Prices may change.",
+                     "Fanatics", "Amazon")
+        self.assertTrue(any("Amazon Associate" in x for x in m.disclosure_problems(p)))
+
+    def test_awin_named_by_merchant(self):
+        ok = self.pin("As a Fanatics and House of Blanks affiliate and Amazon Associate, "
+                      "I earn from qualifying purchases. Prices may change.",
+                      "Fanatics", "Amazon", merchants=["House of Blanks"])
+        self.assertEqual(m.disclosure_problems(ok), [])
+        bad = self.pin("As a Fanatics affiliate and Amazon Associate, I earn from qualifying purchases. "
+                       "Prices may change.", "Fanatics", "Amazon", merchants=["House of Blanks"])
+        self.assertTrue(m.disclosure_problems(bad))
+
+    def test_ai_line_left_to_script(self):
+        p = self.pin("As a Fanatics affiliate, I earn from qualifying purchases. Prices may change. "
+                     "Image created with AI.", "Fanatics")
+        self.assertTrue(any("AI line" in x for x in m.disclosure_problems(p)))
+
+    def test_no_override_no_problems(self):
+        self.assertEqual(m.disclosure_problems({"retailers": {"SHEIN"}, "items": []}), [])
+
+
 class FanaticsRetailerTests(unittest.TestCase):
     def test_impact_link_is_fanatics(self):
         import sync_catalog
