@@ -1944,7 +1944,7 @@
     "currency": "USD",
     "currency_source": "resolved redirect",
     "retailer": "Amazon",
-    "outbound_url": "https://amzn.to/4h1F3SY",
+    "outbound_url": "https://www.amazon.com/dp/B0BH5BGNRK?tag=thatfootbal01-20",
     "image": "outfits/gameday/gameday-sept-8/tee/tee.jpg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-sept-8/tee/index.html",
@@ -1955,7 +1955,8 @@
     "added": "2026-09-08",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-sept-8/tee/tee-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-sept-8/tee/tee-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-sept-8/tee/tee-424.webp",
+    "amazon_store": "com"
   },
   {
     "id": "gameday/gameday-sept-8/hat",
@@ -1966,7 +1967,7 @@
     "currency": "USD",
     "currency_source": "resolved redirect",
     "retailer": "Amazon",
-    "outbound_url": "https://amzn.to/4h0m1fJ",
+    "outbound_url": "https://www.amazon.com/dp/B0F4F4XM24?tag=thatfootbal01-20",
     "image": "outfits/gameday/gameday-sept-8/hat/hat.jpg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-sept-8/hat/index.html",
@@ -1977,7 +1978,8 @@
     "added": "2026-09-08",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-sept-8/hat/hat-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-sept-8/hat/hat-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-sept-8/hat/hat-424.webp",
+    "amazon_store": "com"
   },
   {
     "id": "gameday/gameday-sept-8/jeans",
