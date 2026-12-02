@@ -52,6 +52,11 @@ These are Jesse's standing rules for writing Pinterest pin copy. Follow them for
   - With Amazon: "As an Amazon Associate and House of Blanks affiliate, I earn from qualifying purchases. Prices may change."
   - With SHEIN: "As a SHEIN Affiliate and House of Blanks affiliate, I earn from qualifying purchases. Prices may change."
   - With both: "As a SHEIN Affiliate, Amazon Associate and House of Blanks affiliate, I earn from qualifying purchases. Prices may change."
+- **Any Fanatics item:** name only the partners in the pin, in the order SHEIN, Amazon, House of Blanks, Fanatics (`make_pinterest_csv.py` builds it).
+  - Fanatics only: "As a Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+  - With Amazon: "As an Amazon Associate and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+  - With Amazon and House of Blanks: "As an Amazon Associate, House of Blanks affiliate and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+  - With SHEIN and Amazon: "As a SHEIN Affiliate, Amazon Associate and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
 - **AI image** (all outfit pins and Amazon pins): also add "Image created with AI." In Pinterest, also tick "Mark as AI-modified", plus "includes an AI-generated person" when a person appears.
 
 ## Boards

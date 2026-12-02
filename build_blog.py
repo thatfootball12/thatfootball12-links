@@ -139,7 +139,7 @@ FAQ_HEADING_RE = re.compile(r"^(faq|faqs|frequently asked questions)\b", re.I)
 PRICE_RE = re.compile(r"(?:\b(?:C|CA|CAD|US|USD)\s?)?\$\s?\d[\d,]*(?:\.\d+)?"
                       r"|\b\d+(?:[.,]\d{1,2})?\s?(?:\$|CAD\b|USD\b|dollars?\b|bucks\b)", re.I)
 NOINDEX_RE = re.compile(r'<meta name="robots" content="[^"]*noindex', re.I)
-AFFILIATE_RETAILERS = ("Amazon", "SHEIN", "Awin")
+AFFILIATE_RETAILERS = ("Amazon", "SHEIN", "Awin", "Fanatics")
 SHOP_SELECTOR = "a.bp-shop, a.bp-aff"
 
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",

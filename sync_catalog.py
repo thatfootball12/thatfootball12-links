@@ -172,7 +172,7 @@ Append (--append only):
   For each detail page found in (1), build a record the same way the
   original catalog extraction did:
     - name from <h1>
-    - price/currency: SHEIN and Awin from the page's own
+    - price/currency: SHEIN, Awin and Fanatics from the page's own
       product:price:amount / product:price:currency meta tags (matches the
       page's own displayed price); Amazon by outbound link domain
       (amazon.ca -> CAD, amazon.com -> USD, amzn.to / link.amazon -> resolve
@@ -181,7 +181,7 @@ Append (--append only):
       report rather than silently included with made-up data.
     - retailer classified by the outbound link's domain, same rule as the
       original extraction (amazon.com/amazon.ca/amzn.to/link.amazon, onelink.shein.com,
-      awin1.com/tidd.ly).
+      awin1.com/tidd.ly, and Impact's 93n6tx.net for Fanatics).
     - theme/campaign/source/slug derived from the folder path.
     - a 424px-wide thumbnail derivative generated at quality 85, matching
       the rest of the catalog (never upscaled), plus its WebP sibling.
@@ -312,6 +312,11 @@ def save_products(products):
         json.dump(products, f, indent=2, ensure_ascii=False)
 
 
+# Fanatics links go through Impact's tracking domain for the Fanatics
+# program (never fanatics.com directly, which earns nothing).
+FANATICS_HOSTS = ("93n6tx.net",)
+
+
 def classify_retailer(url):
     if not url:
         return None
@@ -322,6 +327,8 @@ def classify_retailer(url):
         return "SHEIN"
     if "awin1.com" in u or "tidd.ly" in u:
         return "Awin"
+    if any(h in u for h in FANATICS_HOSTS):
+        return "Fanatics"
     return "Other"
 
 
@@ -387,7 +394,7 @@ def build_record(rel_path):
 
     retailer = classify_retailer(outbound_url) if outbound_url else None
     if retailer == "Other":
-        flags.append(f"outbound link domain not recognized as Amazon/SHEIN/Awin: {outbound_url}")
+        flags.append(f"outbound link domain not recognized as Amazon/SHEIN/Awin/Fanatics: {outbound_url}")
 
     price = None
     currency = None
@@ -410,7 +417,7 @@ def build_record(rel_path):
         elif price is None:
             flags.append("Amazon product shows no price on its own page (expected — compliance "
                          "template hides it); price/currency left null")
-    elif retailer in ("SHEIN", "Awin"):
+    elif retailer in ("SHEIN", "Awin", "Fanatics"):
         currency_m = IMG_META_CURRENCY_RE.search(content)
         if currency_m and currency_m.group(1):
             currency = currency_m.group(1)
@@ -420,7 +427,7 @@ def build_record(rel_path):
     elif retailer is None:
         pass  # already flagged above
     else:
-        flags.append(f"retailer '{retailer}' not one of Amazon/SHEIN/Awin — currency not attempted")
+        flags.append(f"retailer '{retailer}' not one of Amazon/SHEIN/Awin/Fanatics — currency not attempted")
 
     img_m = IMG_TAG_RE.search(content)
     image_pending = True

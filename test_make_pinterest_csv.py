@@ -4,6 +4,8 @@ Run: py -3 -m unittest test_make_pinterest_csv
 (No network: nothing here fetches a URL.)
 """
 
+import json
+import os
 import unittest
 import urllib.parse
 
@@ -273,6 +275,91 @@ class AwinDisclosureTests(unittest.TestCase):
     def test_merchants_listed(self):
         self.assertEqual(m.awin_merchants(self.awin_pin("Moosehill", "Moosehill")), ["Moosehill"])
         self.assertEqual(m.awin_merchants({"items": [{"retailer": "Awin"}]}), ["?"])
+
+
+class FanaticsDisclosureTests(unittest.TestCase):
+    """A pin with a Fanatics item names only the partners present."""
+    SETTINGS = {
+        "disclosure_template": "As {partners}, I earn from qualifying purchases. Prices may change.",
+        "disclosure_partner_names": {"SHEIN": "SHEIN Affiliate", "Amazon": "Amazon Associate",
+                                     "Fanatics": "Fanatics affiliate"},
+    }
+
+    def pin(self, *retailers, merchants=()):
+        items = [{"retailer": r} for r in retailers] + [{"retailer": "Awin", "merchant": x} for x in merchants]
+        return {"retailers": {i["retailer"] for i in items}, "items": items}
+
+    def test_fanatics_only(self):
+        self.assertEqual(m.disclosure(self.pin("Fanatics"), self.SETTINGS),
+                         "As a Fanatics affiliate, I earn from qualifying purchases. Prices may change.")
+
+    def test_fanatics_amazon(self):
+        self.assertEqual(m.disclosure(self.pin("Fanatics", "Amazon"), self.SETTINGS),
+                         "As an Amazon Associate and Fanatics affiliate, I earn from qualifying purchases. "
+                         "Prices may change.")
+
+    def test_fanatics_amazon_house_of_blanks(self):
+        self.assertEqual(m.disclosure(self.pin("Fanatics", "Amazon", merchants=["House of Blanks"]),
+                                      self.SETTINGS),
+                         "As an Amazon Associate, House of Blanks affiliate and Fanatics affiliate, "
+                         "I earn from qualifying purchases. Prices may change.")
+
+    def test_fanatics_shein_amazon(self):
+        self.assertEqual(m.disclosure(self.pin("Amazon", "SHEIN", "Fanatics"), self.SETTINGS),
+                         "As a SHEIN Affiliate, Amazon Associate and Fanatics affiliate, "
+                         "I earn from qualifying purchases. Prices may change.")
+
+    def test_settings_cover_fanatics(self):
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "pinterest", "pin_settings.json")
+        with open(path, encoding="utf-8") as f:
+            settings = json.load(f)
+        self.assertIn("Fanatics", settings["disclosure_retailers"])
+        self.assertEqual(m.disclosure(self.pin("Fanatics", "Amazon"), settings),
+                         "As an Amazon Associate and Fanatics affiliate, I earn from qualifying purchases. "
+                         "Prices may change.")
+
+
+class OwnDisclosureTests(unittest.TestCase):
+    """A pin's own "disclosure" line replaces the generated one, but must
+    still name every partner in the pin."""
+    def pin(self, line, *retailers, merchants=()):
+        items = [{"retailer": r} for r in retailers] + [{"retailer": "Awin", "merchant": x} for x in merchants]
+        return {"retailers": {i["retailer"] for i in items}, "items": items, "disclosure": line}
+
+    def test_override_used(self):
+        line = "As a Fanatics affiliate and Amazon Associate, I earn from qualifying purchases. Prices may change."
+        p = self.pin(line, "Fanatics", "Amazon")
+        self.assertEqual(m.disclosure(p, FanaticsDisclosureTests.SETTINGS), line)
+        self.assertEqual(m.disclosure_problems(p), [])
+
+    def test_missing_partner_fails(self):
+        p = self.pin("As a Fanatics affiliate, I earn from qualifying purchases. Prices may change.",
+                     "Fanatics", "Amazon")
+        self.assertTrue(any("Amazon Associate" in x for x in m.disclosure_problems(p)))
+
+    def test_awin_named_by_merchant(self):
+        ok = self.pin("As a Fanatics and House of Blanks affiliate and Amazon Associate, "
+                      "I earn from qualifying purchases. Prices may change.",
+                      "Fanatics", "Amazon", merchants=["House of Blanks"])
+        self.assertEqual(m.disclosure_problems(ok), [])
+        bad = self.pin("As a Fanatics affiliate and Amazon Associate, I earn from qualifying purchases. "
+                       "Prices may change.", "Fanatics", "Amazon", merchants=["House of Blanks"])
+        self.assertTrue(m.disclosure_problems(bad))
+
+    def test_ai_line_left_to_script(self):
+        p = self.pin("As a Fanatics affiliate, I earn from qualifying purchases. Prices may change. "
+                     "Image created with AI.", "Fanatics")
+        self.assertTrue(any("AI line" in x for x in m.disclosure_problems(p)))
+
+    def test_no_override_no_problems(self):
+        self.assertEqual(m.disclosure_problems({"retailers": {"SHEIN"}, "items": []}), [])
+
+
+class FanaticsRetailerTests(unittest.TestCase):
+    def test_impact_link_is_fanatics(self):
+        import sync_catalog
+        self.assertEqual(sync_catalog.classify_retailer("https://fanatics.93n6tx.net/yZXML2"), "Fanatics")
+        self.assertEqual(sync_catalog.classify_retailer("https://www.fanatics.com/nfl/x"), "Other")
 
 
 class OutfitCardTests(unittest.TestCase):

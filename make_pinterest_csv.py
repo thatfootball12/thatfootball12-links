@@ -23,6 +23,11 @@ Inputs (all in pinterest/):
       time instead of the automatic schedule (still inside the 7 days and
       the 10:00-23:00 window); "hold" (a reason) validates and schedules
       the pin but leaves its row out of the CSV, listed in the report.
+      Optional per pin: "disclosure" replaces the generated disclosure
+      line with your own wording; it must still name every partner with
+      an item in the pin (Awin by merchant), say "I earn from qualifying
+      purchases" and "Prices may change", and leave out the AI line
+      (the script adds it). The report lists these pins.
       Optional per batch: "hashtags_first": true puts the hashtags right
       after the copy, before the disclosure and AI line.
       Section routing: for batches from pin_settings.json
@@ -39,7 +44,9 @@ Inputs (all in pinterest/):
       disclosure_awin_only, _awin_amazon, _awin_shein or disclosure_awin
       for all three; the wording names House of Blanks, and a pin whose
       Awin items are another merchant gets that merchant's name instead,
-      which must be listed in awin_merchants); else disclosure; a pin with a retailer
+      which must be listed in awin_merchants); with any Fanatics item,
+      disclosure_template filled with disclosure_partner_names for the
+      partners present; else disclosure; a pin with a retailer
       outside disclosure_retailers is an error), the AI line added for AI-image pins (every outfit pin, and product
       pins whose retailer is in ai_image_retailers, unless the record
       says "ai_image": false), and the account's
@@ -410,8 +417,13 @@ def validate_utm(pins, campaign, problems, tagged=True):
 def disclosure(pin, settings):
     """The SHEIN-only wording for a pin whose items are all SHEIN; with
     any Awin item, the line naming only the partners present; else the
-    full one (SHEIN + Amazon)."""
+    full one (SHEIN + Amazon). A pin's own "disclosure" field replaces
+    all of these (validate_disclosure checks it names every partner)."""
+    if (pin.get("disclosure") or "").strip():
+        return pin["disclosure"].strip()
     retailers = pin["retailers"]
+    if "Fanatics" in retailers:
+        return partner_disclosure(pin, settings)
     if retailers == {"SHEIN"}:
         return settings["disclosure_shein_only"].strip()
     if "Awin" in retailers:
@@ -428,6 +440,29 @@ def disclosure(pin, settings):
     return settings["disclosure"].strip()
 
 
+# Order the partners are named in by partner_disclosure.
+PARTNER_ORDER = ("SHEIN", "Amazon", "Awin", "Fanatics")
+
+
+def partner_disclosure(pin, settings):
+    """A pin with a Fanatics item: one line naming only the partners in
+    the pin, from disclosure_partner_names and disclosure_template, in
+    the same style as the fixed lines ("As an Amazon Associate and
+    Fanatics affiliate, ..."). Awin is named by its merchants."""
+    names = settings["disclosure_partner_names"]
+    parts = []
+    for r in PARTNER_ORDER:
+        if r not in pin["retailers"]:
+            continue
+        if r == "Awin":
+            parts.append(" and ".join(awin_merchants(pin)) + " affiliate")
+        else:
+            parts.append(names[r])
+    joined = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+    article = "an" if joined[0].lower() in "aeiou" else "a"
+    return settings["disclosure_template"].strip().replace("{partners}", f"{article} {joined}")
+
+
 # The merchant the disclosure_awin* lines in pin_settings.json name.
 AWIN_DEFAULT_MERCHANT = "House of Blanks"
 
@@ -437,6 +472,29 @@ def awin_merchants(pin):
     has none, so it fails the awin_merchants check)."""
     return sorted({i.get("merchant") or "?" for i in pin.get("items", [])
                    if i.get("retailer") == "Awin"})
+
+
+def disclosure_problems(pin):
+    """Problems with a pin's own "disclosure" line: it must name every
+    partner with an item in the pin (Awin by its merchants), say "I earn
+    from qualifying purchases" and "Prices may change", and leave the AI
+    line to the script (which adds it to AI-image pins)."""
+    line = (pin.get("disclosure") or "").strip()
+    if not line:
+        return []
+    names = {"SHEIN": ["SHEIN"], "Amazon": ["Amazon Associate"], "Fanatics": ["Fanatics"],
+             "Awin": awin_merchants(pin)}
+    missing = [n for r in PARTNER_ORDER if r in pin["retailers"] for n in names[r] if n not in line]
+    missing += [r for r in sorted(pin["retailers"]) if r not in names]
+    out = []
+    if missing:
+        out.append(f"disclosure doesn't name {', '.join(missing)}: {line!r}")
+    for phrase in ("I earn from qualifying purchases", "Prices may change"):
+        if phrase not in line:
+            out.append(f"disclosure is missing {phrase!r}")
+    if "created with AI" in line:
+        out.append("disclosure includes the AI line; leave it out, the script adds it")
+    return out
 
 
 def full_description(pin, settings):
@@ -581,6 +639,7 @@ def validate(pins, settings, problems, warnings, week_start):
         bad_tags = [t for t in p["hashtags"] if not t.startswith("#") or len(t) < 2 or " " in t]
         if bad_tags:
             problems.append(f"{label}: bad hashtag(s) {bad_tags}")
+        problems += [f"{label}: {msg}" for msg in disclosure_problems(p)]
         p["full_description"] = full_description(p, settings)
         n = len(p["full_description"])
         if n > MAX_DESC:
@@ -693,6 +752,11 @@ def report(batch, days, pins, warnings, csv_paths, routing_lines=()):
               "after upload, or rename the section without a \"/\" and list the new name "
               "in pin_settings.json.", ""]
         L += [f"- {p['title'].strip()} → {p['board']} › {s}" for p, s in unset] + [""]
+    own = [p for p in sorted(pins, key=lambda p: p["utc"]) if (p.get("disclosure") or "").strip()]
+    if own:
+        L += ["### Hand-set disclosure lines",
+              f"These pins use their own \"disclosure\" line ({len(own)}):", ""]
+        L += [f"- {p['title'].strip()}: {p['disclosure'].strip()}" for p in own] + [""]
     ai = [p for p in sorted(pins, key=lambda p: p["utc"]) if p["ai"]]
     if ai:
         L += ["### AI-modified label",

@@ -10,10 +10,17 @@
     "House of Blanks",
     "Moosehill"
   ],
+  "disclosure_template": "As {partners}, I earn from qualifying purchases. Prices may change.",
+  "disclosure_partner_names": {
+    "SHEIN": "SHEIN Affiliate",
+    "Amazon": "Amazon Associate",
+    "Fanatics": "Fanatics affiliate"
+  },
   "disclosure_retailers": [
     "SHEIN",
     "Amazon",
-    "Awin"
+    "Awin",
+    "Fanatics"
   ],
   "ai_line": "Image created with AI.",
   "ai_image_retailers": [
