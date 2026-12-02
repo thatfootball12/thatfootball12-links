@@ -2,7 +2,7 @@
 """
 Gift guide listings in products.json: products that appear only on the
 holiday gift guide (gift-guide/index.html), with no product detail page.
-They can be SHEIN, Amazon or Awin.
+They can be SHEIN, Amazon, Awin or Fanatics (Impact link, no extra field).
 
 They're in the catalog so the seller gates (sellers.py), the link and tag
 checks and CI cover them. A listing record has:

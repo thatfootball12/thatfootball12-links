@@ -157,7 +157,8 @@ in `sellers.py`, for any future pin script to import.
 **Gift guide listings.** Products that appear only on the holiday gift
 guide (`gift-guide/index.html`) have no detail page, but they're in
 `products.json` so the seller gates, the link and tag checks and CI
-cover them. They can be SHEIN, Amazon or Awin. `--append` can't make
+cover them. They can be SHEIN, Amazon, Awin or Fanatics (Impact link,
+tile tagged `retailer fanatics`, no extra field). `--append` can't make
 them (it only reads detail pages), so write the record by hand:
 `detail_page_url` is `gift-guide/index.html`, `outbound_url` and `image`
 are the tile's link and photo, `price` is null, and the id is listed in
