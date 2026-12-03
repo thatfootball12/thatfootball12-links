@@ -11475,7 +11475,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B03BTInzg",
+    "outbound_url": "https://www.amazon.com/dp/B06XTX1S4N?tag=thatfootbal01-20",
     "image": null,
     "image_pending": true,
     "detail_page_url": "outfits/date-night/date-night-oct-19/boots/index.html",
@@ -11486,7 +11486,9 @@
     "added": "2026-10-19",
     "discount_percent": null,
     "thumbnail": null,
-    "thumbnail_webp": null
+    "thumbnail_webp": null,
+    "asin": "B06XTX1S4N",
+    "amazon_store": "com"
   },
   {
     "id": "date-night/date-night-oct-19/overcoat",
