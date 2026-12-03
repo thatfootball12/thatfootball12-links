@@ -323,6 +323,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B07G1CRS25": {
+  "marketplace": "com",
+  "note": "on amazon.com (won't ship to Canada)",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
+ },
  "B07GDS4QGW": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -496,6 +502,12 @@
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B07XQJSR67": {
+  "marketplace": "ca",
+  "note": "on amazon.com but currently unavailable; in stock on amazon.ca",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
  },
  "B07Z77Q1L3": {
   "marketplace": "com",
@@ -695,11 +707,23 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B09JX24DMF": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
+ },
  "B09K4SLGRM": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B09LJ1ZN59": {
+  "marketplace": "com",
+  "note": "on amazon.com (black strap, white dial variant to match the outfit photo)",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
  },
  "B09LQW49PP": {
   "marketplace": "com",
@@ -845,6 +869,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0BQCPJKY6": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
+ },
  "B0BRQ3WQL5": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -880,6 +910,12 @@
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B0C6QVN5XQ": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
  },
  "B0C8JFKGJJ": {
   "marketplace": "com",
@@ -1037,6 +1073,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0D9VVTHYS": {
+  "marketplace": "ca",
+  "note": "not-found page",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
+ },
  "B0DC6H9R8C": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -1085,11 +1127,29 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0DJTFJCNV": {
+  "marketplace": "ca",
+  "note": "on amazon.com but currently unavailable; in stock on amazon.ca",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
+ },
  "B0DK572TD6": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B0DNZRJBH3": {
+  "marketplace": "ca",
+  "note": "not-found page",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
+ },
+ "B0DPFVGZLN": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
  },
  "B0DRCGRY62": {
   "marketplace": "com",
@@ -1181,11 +1241,23 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0FDGGWTG6": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
+ },
  "B0FF7BQZFF": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B0FG3MHRNH": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
  },
  "B0FH1VP3F4": {
   "marketplace": "com",
@@ -1216,6 +1288,12 @@
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B0FKK3WPW4": {
+  "marketplace": "ca",
+  "note": "not-found page",
+  "checked": "2026-12-03",
+  "source": "hand check (a.co share link, amazon.com page)"
  },
  "B0FKMV75W2": {
   "marketplace": "com",

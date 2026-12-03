@@ -7923,7 +7923,7 @@
     "currency": "CAD",
     "currency_source": "resolved redirect",
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B01SgFY3F",
+    "outbound_url": "https://www.amazon.ca/dp/B07XQJSR67?tag=thatfootballg-ca-20",
     "image": "videos/gift-guides/gift-guide-oct-5/beanie/beanie.jpg",
     "image_pending": false,
     "detail_page_url": "videos/gift-guides/gift-guide-oct-5/beanie/index.html",
@@ -7934,7 +7934,9 @@
     "added": "2026-10-05",
     "discount_percent": null,
     "thumbnail": "videos/gift-guides/gift-guide-oct-5/beanie/beanie-424.jpg",
-    "thumbnail_webp": "videos/gift-guides/gift-guide-oct-5/beanie/beanie-424.webp"
+    "thumbnail_webp": "videos/gift-guides/gift-guide-oct-5/beanie/beanie-424.webp",
+    "asin": "B07XQJSR67",
+    "amazon_store": "ca-only"
   },
   {
     "id": "gift-guides/gift-guide-oct-5/scarf",
@@ -8928,7 +8930,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B0fDigoSv",
+    "outbound_url": "https://www.amazon.ca/dp/B0FKK3WPW4?tag=thatfootballg-ca-20",
     "image": "outfits/gameday/gameday-oct-5-3/jersey/jersey.jpg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-oct-5-3/jersey/index.html",
@@ -8939,7 +8941,9 @@
     "added": "2026-10-05",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-oct-5-3/jersey/jersey-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-oct-5-3/jersey/jersey-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-oct-5-3/jersey/jersey-424.webp",
+    "asin": "B0FKK3WPW4",
+    "amazon_store": "ca-only"
   },
   {
     "id": "gameday/gameday-oct-5-4/boots",
@@ -9116,7 +9120,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B07laqeID",
+    "outbound_url": "https://www.amazon.com/dp/B0BQCPJKY6?tag=thatfootbal01-20",
     "image": "outfits/gameday/gameday-oct-5/tee/tee.jpg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-oct-5/tee/index.html",
@@ -9127,7 +9131,9 @@
     "added": "2026-10-05",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-oct-5/tee/tee-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-oct-5/tee/tee-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-oct-5/tee/tee-424.webp",
+    "asin": "B0BQCPJKY6",
+    "amazon_store": "com"
   },
   {
     "id": "gameday/gameday-oct-5/watch",
@@ -10626,7 +10632,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B02v2m0ud",
+    "outbound_url": "https://www.amazon.ca/dp/B0DJTFJCNV?tag=thatfootballg-ca-20",
     "image": "outfits/gameday/gameday-oct-12-2/jersey/jersey.jpg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-oct-12-2/jersey/index.html",
@@ -10637,7 +10643,9 @@
     "added": "2026-10-12",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-oct-12-2/jersey/jersey-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-oct-12-2/jersey/jersey-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-oct-12-2/jersey/jersey-424.webp",
+    "asin": "B0DJTFJCNV",
+    "amazon_store": "ca-only"
   },
   {
     "id": "gameday/gameday-oct-12/sneakers",
@@ -10673,7 +10681,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B0hlcVnY9",
+    "outbound_url": "https://www.amazon.com/dp/B0FG3MHRNH?tag=thatfootbal01-20",
     "image": "outfits/gameday/gameday-oct-12/tee/tee.jpg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-oct-12/tee/index.html",
@@ -10684,7 +10692,9 @@
     "added": "2026-10-12",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-oct-12/tee/tee-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-oct-12/tee/tee-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-oct-12/tee/tee-424.webp",
+    "asin": "B0FG3MHRNH",
+    "amazon_store": "com"
   },
   {
     "id": "streetwear/streetwear-outfit-oct-12-2/beanie",
@@ -10959,7 +10969,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B0aLNpcm5",
+    "outbound_url": "https://www.amazon.ca/dp/B0D9VVTHYS?tag=thatfootballg-ca-20",
     "image": "outfits/gameday/gameday-pink-out-bold-oct-7/cap/cap.jpeg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-pink-out-bold-oct-7/cap/index.html",
@@ -10970,7 +10980,9 @@
     "added": "2026-10-07",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-pink-out-bold-oct-7/cap/cap-424.jpeg",
-    "thumbnail_webp": "outfits/gameday/gameday-pink-out-bold-oct-7/cap/cap-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-pink-out-bold-oct-7/cap/cap-424.webp",
+    "asin": "B0D9VVTHYS",
+    "amazon_store": "ca-only"
   },
   {
     "id": "gameday/gameday-pink-out-bold-oct-7/hoodie",
@@ -11149,7 +11161,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B00t4T7ox",
+    "outbound_url": "https://www.amazon.ca/dp/B0DNZRJBH3?tag=thatfootballg-ca-20",
     "image": "outfits/gameday/gameday-pink-out-soft-oct-7/bracelet/bracelet.jpeg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-pink-out-soft-oct-7/bracelet/index.html",
@@ -11160,7 +11172,9 @@
     "added": "2026-10-07",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-pink-out-soft-oct-7/bracelet/bracelet-424.jpeg",
-    "thumbnail_webp": "outfits/gameday/gameday-pink-out-soft-oct-7/bracelet/bracelet-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-pink-out-soft-oct-7/bracelet/bracelet-424.webp",
+    "asin": "B0DNZRJBH3",
+    "amazon_store": "ca-only"
   },
   {
     "id": "budget/budget-outfit-oct-19/sneakers",
@@ -11769,7 +11783,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B0eGAn62J",
+    "outbound_url": "https://www.amazon.com/dp/B0FDGGWTG6?tag=thatfootbal01-20",
     "image": null,
     "image_pending": true,
     "detail_page_url": "outfits/night-out/night-out-oct-19/boots/index.html",
@@ -11780,7 +11794,9 @@
     "added": "2026-10-19",
     "discount_percent": null,
     "thumbnail": null,
-    "thumbnail_webp": null
+    "thumbnail_webp": null,
+    "asin": "B0FDGGWTG6",
+    "amazon_store": "com"
   },
   {
     "id": "night-out/night-out-oct-19/tee",
@@ -11815,7 +11831,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B00bOQkPK",
+    "outbound_url": "https://www.amazon.com/dp/B0C6QVN5XQ?tag=thatfootbal01-20",
     "image": null,
     "image_pending": true,
     "detail_page_url": "outfits/old-money/old-money-oct-19/loafers/index.html",
@@ -11826,7 +11842,9 @@
     "added": "2026-10-19",
     "discount_percent": null,
     "thumbnail": null,
-    "thumbnail_webp": null
+    "thumbnail_webp": null,
+    "asin": "B0C6QVN5XQ",
+    "amazon_store": "com"
   },
   {
     "id": "old-money/old-money-oct-19/sweater",
@@ -11861,7 +11879,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B0fCbgzlL",
+    "outbound_url": "https://www.amazon.com/dp/B09LJ1ZN59?tag=thatfootbal01-20",
     "image": null,
     "image_pending": true,
     "detail_page_url": "outfits/old-money/old-money-oct-19/watch/index.html",
@@ -11872,7 +11890,9 @@
     "added": "2026-10-19",
     "discount_percent": null,
     "thumbnail": null,
-    "thumbnail_webp": null
+    "thumbnail_webp": null,
+    "asin": "B09LJ1ZN59",
+    "amazon_store": "com"
   },
   {
     "id": "streetwear/streetwear-outfit-oct-19/jacket",
@@ -11955,7 +11975,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B014Xf1ch",
+    "outbound_url": "https://www.amazon.com/dp/B0DPFVGZLN?tag=thatfootbal01-20",
     "image": null,
     "image_pending": true,
     "detail_page_url": "outfits/wedding/wedding-outfit-oct-19/oxfords/index.html",
@@ -11966,7 +11986,9 @@
     "added": "2026-10-19",
     "discount_percent": null,
     "thumbnail": null,
-    "thumbnail_webp": null
+    "thumbnail_webp": null,
+    "asin": "B0DPFVGZLN",
+    "amazon_store": "com"
   },
   {
     "id": "wedding/wedding-outfit-oct-19/suit",
@@ -16748,7 +16770,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B0g4LAlfO",
+    "outbound_url": "https://www.amazon.com/dp/B07G1CRS25?tag=thatfootbal01-20",
     "image": "outfits/gameday/gameday-oct-26-5/jersey/jersey.jpg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-oct-26-5/jersey/index.html",
@@ -16761,7 +16783,9 @@
     "week": "oct-26",
     "inflated_original": false,
     "thumbnail": "outfits/gameday/gameday-oct-26-5/jersey/jersey-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-oct-26-5/jersey/jersey-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-oct-26-5/jersey/jersey-424.webp",
+    "asin": "B07G1CRS25",
+    "amazon_store": "com"
   },
   {
     "id": "date-night/date-night-nov-2/chelsea-boots",
