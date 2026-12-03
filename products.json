@@ -8847,7 +8847,8 @@
     "added": "2026-10-05",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-oct-5-2/tee/tee-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-oct-5-2/tee/tee-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-oct-5-2/tee/tee-424.webp",
+    "discontinued": true
   },
   {
     "id": "gameday/gameday-oct-5-3/boots",
@@ -9037,7 +9038,8 @@
     "added": "2026-10-05",
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-oct-5-4/jersey/jersey-424.jpg",
-    "thumbnail_webp": "outfits/gameday/gameday-oct-5-4/jersey/jersey-424.webp"
+    "thumbnail_webp": "outfits/gameday/gameday-oct-5-4/jersey/jersey-424.webp",
+    "discontinued": true
   },
   {
     "id": "gameday/gameday-oct-5/jacket",

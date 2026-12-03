@@ -480,6 +480,11 @@ def targets():
         rel = p["detail_page_url"]
         if gift_guide.listing_only(p):
             continue  # the gift guide page keeps its own a.gg-shop tracking
+        if p.get("discontinued") and os.path.isfile(_abs(rel)):
+            # Gone from the retailer: the page's button points back to its
+            # outfit page, so it gets the tag only and no affiliate_click.
+            out[rel] = None
+            continue
         if os.path.isfile(_abs(rel)):
             out[rel] = (detail_params(p), None, "a.shop", "product")
     return out

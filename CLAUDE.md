@@ -88,7 +88,16 @@ generator add a `confirmed` entry (`consecutive` 2) whose `note` starts
 with `manual:`. Runs never change or remove a `manual:` entry, so delete
 it by hand when the product is back in stock. Hide it from the products
 page too (`categories.json` `hidden`), and take it out of both places
-together. Currently sold out (remove from both `data/dead_links.json` and
+together. A product gone for good with no replacement yet gets the same
+two entries plus `"discontinued": true` on its record: its page's
+button reads "See the full outfit" and links to `../` (the outfit
+page), its price line says it's no longer available, and
+`add_analytics.py` gives that page the tag only, with no
+`affiliate_click` (so item 6 doesn't ask for an outbound `.shop` link).
+Currently discontinued: `gameday/gameday-oct-5-2/tee` (Ja'Marr Chase
+tee) and `gameday/gameday-oct-5-4/jersey` (Bijan Robinson jersey), both
+off Amazon. Swapping in a replacement means a new link and record
+values, and removing all three markers. Currently sold out (remove from both `data/dead_links.json` and
 `hidden` when it's back): `trending-products/trending-products-nov-2-2/yellow-wash-jeans`,
 `trending-products/trending-products-oct-26-2/lace-up-boots`.
 
