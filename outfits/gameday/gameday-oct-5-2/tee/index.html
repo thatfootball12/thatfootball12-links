@@ -142,59 +142,6 @@
 </style>
 <script>
 (function () {
-  var P = {"retailer": "Amazon", "product_id": "gameday/gameday-oct-5-2/tee", "product_name": "Ja'Marr Chase Griddy Cincinnati Tee"}, C = null, SEL = "a.shop", T = "product";
-  var SKIP = /(^|\.)(tiktok\.com|instagram\.com|pin\.it|pinterest\.[a-z.]+)$/;
-  function retailer(host) {
-    if (/(^|\.)amazon\.|(^|\.)amzn\.to$/.test(host)) return 'Amazon';
-    if (/(^|\.)shein\.com$/.test(host)) return 'SHEIN';
-    if (/(^|\.)awin1\.com$|(^|\.)tidd\.ly$/.test(host)) return 'Awin';
-    if (/(^|\.)93n6tx\.net$/.test(host)) return 'Fanatics';
-    if (/(^|\.)tee\.pub$|(^|\.)teepublic\.com$/.test(host)) return 'TeePublic';
-    if (/(^|\.)redbubble\.com$/.test(host)) return 'Redbubble';
-    return host;
-  }
-  // The outbound destination without its query string or fragment, which
-  // is where affiliate tags live (Amazon ?tag=, Awin's ids). An Awin
-  // cread.php link reports the merchant page it forwards to (ued).
-  function linkUrl(a) {
-    var u = a;
-    try {
-      if (/(^|\.)awin1\.com$/.test(a.hostname)) {
-        var ued = new URL(a.href).searchParams.get('ued');
-        if (ued) u = new URL(ued);
-      }
-    } catch (err) {}
-    return u.protocol + '//' + u.hostname + u.pathname;
-  }
-  function linkParams(a) {
-    var host = a.hostname.replace(/^www\./, '');
-    if (SKIP.test(host)) return null;
-    var t = a.querySelector('.link-text'), img = a.querySelector('img[alt]');
-    var name = (t ? t.textContent : img ? img.alt : a.textContent).replace(/\s+/g, ' ').trim();
-    var slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-    return { retailer: retailer(host), product_id: C + '/' + slug, product_name: name };
-  }
-  function track(e) {
-    if (e.type === 'auxclick' && e.button !== 1) return;
-    var a = e.target && e.target.closest ? e.target.closest(SEL) : null;
-    if (!a || !/^https?:$/.test(a.protocol)) return;
-    var base = P || linkParams(a);
-    if (!base) return;
-    var params = {}, k;
-    for (k in base) params[k] = base[k];
-    params.link_url = linkUrl(a);
-    params.link_domain = a.hostname.replace(/^www\./, '');
-    params.outbound = true;
-    params.page_path = location.pathname;
-    params.page_type = T;
-    try { gtag('event', 'affiliate_click', params); } catch (err) {}
-  }
-  document.addEventListener('click', track);
-  document.addEventListener('auxclick', track);
-})();
-</script>
-<script>
-(function () {
   function track(e) {
     if (e.type === 'auxclick' && e.button !== 1) return;
     var a = e.target && e.target.closest ? e.target.closest('a[data-work-location]') : null;
@@ -258,9 +205,9 @@
   <img src="tee.jpg" alt="Ja&#x27;Marr Chase Griddy Tee. This image was created with AI and features AI-generated people." width="1071" height="1008" loading="eager" decoding="async">
   <p class="ai-note">This image was created with AI and features AI-generated people.</p>
   <h1>Ja&#x27;Marr Chase Griddy Cincinnati Tee</h1>
-  <div class="price">Check price on Amazon</div>
+  <div class="price">No longer available on Amazon</div>
   <p>A Ja&#x27;Marr Chase griddy graphic tee for Bengals fans.</p>
-  <a class="shop" href="https://link.amazon/B06OcYjCz" target="_blank" rel="noopener">Shop Now</a>
+  <a class="shop" href="../">See the full outfit</a>
   <a class="back" href="../" onclick="if(history.length>1){history.back();return false;}">← Back to Outfit</a>
 </div>
 <!-- site-footer:start -->
