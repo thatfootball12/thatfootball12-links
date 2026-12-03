@@ -1,5 +1,23 @@
 [
   {
+    "id": "gameday/gameday-oct-5-2/tee",
+    "retailer": "Amazon",
+    "status": "confirmed",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "consecutive": 2,
+    "note": "manual: no longer on Amazon (link.amazon short link, no ASIN); hidden until replaced"
+  },
+  {
+    "id": "gameday/gameday-oct-5-4/jersey",
+    "retailer": "Amazon",
+    "status": "confirmed",
+    "first_seen": "2026-12-03",
+    "last_seen": "2026-12-03",
+    "consecutive": 2,
+    "note": "manual: no longer on Amazon (link.amazon short link, no ASIN); hidden until replaced"
+  },
+  {
     "id": "trending-products/trending-products-nov-2-2/yellow-wash-jeans",
     "retailer": "SHEIN",
     "status": "confirmed",
