@@ -11641,7 +11641,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B08yMagsd",
+    "outbound_url": "https://www.amazon.com/dp/B07FTGY1XR?tag=thatfootbal01-20",
     "image": null,
     "image_pending": true,
     "detail_page_url": "outfits/gameday/gameday-oct-19-3/boots/index.html",
@@ -11652,7 +11652,9 @@
     "added": "2026-10-19",
     "discount_percent": null,
     "thumbnail": null,
-    "thumbnail_webp": null
+    "thumbnail_webp": null,
+    "asin": "B07FTGY1XR",
+    "amazon_store": "com"
   },
   {
     "id": "gameday/gameday-oct-19-3/hoodie",
