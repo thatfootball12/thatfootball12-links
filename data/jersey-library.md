@@ -12,12 +12,12 @@ To change a pick: edit this file and the CSV together, then re-run the link chec
 |---|---|---|---|---|---|---|
 | Chicago Bears | Caleb Williams | Nike Team Game Jersey, Navy | Navy | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/yZYo1v) |
 | Buffalo Bills | Josh Allen | Nike Game Jersey, Royal | Royal | standard | $169.99 CAD | [Buy](https://fanatics.93n6tx.net/WOM5eO) |
-| San Francisco 49ers | Fred Warner | Nike Team Game Jersey, Scarlet | Scarlet | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/KB7ENA) |
+| San Francisco 49ers | Brock Purdy | Nike Team Game Jersey, Scarlet | Scarlet | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/B57krq) |
 | Seattle Seahawks | Jaxon Smith-Njigba | Nike Team Game Jersey, College Navy | College Navy | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/rEYWP5) |
 | Green Bay Packers | Jordan Love | Nike Team Game Jersey, Green | Green | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/k4YAqn) |
 | Kansas City Chiefs | Patrick Mahomes | Nike Team Game Jersey, Red | Red | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/MKMOLY) |
 | Cincinnati Bengals | Joe Burrow | Nike Team Game Jersey, Black | Black | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/Jk7ZPr) |
-| Detroit Lions | Jared Goff | Nike Team Game Jersey, Blue | Blue | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/zzYOde) |
+| Detroit Lions | Jahmyr Gibbs | Nike Team Game Jersey, Blue | Blue | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/3kgzDd) |
 | Minnesota Vikings | Justin Jefferson | Nike Team Game Jersey, Purple | Purple | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/6kmzZV) |
 | New York Giants | Malik Nabers | Nike Team Game Jersey, Royal | Royal | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/4aXMVM) |
 | Carolina Panthers | Chuba Hubbard | Nike Team Game Jersey, Black | Black | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/rEYWMQ) |
