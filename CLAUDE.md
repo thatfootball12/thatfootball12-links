@@ -583,3 +583,11 @@ affiliate disclosure. The build writes the analytics/consent, footer,
 fonts and favicon blocks itself, and `add_analytics.py`,
 `add_fonts.py` and `add_favicons.py` keep them current like every
 other page.
+
+## Jersey library
+
+`data/jersey-library.md` is the readable list of one Fanatics jersey per NFL/NHL/NBA team
+(player, jersey, colour, style, price, Impact affiliate link); `data/jersey-library.csv` has the same
+rows plus photo and product-page URLs. Use these as the centerpiece when building game-day
+outfits and gift pins. Prices are regular prices with no promo codes (codes change weekly).
+Two NBA picks (Clippers, Bucks) exist only on Fanatics.com and are in USD.
