@@ -893,6 +893,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0BWN366Z4": {
+  "marketplace": "ca",
+  "note": "404",
+  "checked": "2026-12-07",
+  "source": "amazon.com fetch"
+ },
  "B0BWN7XJH4": {
   "marketplace": "com",
   "note": "already linked on amazon.com",

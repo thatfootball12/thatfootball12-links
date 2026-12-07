@@ -27,7 +27,7 @@ To change a pick: edit this file and the CSV together, then re-run the link chec
 | Pittsburgh Steelers | T.J. Watt | Nike Team Game Jersey, Black | Black | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/WO7E5P) |
 | New England Patriots | Drake Maye | Nike Team Game Jersey, Navy | Navy | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/2RZ7Dz) |
 | Arizona Cardinals | Trey McBride | Nike Team Game Jersey, Cardinal | Cardinal | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/0GVzGP) |
-| Atlanta Falcons | Bijan Robinson | Nike Team Game Jersey, Red | Red | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/OY7EYz) |
+| Atlanta Falcons | Bijan Robinson | Nike Game Jersey, Black | Black | standard | $184.99 CAD | [Buy](https://fanatics.93n6tx.net/E07m4P) |
 | Baltimore Ravens | Lamar Jackson | Nike Team Game Jersey, Purple | Purple | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/R07E0a) |
 | Cleveland Browns | Shedeur Sanders | Nike Team Game Jersey, Brown | Brown | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/VO7d4a) |
 | Dallas Cowboys | CeeDee Lamb | Nike Game Jersey, Navy | Navy | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/B57kKx) |
