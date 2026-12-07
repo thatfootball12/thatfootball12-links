@@ -95,8 +95,8 @@ page), its price line says it's no longer available, and
 `add_analytics.py` gives that page the tag only, with no
 `affiliate_click` (so item 6 doesn't ask for an outbound `.shop` link).
 Currently discontinued: `gameday/gameday-oct-5-2/tee` (Ja'Marr Chase
-tee) and `gameday/gameday-oct-5-4/jersey` (Bijan Robinson jersey), both
-off Amazon. Swapping in a replacement means a new link and record
+tee), off Amazon. (The Bijan Robinson jersey, `gameday/gameday-oct-5-4/jersey`,
+was replaced in place by the black Nike Game jersey from Fanatics in Dec 2026.) Swapping in a replacement means a new link and record
 values, and removing all three markers. Currently sold out (remove from both `data/dead_links.json` and
 `hidden` when it's back): `trending-products/trending-products-nov-2-2/yellow-wash-jeans`,
 `trending-products/trending-products-oct-26-2/lace-up-boots`.
