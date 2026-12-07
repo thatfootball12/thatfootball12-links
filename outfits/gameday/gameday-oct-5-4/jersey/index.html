@@ -142,6 +142,59 @@
 </style>
 <script>
 (function () {
+  var P = {"retailer": "Fanatics", "product_id": "gameday/gameday-oct-5-4/jersey", "product_name": "Bijan Robinson Atlanta Falcons Nike Game Jersey - Black"}, C = null, SEL = "a.shop", T = "product";
+  var SKIP = /(^|\.)(tiktok\.com|instagram\.com|pin\.it|pinterest\.[a-z.]+)$/;
+  function retailer(host) {
+    if (/(^|\.)amazon\.|(^|\.)amzn\.to$/.test(host)) return 'Amazon';
+    if (/(^|\.)shein\.com$/.test(host)) return 'SHEIN';
+    if (/(^|\.)awin1\.com$|(^|\.)tidd\.ly$/.test(host)) return 'Awin';
+    if (/(^|\.)93n6tx\.net$/.test(host)) return 'Fanatics';
+    if (/(^|\.)tee\.pub$|(^|\.)teepublic\.com$/.test(host)) return 'TeePublic';
+    if (/(^|\.)redbubble\.com$/.test(host)) return 'Redbubble';
+    return host;
+  }
+  // The outbound destination without its query string or fragment, which
+  // is where affiliate tags live (Amazon ?tag=, Awin's ids). An Awin
+  // cread.php link reports the merchant page it forwards to (ued).
+  function linkUrl(a) {
+    var u = a;
+    try {
+      if (/(^|\.)awin1\.com$/.test(a.hostname)) {
+        var ued = new URL(a.href).searchParams.get('ued');
+        if (ued) u = new URL(ued);
+      }
+    } catch (err) {}
+    return u.protocol + '//' + u.hostname + u.pathname;
+  }
+  function linkParams(a) {
+    var host = a.hostname.replace(/^www\./, '');
+    if (SKIP.test(host)) return null;
+    var t = a.querySelector('.link-text'), img = a.querySelector('img[alt]');
+    var name = (t ? t.textContent : img ? img.alt : a.textContent).replace(/\s+/g, ' ').trim();
+    var slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    return { retailer: retailer(host), product_id: C + '/' + slug, product_name: name };
+  }
+  function track(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    var a = e.target && e.target.closest ? e.target.closest(SEL) : null;
+    if (!a || !/^https?:$/.test(a.protocol)) return;
+    var base = P || linkParams(a);
+    if (!base) return;
+    var params = {}, k;
+    for (k in base) params[k] = base[k];
+    params.link_url = linkUrl(a);
+    params.link_domain = a.hostname.replace(/^www\./, '');
+    params.outbound = true;
+    params.page_path = location.pathname;
+    params.page_type = T;
+    try { gtag('event', 'affiliate_click', params); } catch (err) {}
+  }
+  document.addEventListener('click', track);
+  document.addEventListener('auxclick', track);
+})();
+</script>
+<script>
+(function () {
   function track(e) {
     if (e.type === 'auxclick' && e.button !== 1) return;
     var a = e.target && e.target.closest ? e.target.closest('a[data-work-location]') : null;
@@ -154,9 +207,9 @@
 </script>
 <!-- analytics:end -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bijan Robinson Falcons Jersey • ThatFootball12</title>
-<meta property="og:title" content="Bijan Robinson Falcons Jersey" />
-<meta property="og:description" content="Bijan Robinson&#x27;s Falcons Pro Line jersey in black. This image was created with AI and features AI-generated people." />
+<title>Bijan Robinson Atlanta Falcons Nike Game Jersey - Black • ThatFootball12</title>
+<meta property="og:title" content="Bijan Robinson Atlanta Falcons Nike Game Jersey - Black" />
+<meta property="og:description" content="The officially licensed Nike Game jersey in Falcons black with Bijan Robinson&#x27;s 7 and red trim. Roomy enough to layer, and it matches the black-and-red look in the outfit." />
 <meta property="og:image" content="https://thatfootball12.github.io/thatfootball12-links/outfits/gameday/gameday-oct-5-4/jersey/jersey.jpg" />
 <!-- canonical:start -->
 <link rel="canonical" href="https://thatfootball12.github.io/thatfootball12-links/outfits/gameday/gameday-oct-5-4/jersey/">
@@ -164,11 +217,12 @@
 <!-- canonical:end -->
 <meta property="og:type" content="product" />
 <meta property="og:site_name" content="ThatFootball12" />
-<meta property="og:availability" content="instock" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Bijan Robinson Falcons Pro Line Jersey" />
-<meta name="twitter:description" content="Bijan Robinson&#x27;s Falcons Pro Line jersey in black. This image was created with AI and features AI-generated people." />
+<meta name="twitter:title" content="Bijan Robinson Atlanta Falcons Nike Game Jersey - Black" />
+<meta name="twitter:description" content="The officially licensed Nike Game jersey in Falcons black with Bijan Robinson&#x27;s 7 and red trim. Roomy enough to layer, and it matches the black-and-red look in the outfit." />
 <meta name="twitter:image" content="https://thatfootball12.github.io/thatfootball12-links/outfits/gameday/gameday-oct-5-4/jersey/jersey.jpg" />
+<meta property="product:price:amount" content="184.99" />
+<meta property="product:price:currency" content="CAD" />
 <!-- fonts:start -->
 <link rel="preload" href="../../../../assets/fonts/web/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../../assets/fonts/web/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -187,7 +241,8 @@
   .wrap{width:100%;max-width:420px;}
   img{width:100%;height:auto;border-radius:12px;margin-bottom:20px;border:2px solid #2A2620;}
   h1{font-family:'Anton',sans-serif;font-size:28px;line-height:1.1;margin-bottom:8px;}
-  .price{color:var(--gold);font-size:22px;font-weight:600;margin-bottom:16px;}
+  .price{color:var(--gold);font-size:22px;font-weight:600;margin-bottom:4px;}
+  .currency-note{font-size:11px;color:var(--bone-dim);opacity:.75;margin-bottom:16px;}
   p{font-size:15px;line-height:1.5;color:var(--bone-dim);margin-bottom:28px;}
   .ai-note{margin:-12px 0 16px;text-align:center;font-size:11px;line-height:1.5;color:var(--bone-dim);}
   .shop{display:block;text-align:center;background:var(--crimson);color:#fff;font-family:'Oswald',sans-serif;font-size:15px;letter-spacing:1px;text-transform:uppercase;padding:16px;border-radius:10px;text-decoration:none;}
@@ -202,12 +257,12 @@
 </head>
 <body>
 <div class="wrap">
-  <img src="jersey.jpg" alt="Bijan Robinson Falcons Jersey. This image was created with AI and features AI-generated people." width="1191" height="896" loading="eager" decoding="async">
-  <p class="ai-note">This image was created with AI and features AI-generated people.</p>
-  <h1>Bijan Robinson Falcons Pro Line Jersey</h1>
-  <div class="price">No longer available on Amazon</div>
-  <p>Bijan Robinson&#x27;s Falcons Pro Line jersey in black.</p>
-  <a class="shop" href="../">See the full outfit</a>
+  <img src="jersey.jpg" alt="Bijan Robinson Atlanta Falcons Nike Game Jersey - Black" width="1200" height="1200" loading="eager" decoding="async">
+  <h1>Bijan Robinson Atlanta Falcons Nike Game Jersey - Black</h1>
+  <div class="price">CA$184.99</div>
+  <div class="currency-note">Prices shown in CAD</div>
+  <p>The officially licensed Nike Game jersey in Falcons black with Bijan Robinson&#x27;s 7 and red trim. Roomy enough to layer, and it matches the black-and-red look in the outfit.</p>
+  <a class="shop" href="https://fanatics.93n6tx.net/E07m4P" target="_blank" rel="noopener">Shop Now</a>
   <a class="back" href="../" onclick="if(history.length>1){history.back();return false;}">← Back to Outfit</a>
 </div>
 <!-- site-footer:start -->

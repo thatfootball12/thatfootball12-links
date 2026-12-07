@@ -9031,13 +9031,13 @@
   {
     "id": "gameday/gameday-oct-5-4/jersey",
     "slug": "jersey",
-    "name": "Bijan Robinson Falcons Pro Line Jersey",
+    "name": "Bijan Robinson Atlanta Falcons Nike Game Jersey - Black",
     "item_type": "Tees & Graphics",
-    "price": null,
-    "currency": null,
-    "currency_source": null,
-    "retailer": "Amazon",
-    "outbound_url": "https://link.amazon/B09XTYdRe",
+    "price": 184.99,
+    "currency": "CAD",
+    "currency_source": "meta tag",
+    "retailer": "Fanatics",
+    "outbound_url": "https://fanatics.93n6tx.net/E07m4P",
     "image": "outfits/gameday/gameday-oct-5-4/jersey/jersey.jpg",
     "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-oct-5-4/jersey/index.html",
@@ -9049,7 +9049,7 @@
     "discount_percent": null,
     "thumbnail": "outfits/gameday/gameday-oct-5-4/jersey/jersey-424.jpg",
     "thumbnail_webp": "outfits/gameday/gameday-oct-5-4/jersey/jersey-424.webp",
-    "discontinued": true
+    "ai_image": false
   },
   {
     "id": "gameday/gameday-oct-5/jacket",
