@@ -1,0 +1,136 @@
+{
+  "batch": "dec-14b",
+  "week_start": "2026-12-14",
+  "hashtags_first": true,
+  "note": "Dec 14 batch B: 2 pins that missed the first upload (Bedard, Pastrnak) plus 6 new jersey outfits (gameday-dec-14-7 to -12). All outfit pins use AI images.",
+  "pins": [
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-4",
+      "title": "Sports Bar Watch Party Fit Done Right 🍻",
+      "description": "A wine Donovan Mitchell Cavaliers jersey over a long-sleeve tee with cargo pants and clean white sneakers. Comfortable for a few hours at the bar and sharp enough to look like you planned it. Fan gear that still looks like an outfit, not a costume. Watch party season is in full swing.",
+      "hashtags": [
+        "#BasketballGameOutfitMen",
+        "#NBAJerseyOutfit",
+        "#SportyCasualFit",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a wine Mitchell Cavaliers jersey over a long-sleeve tee at a sports bar",
+      "board": "Game Day Outfits for Men",
+      "section": "Basketball Styling",
+      "section_locked": true
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-5",
+      "title": "Night-Out Fit With a Blackhawks Jersey Under Leather 🖤",
+      "description": "A red Bedard Blackhawks jersey under a leather-look jacket with dark jeans and Chelsea boots. Bold enough for the bar, put together enough that it doesn't feel like a costume. Already own the jeans? Just add the jersey. Hockey season layering is trending right now.",
+      "hashtags": [
+        "#HockeyJerseyOutfitMen",
+        "#HockeyGameOutfitMen",
+        "#WhatToWearToAHockeyGame",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a red Bedard Blackhawks jersey under a leather-look jacket at a bar",
+      "board": "Game Day Outfits for Men",
+      "section": "Hockey Night",
+      "section_locked": true
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-7",
+      "title": "Couch Watch Party Fit That Still Counts as Dressed 🛋️",
+      "description": "Joe Burrow's black Bengals jersey over a waffle henley with grey sweatpants and cozy slippers. Fan gear that still looks like an outfit, not a costume, and it's mostly stuff already in your closet. Sunday football outfit men are all over the feed right now.",
+      "hashtags": [
+        "#SundayFootballOutfit",
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a black Burrow Bengals jersey over a henley with sweatpants on a couch",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Jersey Styling",
+      "section_locked": true
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-8",
+      "title": "Cold Tailgate Layers That Actually Work 🥶",
+      "description": "Justin Jefferson's purple Vikings jersey over a zip hoodie with a puffer vest, black jeans and warm gloves. A football game outfit for men in winter that keeps the jersey front and centre. Fan gear that still looks like an outfit, not a costume, and playoff season is right around the corner.",
+      "hashtags": [
+        "#TailgateOutfitMen",
+        "#ColdWeatherOutfit",
+        "#NFLFanGear",
+        "#JerseyOutfitMen"
+      ],
+      "alt_text": "Man in a purple Jefferson Vikings jersey over a hoodie with puffer vest and gloves",
+      "board": "Game Day Outfits for Men",
+      "section": "Cold Weather Game Day",
+      "section_locked": true
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-9",
+      "title": "Rooftop Night Out in a Lakers Jersey 🌃",
+      "description": "Luka Dončić's gold Lakers jersey over a black tee with black jeans, white high-tops and a layered chain. An NBA jersey outfit for men that works at the game or after it. Fan gear that still looks like an outfit, not a costume, and basketball season is in full swing.",
+      "hashtags": [
+        "#NBAJerseyOutfit",
+        "#BasketballGameOutfit",
+        "#JerseyOutfitMen",
+        "#NightOutOutfit"
+      ],
+      "alt_text": "Man in a gold Doncic Lakers jersey over a black tee with black jeans on a rooftop at night",
+      "board": "Game Day Outfits for Men",
+      "section": "Basketball Styling",
+      "section_locked": true
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-10",
+      "title": "Boston Fall Street Fit, Jersey Edition 🍂",
+      "description": "Jayson Tatum's green Celtics jersey over a white long-sleeve tee with khakis, white sneakers and a knit beanie. A basketball game outfit for men that feels like real street style. Fan gear that still looks like an outfit, not a costume, and cold-weather layering is peaking.",
+      "hashtags": [
+        "#NBAJerseyOutfit",
+        "#BasketballGameOutfit",
+        "#StreetStyleMen",
+        "#JerseyOutfitMen"
+      ],
+      "alt_text": "Man in a green Tatum Celtics jersey over a white long-sleeve tee with khakis on a city street",
+      "board": "Game Day Outfits for Men",
+      "section": "Basketball Styling",
+      "section_locked": true
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-11",
+      "title": "What to Wear to a Hockey Game Without the Costume 🏒",
+      "description": "Nathan MacKinnon's burgundy Avalanche jersey over a white long-sleeve tee with navy jeans and leather ankle boots. A hockey jersey outfit for men that holds up on the concourse. Fan gear that still looks like an outfit, not a costume, and hockey season is just heating up.",
+      "hashtags": [
+        "#HockeyGameOutfit",
+        "#HockeyJerseyOutfit",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a burgundy MacKinnon Avalanche jersey with navy jeans and boots in an arena concourse",
+      "board": "Game Day Outfits for Men",
+      "section": "Hockey Night",
+      "section_locked": true
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-12",
+      "title": "Hockey Jersey Under a Jacket for a Cold Day 🧥",
+      "description": "Sidney Crosby's black and gold Penguins jersey under a sherpa-lined fleece with slim jeans and yellow sneakers. A cold weather hockey outfit for men that's easy to repeat. Fan gear that still looks like an outfit, not a costume, and winter layering season is here.",
+      "hashtags": [
+        "#HockeyJerseyOutfit",
+        "#ColdWeatherOutfit",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a black Crosby Penguins jersey under a fleece jacket with jeans on a coffee run",
+      "board": "Game Day Outfits for Men",
+      "section": "Hockey Night",
+      "section_locked": true
+    }
+  ]
+}
