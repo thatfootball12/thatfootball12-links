@@ -16,9 +16,9 @@ Files: pinterest/pinterest_bulk_dec-14b.csv
 
 | Board | Section | Pins |
 |---|---|---|
-| Game Day Outfits for Men | Basketball Styling | 3 |
+| Game Day Outfits for Men | Basketball Styling | 2 |
 | Game Day Outfits for Men | Cold Weather Game Day | 1 |
-| Game Day Outfits for Men | Hockey Night | 3 |
+| Game Day Outfits for Men | Hockey Night | 4 |
 | Game Day Outfits for Men | Team Jersey Styling | 1 |
 
 ## Thin sections
@@ -44,8 +44,8 @@ Pins per thin section (target 10). Before = live and scheduled pins counted so f
 ### AI-modified label
 The CSV has no column for it. Add the label to each of these pins after upload (8):
 
-- Mon 13:15 — Sports Bar Watch Party Fit Done Right 🍻 (also tick: includes an AI-generated person)
-- Mon 19:45 — Night-Out Fit With a Blackhawks Jersey Under Leather 🖤 (also tick: includes an AI-generated person)
+- Mon 13:15 — Night-Out Fit With a Blackhawks Jersey Under Leather 🖤 (also tick: includes an AI-generated person)
+- Mon 19:45 — Pub-Ready Bruins Jersey Fit for a Cold Night 🏒 (also tick: includes an AI-generated person)
 - Tue 13:15 — Couch Watch Party Fit That Still Counts as Dressed 🛋️ (also tick: includes an AI-generated person)
 - Tue 19:45 — Cold Tailgate Layers That Actually Work 🥶 (also tick: includes an AI-generated person)
 - Wed 13:15 — Rooftop Night Out in a Lakers Jersey 🌃 (also tick: includes an AI-generated person)
@@ -56,8 +56,8 @@ The CSV has no column for it. Add the label to each of these pins after upload (
 ### Alt text
 The CSV has no column for it. Paste after upload:
 
-- Sports Bar Watch Party Fit Done Right 🍻: Man in a wine Mitchell Cavaliers jersey over a long-sleeve tee at a sports bar
 - Night-Out Fit With a Blackhawks Jersey Under Leather 🖤: Man in a red Bedard Blackhawks jersey under a leather-look jacket at a bar
+- Pub-Ready Bruins Jersey Fit for a Cold Night 🏒: Man in a black Pastrnak Bruins jersey over a henley with a beanie in a pub
 - Couch Watch Party Fit That Still Counts as Dressed 🛋️: Man in a black Burrow Bengals jersey over a henley with sweatpants on a couch
 - Cold Tailgate Layers That Actually Work 🥶: Man in a purple Jefferson Vikings jersey over a hoodie with puffer vest and gloves
 - Rooftop Night Out in a Lakers Jersey 🌃: Man in a gold Doncic Lakers jersey over a black tee with black jeans on a rooftop at night
