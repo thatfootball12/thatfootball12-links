@@ -7,7 +7,7 @@ category: Gift guides
 search_phrase: last minute gifts for men
 hero: hero.jpg
 hero_alt: Casio F91W classic digital watch (AI-generated illustration)
-draft: true
+draft: false
 related:
   - /gift-guide/
   - /blog/christmas-gifts-under-50-2026/
