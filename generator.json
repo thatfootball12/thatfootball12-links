@@ -111,7 +111,13 @@
         "gameday-dec-14-9",
         "gameday-dec-14-10",
         "gameday-dec-14-11",
-        "gameday-dec-14-12"
+        "gameday-dec-14-12",
+        "gameday-dec-14-13",
+        "gameday-dec-14-14",
+        "gameday-dec-14-15",
+        "gameday-dec-14-16",
+        "gameday-dec-14-17",
+        "gameday-dec-14-18"
       ]
     },
     {
@@ -236,7 +242,8 @@
         "streetwear-outfit-sept-1",
         "streetwear-outfit-sept-15",
         "streetwear-outfit-sept-28",
-        "streetwear-outfit-sept-28-2"
+        "streetwear-outfit-sept-28-2",
+        "streetwear-dec-14"
       ]
     },
     {
@@ -281,7 +288,9 @@
         "casual-outfit-sept-8",
         "casual-outfit-sept-9",
         "everyday-fit-check-aug-11",
-        "housewarming-sept-8"
+        "housewarming-sept-8",
+        "casual-dec-14",
+        "casual-dec-14-2"
       ]
     }
   ],
@@ -342,7 +351,12 @@
     "trending-products-sept-17",
     "trending-products-sept-22",
     "trending-products-sept-4",
-    "trending-products-sept-9"
+    "trending-products-sept-9",
+    "trending-products-dec-14",
+    "trending-products-dec-14-2",
+    "trending-products-dec-14-3",
+    "trending-products-dec-14-4",
+    "trending-products-dec-14-5"
   ],
   "slots": {
     "top": {
