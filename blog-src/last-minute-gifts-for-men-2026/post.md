@@ -16,6 +16,8 @@ related:
 
 *Updated December 2026*
 
+Needing a last minute gift for him and struggling to figure out what? Don’t make things too complicated. Here you’ll find 8 picks, and importantly, something for everyone.
+
 Christmas is close, and you still don't have anything for him. This is the short list for that spot: eight gifts that need no size, no guesswork and no wrapping gymnastics. Most are small, so they're easy to ship, easy to hide and easy to get right.
 
 Every pick here is an Amazon listing. Shipping cutoffs get tight this close to the 25th, so open each listing and read the delivery date before you order. If it doesn't land before Christmas, move on to the next pick.
