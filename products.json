@@ -32116,8 +32116,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/MK7G7n",
-    "image": null,
-    "image_pending": true,
+    "image": "videos/trending-products/trending-products-dec-14-4/leafs-carhartt-47-knit-hat/leafs-carhartt-47-knit-hat.jpg",
+    "image_pending": false,
     "detail_page_url": "videos/trending-products/trending-products-dec-14-4/leafs-carhartt-47-knit-hat/index.html",
     "campaign": "trending-products-dec-14-4",
     "theme": "trending-products",
@@ -32127,7 +32127,9 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
-    "ai_image": false
+    "ai_image": false,
+    "thumbnail": "videos/trending-products/trending-products-dec-14-4/leafs-carhartt-47-knit-hat/leafs-carhartt-47-knit-hat-424.jpg",
+    "thumbnail_webp": "videos/trending-products/trending-products-dec-14-4/leafs-carhartt-47-knit-hat/leafs-carhartt-47-knit-hat-424.webp"
   },
   {
     "id": "trending-products/trending-products-dec-14-4/leafs-brain-freeze-knit-hat",
@@ -32139,8 +32141,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/7XzRz5",
-    "image": null,
-    "image_pending": true,
+    "image": "videos/trending-products/trending-products-dec-14-4/leafs-brain-freeze-knit-hat/leafs-brain-freeze-knit-hat.jpg",
+    "image_pending": false,
     "detail_page_url": "videos/trending-products/trending-products-dec-14-4/leafs-brain-freeze-knit-hat/index.html",
     "campaign": "trending-products-dec-14-4",
     "theme": "trending-products",
@@ -32150,7 +32152,9 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
-    "ai_image": false
+    "ai_image": false,
+    "thumbnail": "videos/trending-products/trending-products-dec-14-4/leafs-brain-freeze-knit-hat/leafs-brain-freeze-knit-hat-424.jpg",
+    "thumbnail_webp": "videos/trending-products/trending-products-dec-14-4/leafs-brain-freeze-knit-hat/leafs-brain-freeze-knit-hat-424.webp"
   },
   {
     "id": "trending-products/trending-products-dec-14-4/leafs-byline-hoodie",
@@ -32162,8 +32166,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/xJYVYy",
-    "image": null,
-    "image_pending": true,
+    "image": "videos/trending-products/trending-products-dec-14-4/leafs-byline-hoodie/leafs-byline-hoodie.jpg",
+    "image_pending": false,
     "detail_page_url": "videos/trending-products/trending-products-dec-14-4/leafs-byline-hoodie/index.html",
     "campaign": "trending-products-dec-14-4",
     "theme": "trending-products",
@@ -32173,7 +32177,9 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
-    "ai_image": false
+    "ai_image": false,
+    "thumbnail": "videos/trending-products/trending-products-dec-14-4/leafs-byline-hoodie/leafs-byline-hoodie-424.jpg",
+    "thumbnail_webp": "videos/trending-products/trending-products-dec-14-4/leafs-byline-hoodie/leafs-byline-hoodie-424.webp"
   },
   {
     "id": "trending-products/trending-products-dec-14-4/tj-watt-funko-pop",
@@ -32208,8 +32214,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/KBQeW9",
-    "image": null,
-    "image_pending": true,
+    "image": "videos/trending-products/trending-products-dec-14-4/josh-allen-tee/josh-allen-tee.jpg",
+    "image_pending": false,
     "detail_page_url": "videos/trending-products/trending-products-dec-14-4/josh-allen-tee/index.html",
     "campaign": "trending-products-dec-14-4",
     "theme": "trending-products",
@@ -32219,7 +32225,9 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
-    "ai_image": false
+    "ai_image": false,
+    "thumbnail": "videos/trending-products/trending-products-dec-14-4/josh-allen-tee/josh-allen-tee-424.jpg",
+    "thumbnail_webp": "videos/trending-products/trending-products-dec-14-4/josh-allen-tee/josh-allen-tee-424.webp"
   },
   {
     "id": "trending-products/trending-products-dec-14-4/packers-blanket",
@@ -32231,8 +32239,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/m4Qg01",
-    "image": null,
-    "image_pending": true,
+    "image": "videos/trending-products/trending-products-dec-14-4/packers-blanket/packers-blanket.jpg",
+    "image_pending": false,
     "detail_page_url": "videos/trending-products/trending-products-dec-14-4/packers-blanket/index.html",
     "campaign": "trending-products-dec-14-4",
     "theme": "trending-products",
@@ -32242,7 +32250,9 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
-    "ai_image": false
+    "ai_image": false,
+    "thumbnail": "videos/trending-products/trending-products-dec-14-4/packers-blanket/packers-blanket-424.jpg",
+    "thumbnail_webp": "videos/trending-products/trending-products-dec-14-4/packers-blanket/packers-blanket-424.webp"
   },
   {
     "id": "trending-products/trending-products-dec-14-4/49ers-socks",
@@ -32254,8 +32264,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/qWPnBL",
-    "image": null,
-    "image_pending": true,
+    "image": "videos/trending-products/trending-products-dec-14-4/49ers-socks/49ers-socks.jpg",
+    "image_pending": false,
     "detail_page_url": "videos/trending-products/trending-products-dec-14-4/49ers-socks/index.html",
     "campaign": "trending-products-dec-14-4",
     "theme": "trending-products",
@@ -32265,7 +32275,9 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
-    "ai_image": false
+    "ai_image": false,
+    "thumbnail": "videos/trending-products/trending-products-dec-14-4/49ers-socks/49ers-socks-424.jpg",
+    "thumbnail_webp": "videos/trending-products/trending-products-dec-14-4/49ers-socks/49ers-socks-424.webp"
   },
   {
     "id": "casual/casual-dec-14/henley",
@@ -32823,8 +32835,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/E07rMD",
-    "image": null,
-    "image_pending": true,
+    "image": "outfits/gameday/gameday-dec-14-16/jersey/jersey.jpg",
+    "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-dec-14-16/jersey/index.html",
     "campaign": "gameday-dec-14-16",
     "theme": "gameday",
@@ -32834,7 +32846,9 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
-    "ai_image": false
+    "ai_image": false,
+    "thumbnail": "outfits/gameday/gameday-dec-14-16/jersey/jersey-424.jpg",
+    "thumbnail_webp": "outfits/gameday/gameday-dec-14-16/jersey/jersey-424.webp"
   },
   {
     "id": "gameday/gameday-dec-14-16/jeans",
