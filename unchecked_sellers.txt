@@ -9,7 +9,14 @@
 #
 # id<TAB>goods id<TAB>plain SHEIN URL
 
-# added 2026-10-19 (59)
+# added 2026-12-14 (5)
+gameday/gameday-dec-14-10/tee	537542509	https://ca.shein.com/ESTAVOR-Men-s-Casual-Versatile-White-Long-Sleeve-T-Shirt-p-537542509.html
+gameday/gameday-dec-14-11/tee	537542509	https://ca.shein.com/ESTAVOR-Men-s-Casual-Versatile-White-Long-Sleeve-T-Shirt-p-537542509.html
+gameday/gameday-dec-14-7/waffle-henley	231827098	https://ca.shein.com/1pc-Men-s-Henley-Neck-Waffle-Knit-Top-Loose-Fit-Lightweight-Breathable-T-Shirt-With-Button-Details-Suitable-For-Casual-Outings-Low-Key-High-Quality-Old-Money-Style-p-231827098.html
+gameday/gameday-dec-14-8/jeans	144202184	https://ca.shein.com/Men-s-Casual-Washed-Straight-Loose-Fit-Jeans-p-144202184.html
+gameday/gameday-dec-14-9/tee	74018724	https://ca.shein.com/DAZY-Black-Slim-Fit-Short-Sleeve-T-Shirt-For-Men-Summer-p-74018724.html
+
+# added 2026-10-19 (58)
 business-casual/business-casual-oct-19/cardigan	51244900	https://ca.shein.com/Manfinity-Homme-Men-s-Solid-Color-Button-Down-Cardigan-Casual-Long-Sleeve-Autumn-Winter-p-51244900.html
 business-casual/business-casual-oct-19/shirt	82652424	https://ca.shein.com/Manfinity-Mode-Men-s-Business-Casual-Blue-Long-Sleeve-Striped-Shirt-Nice-Shirts-For-Men-For-Fall-Formal-Ceremony-p-82652424.html
 business-casual/business-casual-oct-19/trousers	429754174	https://ca.shein.com/Manfinity-Mode-Men-s-Solid-Color-Slant-Pocket-Buckle-Waist-Casual-Suit-Trousers-Formal-Ceremony-p-429754174.html
@@ -31,7 +38,6 @@ gameday/gameday-oct-19/beanie	3427248	https://ca.shein.com/Men-Solid-Knitted-Bea
 gameday/gameday-oct-19/quarter-zip	156425465	https://ca.shein.com/Marcello-Vane-Men-s-Solid-Color-Half-Zip-Raglan-Sleeve-Knit-Casual-Sweater-Fall-Winter-p-156425465.html
 gameday/gameday-oct-19/sneakers	37088390	https://ca.shein.com/36-45-Unisex-Lace-Up-Casual-Sports-Sneakers-Highly-Attractive-White-Shoes-Versatile-Soft-Sole-Student-Skate-Shoes-Couple-Shoes-36-45-p-37088390.html
 gameday/gameday-oct-19-2/hoodie	369266595	https://ca.shein.com/Men-s-Casual-Minimalist-Solid-Color-Kangaroo-Pocket-Drawstring-Hoodie-Suitable-For-Daily-Commute-Autumn-Winter-p-369266595.html
-gameday/gameday-oct-19-2/jeans	64850811	https://ca.shein.com/1pc-Men-s-Blue-Slim-Fit-Stretchy-Denim-Jeans-p-64850811.html
 gameday/gameday-oct-19-2/shacket	71691335	https://ca.shein.com/Thin-Corduroy-Men-s-Casual-Shacket-With-Double-Patch-Pockets-Everyday-Casual-Fashion-Minimalist-Long-Sleeve-Shirt-For-Outings-Commuting-And-Streetwear-p-71691335.html
 gameday/gameday-oct-19-3/beanie	40925268	https://ca.shein.com/Unisex-Thick-Knit-Beanie-Hat-For-Outdoor-Sports-In-Autumn-Winter-Solid-Color-Simple-Style-With-Lining-Suitable-For-Outdoor-Activities-Like-Skiing-Cycling-Skateboarding-Hiking-Walking-In-Cold-Season-Fall-Outfit-p-40925268.html
 gameday/gameday-oct-19-3/hoodie	49074232	https://ca.shein.com/Men-s-Solid-Color-Drop-Shoulder-Long-Sleeve-Drawstring-Pocket-Casual-Hoodie-Autumn-Winter-Back-To-School-Season-p-49074232.html
