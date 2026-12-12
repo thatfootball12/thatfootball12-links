@@ -68,7 +68,7 @@ These are Jesse's standing rules for writing Pinterest pin copy. Follow them for
   - **Old Money** → Business Casual Outfits for Men
   - **Date Night / Night Out** → Business Casual Outfits for Men › Date Night/Night Out (the CSV can't set this section, so move these pins by hand after upload)
   - **Wedding and Formal** → Life Events & Special Occasions Outfits for Men
-  - **Fall product pins** → Men's Fall Style Essentials
+  - **Fall and winter product pins** → Men's Fall & Winter Style Essentials
   - **Holiday gift pins** → Christmas Gifts for Men 2026: Gameday Gifts, Splurge $100+, $60–$100, $25–$60, Under $25
 - When a pin fits both a category section and a price-tier section, mix them: put some in each.
 

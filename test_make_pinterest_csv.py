@@ -197,7 +197,7 @@ class RoutingTests(unittest.TestCase):
         self.assertEqual(p["section"], "Shorts")
 
     def test_running_keyword(self):
-        p = rpin("product", "a/b/shoes", "Men's Fall Style Essentials", "Fall Footwear",
+        p = rpin("product", "a/b/shoes", "Men's Fall & Winter Style Essentials", "Footwear",
                  [item(40, name="Mesh Running Shoes", item_type="Footwear")])
         self.route([p])
         self.assertEqual((p["board"], p["section"]), ("Men's Gym & Training Outfits", "Running"))
