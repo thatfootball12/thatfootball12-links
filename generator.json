@@ -123,7 +123,19 @@
         "gameday-dec-14-21",
         "gameday-dec-14-22",
         "gameday-dec-14-23",
-        "gameday-dec-14-24"
+        "gameday-dec-14-24",
+        "gameday-dec-14-25",
+        "gameday-dec-14-26",
+        "gameday-dec-14-27",
+        "gameday-dec-14-28",
+        "gameday-dec-14-29",
+        "gameday-dec-14-30",
+        "gameday-dec-14-31",
+        "gameday-dec-14-32",
+        "gameday-dec-14-33",
+        "gameday-dec-14-34",
+        "gameday-dec-14-35",
+        "gameday-dec-14-36"
       ]
     },
     {
@@ -155,6 +167,7 @@
         "night-out-aug-31",
         "night-out-dec-7",
         "night-out-dec-14",
+        "night-out-dec-14-2",
         "night-out-nov-2",
         "night-out-nov-23",
         "night-out-oct-19",
@@ -301,7 +314,8 @@
         "everyday-fit-check-aug-11",
         "housewarming-sept-8",
         "casual-dec-14",
-        "casual-dec-14-2"
+        "casual-dec-14-2",
+        "casual-dec-14-3"
       ]
     }
   ],

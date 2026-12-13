@@ -13,8 +13,8 @@ To change a pick: edit this file and the CSV together, then re-run the link chec
 | Chicago Bears | Caleb Williams | Nike Team Game Jersey, Navy | Navy | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/yZYo1v) |
 | Buffalo Bills | Josh Allen | Nike Game Jersey, Royal | Royal | standard | $169.99 CAD | [Buy](https://fanatics.93n6tx.net/WOM5eO) |
 | San Francisco 49ers | Brock Purdy | Nike Team Game Jersey, Scarlet | Scarlet | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/B57krq) |
-| Seattle Seahawks | Jaxon Smith-Njigba | Nike Team Game Jersey, College Navy | College Navy | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/rEYWP5) |
-| Green Bay Packers | Jordan Love | Nike Team Game Jersey, Green | Green | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/k4YAqn) |
+| Seattle Seahawks | Jaxon Smith-Njigba | Nike Team Game Jersey, College Navy | College Navy | standard | $215.99 CAD | [Buy](https://fanatics.93n6tx.net/rEYWP5) |
+| Green Bay Packers | Jordan Love | Nike Team Game Jersey, Green | Green | standard | $215.99 CAD | [Buy](https://fanatics.93n6tx.net/k4YAqn) |
 | Kansas City Chiefs | Patrick Mahomes | Nike Team Game Jersey, Red | Red | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/MKMOLY) |
 | Cincinnati Bengals | Joe Burrow | Nike Team Game Jersey, Black | Black | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/Jk7ZPr) |
 | Detroit Lions | Jahmyr Gibbs | Nike Team Game Jersey, Blue | Blue | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/3kgzDd) |
@@ -25,7 +25,7 @@ To change a pick: edit this file and the CSV together, then re-run the link chec
 | Jacksonville Jaguars | Trevor Lawrence | Nike Team Game Jersey, Teal | Teal | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/1GJzxR) |
 | Denver Broncos | Patrick Surtain II | Nike Team Game Jersey, Orange | Orange | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/Jk7ZnR) |
 | Pittsburgh Steelers | T.J. Watt | Nike Team Game Jersey, Black | Black | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/WO7E5P) |
-| New England Patriots | Drake Maye | Nike Team Game Jersey, Navy | Navy | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/2RZ7Dz) |
+| New England Patriots | Drake Maye | Nike Team Game Jersey, Navy | Navy | standard | $215.99 CAD | [Buy](https://fanatics.93n6tx.net/2RZ7Dz) |
 | Arizona Cardinals | Trey McBride | Nike Team Game Jersey, Cardinal | Cardinal | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/0GVzGP) |
 | Atlanta Falcons | Bijan Robinson | Nike Game Jersey, Black | Black | standard | $184.99 CAD | [Buy](https://fanatics.93n6tx.net/E07m4P) |
 | Baltimore Ravens | Lamar Jackson | Nike Team Game Jersey, Purple | Purple | standard | $213.99 CAD | [Buy](https://fanatics.93n6tx.net/R07E0a) |
@@ -60,6 +60,7 @@ To change a pick: edit this file and the CSV together, then re-run the link chec
 | Edmonton Oilers | Connor McDavid | Home Breakaway, Royal | Royal | home | $263.99 CAD | [Buy](https://fanatics.93n6tx.net/5kvrEo) |
 | Florida Panthers | Matthew Tkachuk | Home Breakaway Player, Red | Red | home | $262.99 CAD | [Buy](https://fanatics.93n6tx.net/5kozP1) |
 | Los Angeles Kings | Anze Kopitar | Home Premier Breakaway Player, Black | Black | home | $262.99 CAD | [Buy](https://fanatics.93n6tx.net/Pz7nY6) |
+| Los Angeles Kings | Artemi Panarin | Home Breakaway Jersey, Black | Black | home | $265.99 CAD | [Buy](https://fanatics.93n6tx.net/aNEaOW) |
 | Minnesota Wild | Kirill Kaprizov | Home Breakaway Replica, Green | Green | home | $262.99 CAD | [Buy](https://fanatics.93n6tx.net/Ag75kR) |
 | Montreal Canadiens | Cole Caufield | Home Premier Breakaway Player, Red | Red | home | $263.99 CAD | [Buy](https://fanatics.93n6tx.net/E07AWn) |
 | Nashville Predators | Steven Stamkos | Home Premier Breakaway Player, Gold | Gold | home | $262.99 CAD | [Buy](https://fanatics.93n6tx.net/WO7EJ3) |
