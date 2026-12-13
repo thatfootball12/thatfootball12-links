@@ -1,0 +1,222 @@
+{
+  "batch": "dec-21-jerseys",
+  "week_start": "2026-12-21",
+  "hashtags_first": true,
+  "note": "6 Fanatics jersey outfits from existing repo pieces (gameday-dec-14-31 to -36: Kaprizov Wild, Panarin Kings, Cunningham Pistons, Boozer Grizzlies, Stroud Texans, Sanders Browns), their 6 jersey product pins (real Fanatics photos, no AI line) and 1 new SHEIN product pin (white high-tops). Scheduled in the Dec 21 week because the Dec 14 CSV already holds 105 pins. Outfit pins use AI images.",
+  "pins": [
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-31",
+      "title": "Kaprizov Wild Jersey Over a Black Hoodie for Hockey Night 🏒",
+      "description": "Kirill Kaprizov's green Wild jersey layered over a black fleece-lined hoodie, with dark slim jeans, brown Chelsea boots and a black toque. Warm enough for the walk to the rink, and it still looks like an outfit, not a costume. Hockey season layering is everywhere right now.",
+      "hashtags": [
+        "#HockeyJerseyOutfitMen",
+        "#HockeyGameOutfitMen",
+        "#WhatToWearToAHockeyGame",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a green Kaprizov Wild jersey over a black hoodie with dark jeans and a toque outside an arena in winter",
+      "board": "Game Day Outfits for Men",
+      "section": "Hockey Night",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-32",
+      "title": "Black-on-Black Kings Jersey Fit for Hockey Night 🖤",
+      "description": "Artemi Panarin's black Kings jersey with a dark grey crew neck sweater, black barrel-leg jeans and clean white sneakers. All-black hockey night style with one bright finish at the bottom. Fan gear that still looks like an outfit, not a costume.",
+      "hashtags": [
+        "#HockeyJerseyOutfitMen",
+        "#HockeyGameOutfitMen",
+        "#WhatToWearToAHockeyGame",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a black Panarin Kings jersey with a grey sweater, black jeans and white sneakers outside an arena in winter",
+      "board": "Game Day Outfits for Men",
+      "section": "Hockey Night",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-33",
+      "title": "Cunningham Pistons Swingman Over a White Long Sleeve 🏀",
+      "description": "Cade Cunningham's blue Pistons Swingman layered over a white waffle-knit henley, with grey joggers and white high-top sneakers. A basketball game outfit for men that's easy to copy with basics you may already own. NBA jersey layering is having a real moment this winter.",
+      "hashtags": [
+        "#NBAJerseyOutfit",
+        "#BasketballGameOutfitMen",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a blue Cunningham Pistons jersey over a white long sleeve with grey joggers outside an arena",
+      "board": "Game Day Outfits for Men",
+      "section": "Basketball Styling",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-34",
+      "title": "Boozer Rookie Jersey Fit With Cargo Pants and a Beanie 🏀",
+      "description": "Cameron Boozer's navy Grizzlies Swingman over a black thermal long sleeve, with black cargo pants, chunky white sneakers and a ribbed beanie. Streetwear first, fan gear second, and warm enough for the line outside the arena. Rookie jerseys are all over the feed this season.",
+      "hashtags": [
+        "#NBAJerseyOutfit",
+        "#BasketballGameOutfitMen",
+        "#StreetwearOutfitMen",
+        "#JerseyOutfitMen"
+      ],
+      "alt_text": "Man in a navy Boozer Grizzlies jersey over a black thermal with cargo pants and a beanie outside an arena",
+      "board": "Game Day Outfits for Men",
+      "section": "Basketball Styling",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-35",
+      "title": "Stroud Texans Jersey Layered for a Cold Tailgate 🏈",
+      "description": "C.J. Stroud's navy Texans jersey over a thermal-lined turtleneck, with straight jeans, black lace-up boots and a navy puffer vest. A football game outfit for men that keeps the jersey front and centre. Fan gear that still looks like an outfit, not a costume, and playoff season is close.",
+      "hashtags": [
+        "#TailgateOutfitMen",
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Man in a navy Stroud Texans jersey over a turtleneck with a puffer vest and boots in a cold tailgate lot",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Jersey Styling",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-14-36",
+      "title": "Shedeur Sanders Browns Jersey Over a Hoodie for the Cold 🧥",
+      "description": "Shedeur Sanders' brown Browns jersey over a grey textured hoodie, with washed jeans and black lace-up boots. A cold weather game day outfit for men built from easy layers. Fan gear that still looks like an outfit, not a costume, and winter tailgates are here.",
+      "hashtags": [
+        "#FootballGameOutfitMenWinter",
+        "#ColdWeatherOutfit",
+        "#NFLFanGear",
+        "#JerseyOutfitMen"
+      ],
+      "alt_text": "Man in a brown Sanders Browns jersey over a grey hoodie with jeans and boots outside a stadium in winter",
+      "board": "Game Day Outfits for Men",
+      "section": "Cold Weather Game Day",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-14-31/jersey",
+      "title": "Kaprizov Minnesota Wild Breakaway Jersey in Green 🏒",
+      "description": "The Fanatics Breakaway replica jersey in Wild green with Kirill Kaprizov's name and number. Officially licensed and roomy enough to layer over a hoodie for hockey night. Tap through to see the full outfit it anchors.",
+      "hashtags": [
+        "#HockeyJerseyOutfitMen",
+        "#NHLFanGear",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Green Minnesota Wild Kirill Kaprizov Fanatics Breakaway jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-14-32/jersey",
+      "title": "Panarin Los Angeles Kings Breakaway Jersey in Black 🏒",
+      "description": "The Fanatics Breakaway jersey in Kings black with Artemi Panarin's name and number. Officially licensed and easy to wear black-on-black with a grey crew neck and dark jeans. Tap through to see the full outfit it anchors.",
+      "hashtags": [
+        "#HockeyJerseyOutfitMen",
+        "#NHLFanGear",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Black Los Angeles Kings Artemi Panarin Fanatics Breakaway jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-14-33/jersey",
+      "title": "Cade Cunningham Pistons Swingman Jersey, Icon Edition 🏀",
+      "description": "The Nike Swingman jersey, Icon Edition, in Pistons blue with Cade Cunningham's name and number. Officially licensed and made to layer over a long sleeve for winter games. Tap through to see the full outfit it anchors.",
+      "hashtags": [
+        "#NBAJerseyOutfit",
+        "#NBAFanGear",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Blue Detroit Pistons Cade Cunningham Nike Swingman Icon Edition jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-14-34/jersey",
+      "title": "Cameron Boozer Grizzlies 2026 Draft Swingman Jersey 🏀",
+      "description": "The Nike 2026 Draft Swingman jersey, Icon Edition, in Grizzlies navy with Cameron Boozer's name and number. Officially licensed rookie gear that layers over a thermal for winter. Tap through to see the full outfit it anchors.",
+      "hashtags": [
+        "#NBAJerseyOutfit",
+        "#NBAFanGear",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Navy Memphis Grizzlies Cameron Boozer Nike 2026 Draft Swingman jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-14-35/jersey",
+      "title": "C.J. Stroud Houston Texans Nike Game Jersey in Navy 🏈",
+      "description": "The Nike Team Game jersey in Texans navy with C.J. Stroud's name and number. Officially licensed and roomy enough for a thermal underneath on a cold game day. Tap through to see the full outfit it anchors.",
+      "hashtags": [
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Navy Houston Texans C.J. Stroud Nike Team Game jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-14-36/jersey",
+      "title": "Shedeur Sanders Cleveland Browns Nike Game Jersey 🏈",
+      "description": "The Nike Team Game jersey in Browns brown with Shedeur Sanders' name and number. Officially licensed and easy to wear over a hoodie when the weather turns. Tap through to see the full outfit it anchors.",
+      "hashtags": [
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Brown Cleveland Browns Shedeur Sanders Nike Team Game jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-14-33/sneakers",
+      "title": "Clean White High-Top Sneakers for Winter Fits 👟",
+      "description": "Simple white high-tops that work with joggers, jeans or a jersey fit. Easy to keep clean, and they go with nearly everything in a winter rotation. Part of the Cunningham Pistons game day outfit.",
+      "hashtags": [
+        "#WhiteSneakers",
+        "#SneakerOutfitMen",
+        "#StreetwearOutfitMen",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Men's white high-top casual sneakers",
+      "board": "Men's Casual Streetwear 2026",
+      "section": "Sneaker Pairings",
+      "section_locked": true
+    }
+  ]
+}

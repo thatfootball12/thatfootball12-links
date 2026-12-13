@@ -60,6 +60,7 @@ To change a pick: edit this file and the CSV together, then re-run the link chec
 | Edmonton Oilers | Connor McDavid | Home Breakaway, Royal | Royal | home | $263.99 CAD | [Buy](https://fanatics.93n6tx.net/5kvrEo) |
 | Florida Panthers | Matthew Tkachuk | Home Breakaway Player, Red | Red | home | $262.99 CAD | [Buy](https://fanatics.93n6tx.net/5kozP1) |
 | Los Angeles Kings | Anze Kopitar | Home Premier Breakaway Player, Black | Black | home | $262.99 CAD | [Buy](https://fanatics.93n6tx.net/Pz7nY6) |
+| Los Angeles Kings | Artemi Panarin | Home Breakaway Jersey, Black | Black | home | $265.99 CAD | [Buy](https://fanatics.93n6tx.net/aNEaOW) |
 | Minnesota Wild | Kirill Kaprizov | Home Breakaway Replica, Green | Green | home | $262.99 CAD | [Buy](https://fanatics.93n6tx.net/Ag75kR) |
 | Montreal Canadiens | Cole Caufield | Home Premier Breakaway Player, Red | Red | home | $263.99 CAD | [Buy](https://fanatics.93n6tx.net/E07AWn) |
 | Nashville Predators | Steven Stamkos | Home Premier Breakaway Player, Gold | Gold | home | $262.99 CAD | [Buy](https://fanatics.93n6tx.net/WO7EJ3) |

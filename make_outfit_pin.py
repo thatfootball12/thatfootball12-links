@@ -9,6 +9,7 @@ Usage:
     python make_outfit_pin.py --batch oct-12   (every campaign dated oct-12,
                                                  incl. -oct-12-2, -oct-12-3 ...)
     python make_outfit_pin.py --all            (every campaign in outfits/)
+    python make_outfit_pin.py --no-price ...   (no price or sale line: "FULL FIT")
     python make_outfit_pin.py --style band ...  (one of the other styles)
 
 Styles (default fade):
@@ -440,6 +441,8 @@ def main():
     ap.add_argument("--style", choices=STYLES, default="fade", help="overlay style (default fade)")
     ap.add_argument("--no-sale-line", action="store_true",
                     help='always "SHOP THE LOOK", never "ON SALE NOW" (e.g. a batch with inflated originals)')
+    ap.add_argument("--no-price", action="store_true",
+                    help='no price or sale line: "SHOP THE LOOK" / "FULL FIT", as for an outfit with no stored total')
     args = ap.parse_args()
 
     dirs = [os.path.abspath(c) for c in args.campaigns]
@@ -470,8 +473,8 @@ def main():
                 print(f"skip  {rel}: {why}")
                 skipped += 1
             continue
-        cap = price_text(items)
-        on_sale = not args.no_sale_line and any((p.get("discount_percent") or 0) > 0 for p in items)
+        cap = None if args.no_price else price_text(items)
+        on_sale = not (args.no_sale_line or args.no_price) and any((p.get("discount_percent") or 0) > 0 for p in items)
         label = (f"UNDER {cap}" if cap else "no total") + (", on sale" if on_sale else "")
         pin, path = render(preview, cap, on_sale, args.style)
         pin.save(os.path.join(d, PIN_NAME), quality=92, optimize=True)
