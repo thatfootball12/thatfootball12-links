@@ -38,7 +38,8 @@ GOLD = (226, 182, 82)
 
 FONT_SERIF = os.path.join(REPO, "assets", "fonts", "Lora-Variable.ttf")
 SANS_TTF = ["/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf",
-            os.path.join(REPO, "assets", "fonts", "Oswald-Bold.ttf")]
+            os.path.join(REPO, "assets", "fonts", "Oswald-Bold.ttf"),
+            "C:/Windows/Fonts/segoeuib.ttf", "C:/Windows/Fonts/arialbd.ttf"]  # Windows fallback
 
 # id: (headline, product line)
 PINS = {
@@ -65,6 +66,8 @@ PINS = {
     "V10": ("A Scent Worth Splurging On", "Versace Eros Eau de Toilette"),
     "V11": ("Date Night Button-Down", "Black Button-Down Shirt"),  # under review: big & tall sizes only
     "V12": ("Gloves He'll Keep", "OZERO Leather Touchscreen Gloves"),
+    # real Fanatics photo, not AI: py -3 make_valentine_pin.py V13 --photo valentines-2027/pins/V13_tee.jpg
+    "V13": ("For the Bills Fan", "Josh Allen Player Hype Tee"),
 }
 
 
