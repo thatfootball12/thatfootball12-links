@@ -52,6 +52,13 @@ PINS = {
     "N78": ("Date Night Denim", "Levi's Trucker Jacket"),
     "A33": ("Date Night Boots", "Blundstone Dress Chelsea"),
     "A42": ("A Watch to Remember", "Orient Bambino"),
+    # new Valentine's-only items (AI photo: valentines-2027/pins/<id>_ai.jpg)
+    "V01": ("Date Night, Decided", "Scratch-Off Date Night Cards"),
+    "V02": ("A Gift He'll Wear Daily", "Infinity-Knot Leather Bracelet"),
+    "V03": ("Pocket-Size Cologne", "THEMANCODE Solid Cologne Set"),
+    "V04": ("Date Night Layer", "Quarter-Zip Cable Knit Sweater"),
+    "V05": ("The Cold-Weather Set", "Hat, Scarf and Gloves Set"),
+    "V06": ("Dark Wash, Easy Fit", "Urban Star Slim Stretch Jeans"),
 }
 
 
@@ -326,6 +333,8 @@ def main():
         if c not in PINS:
             ap.error(f"{c} has no headline in PINS")
         src = args.photo or os.path.join(SRC_DIR, f"{c}_ai.jpg")
+        if not args.photo and not os.path.exists(src):
+            src = os.path.join(OUT_DIR, f"{c}_ai.jpg")
         img = render(src, *PINS[c])
         out = os.path.join(OUT_DIR, f"{c}_val.jpg")
         img.save(out, "JPEG", quality=88, optimize=True, progressive=True)
