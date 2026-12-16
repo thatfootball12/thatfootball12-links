@@ -17,7 +17,10 @@ Inputs (all in pinterest/):
       is optional. An outfit id is its folder under outfits/; a product
       id is its products.json id; a gift id is an Amazon card's data-id on
       gift-guide/index.html (type "gift", for cards with no product page
-      of their own). week_start is the batch week's Monday; a batch that
+      of their own). A valentine id is a tile's data-id on
+      valentines-guide/index.html (type "valentine": V01-V13 and the reused
+      Christmas-guide items; media valentines-2027/pins/<id>_val.jpg, link
+      valentines-guide/#<id>). week_start is the batch week's Monday; a batch that
       runs on other dates gives start_date instead (its 7 days start there).
       Optional per pin: "publish" ("YYYY-MM-DDTHH:MM", Atlantic) fixes its
       time instead of the automatic schedule (still inside the 7 days and
@@ -60,7 +63,9 @@ Per pin:
                 utm_link): utm_source=pinterest, utm_medium=social,
                 utm_campaign=<batch start date, YYYY-MM-DD>,
                 utm_content=<campaign slug>-<item slug, or "outfit">
-                (gift pins: gift-guide-<card id>), utm_term=<pin type>.
+                (gift pins: gift-guide-<card id>; valentine pins:
+                valentines-guide-<id>), utm_term=<pin type> (gift for a
+                valentine pin).
                 Only links on SITE get them; a link that leaves the site
                 (Amazon, SHEIN, Awin) never does, and validate_utm makes
                 either mistake a problem.
@@ -148,6 +153,8 @@ COLUMNS = ["Title", "Media URL", "Pinterest board", "Thumbnail",
 MAX_ROWS = 200
 MAX_TITLE = 100
 MAX_DESC = 500
+MAX_SCHEDULED = 100                  # Pinterest's cap on scheduled pins
+GIFT_TYPES = ("gift", "valentine")   # counted in the report's gift column
 OUTFITS_PER_DAY = 2
 DAY_START_H, DAY_END_H = 10, 23     # Atlantic time; end < 24 (no next-day 00:00)
 SLOT_MIN = 15                        # publish times rounded to this
@@ -202,6 +209,18 @@ def gift_card(card_id):
     section = re.findall(r'<section class="section tier" id="([^"]+)"', page[:at])
     retailer = re.search(r'class="retailer (\w+)"', page[at:])
     return (section[-1] if section else None), (retailer.group(1) if retailer else None)
+
+
+def valentine_card(card_id):
+    """Retailer class ("amazon", "fanatics") of a tile on valentines-guide/,
+    or None when the page has no tile with that data-id."""
+    with open(os.path.join(REPO, gift_guide.VALENTINE_PAGE), encoding="utf-8") as f:
+        page = f.read()
+    at = page.find(f'<article class="card-tile" data-id="{card_id}"')
+    if at < 0:
+        return None
+    retailer = re.search(r'class="retailer (\w+)"', page[at:])
+    return retailer.group(1) if retailer else None
 
 
 def gift_record(products, card_id):
@@ -329,7 +348,30 @@ def resolve(pin, products, by_id, settings, problems, warnings):
         pin["has_amazon"] = True
         return True
 
-    problems.append(f"{label}: type must be 'outfit', 'product' or 'gift'")
+    if pin.get("type") == "valentine":
+        # A tile on valentines-guide/ (V01-V13 and the reused Christmas-guide
+        # items). The pin links to the tile's anchor and uses
+        # valentines-2027/pins/<id>_val.jpg (make_valentine_pin.py). An
+        # Amazon tile is an AI-image pin; a Fanatics tile (real photo)
+        # carries no AI line.
+        kind = valentine_card(pin["id"])
+        retailer = {"amazon": "Amazon", "fanatics": "Fanatics"}.get(kind)
+        if retailer is None:
+            problems.append(f"{label}: no Amazon or Fanatics tile with that data-id on "
+                            f"{gift_guide.VALENTINE_PAGE}")
+            return False
+        name = f"{pin['id']}_val.jpg"
+        if not os.path.isfile(os.path.join(REPO, gift_guide.VALENTINE_PIN_DIR, name)):
+            problems.append(f"{label}: no pin image {gift_guide.VALENTINE_PIN_DIR}/{name}")
+            return False
+        pin["media"] = f"{SITE}{gift_guide.VALENTINE_PIN_DIR}/{name}"
+        pin["link"] = f"{SITE}valentines-guide/#{pin['id']}"
+        pin["ai"] = retailer == "Amazon"
+        pin["retailers"] = {retailer}
+        pin["has_amazon"] = retailer == "Amazon"
+        return True
+
+    problems.append(f"{label}: type must be 'outfit', 'product', 'gift' or 'valentine'")
     return False
 
 
@@ -355,13 +397,15 @@ def utm_content(pin):
         return slug(f"{parts[-1]}-outfit")
     if pin["type"] == "gift":
         return slug(f"gift-guide-{pin['id']}")
+    if pin["type"] == "valentine":
+        return slug(f"valentines-guide-{pin['id']}")
     return slug("-".join(parts[-2:]))
 
 
 def utm_params(pin, campaign):
     return {"utm_source": "pinterest", "utm_medium": "social",
             "utm_campaign": campaign, "utm_content": utm_content(pin),
-            "utm_term": pin["type"]}
+            "utm_term": "gift" if pin["type"] == "valentine" else pin["type"]}
 
 
 def is_hub(url):
@@ -629,6 +673,9 @@ CAD_COPY_FROM = date(2026, 11, 9)   # first batch held to CA$ in its pin copy
 def validate(pins, settings, problems, warnings, week_start):
     boards = settings["boards"]
     seen = {}
+    if len(pins) > MAX_SCHEDULED:
+        problems.append(f"{len(pins)} pins in one batch: Pinterest caps scheduled pins at "
+                        f"{MAX_SCHEDULED}, so split it")
     for p in pins:
         label = f"{p['type']} {p['id']}"
         title = p["title"].strip()
@@ -721,12 +768,13 @@ def report(batch, days, pins, warnings, csv_paths, routing_lines=()):
         d = day_pins[0]["local"]
         times = ", ".join(p["local"].strftime("%H:%M") + " " + p["type"][0].upper()
                           for p in sorted(day_pins, key=lambda p: p["local"]))
-        n = {t: sum(p["type"] == t for p in day_pins) for t in ("outfit", "product", "gift")}
+        n = {t: sum(p["type"] == t for p in day_pins) for t in ("outfit", "product")}
+        n["gift"] = sum(p["type"] in GIFT_TYPES for p in day_pins)
         L.append(f"| {d:%a %b} {d.day} | {n['outfit']} | {n['product']} | {n['gift']} | "
                  f"{len(day_pins)} | {times} |")
     L += [f"| **Total** | {sum(p['type'] == 'outfit' for p in pins)} | "
           f"{sum(p['type'] == 'product' for p in pins)} | "
-          f"{sum(p['type'] == 'gift' for p in pins)} | {len(pins)} | |", ""]
+          f"{sum(p['type'] in GIFT_TYPES for p in pins)} | {len(pins)} | |", ""]
 
     counts = {}
     for p in pins:
