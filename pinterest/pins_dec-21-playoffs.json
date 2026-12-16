@@ -1,0 +1,254 @@
+{
+  "batch": "dec-21-playoffs",
+  "week_start": "2026-12-21",
+  "hashtags_first": true,
+  "note": "6 NFL playoff-picture jersey outfits (gameday-dec-16 to -6: Broncos Surtain, Jaguars Lawrence, Steelers Watt, Giants Nabers, Panthers Hubbard, Rams Stafford) built from existing repo pieces, their 6 Fanatics jersey product pins (real photos, no AI line), and 3 SHEIN product pins from outfit pieces (boots, scarf, quarter-zip). Outfit pins use Gemini AI images. Needs the new 'NFL Playoffs' section created on Game Day Outfits for Men (#163). Scheduled the Dec 21 week because the Dec 14 CSV already holds 105 pins and Pinterest allows 100 scheduled at once.",
+  "pins": [
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-16",
+      "title": "Surtain Broncos Jersey Fit Built for a Cold Playoff Game 🧡",
+      "description": "Patrick Surtain II's orange Broncos jersey over a black quarter-zip, with thermal-lined pants, black lace-up boots and a knit beanie. A football game outfit for men that handles a cold playoff push. Fan gear that still looks like an outfit, not a costume.",
+      "hashtags": [
+        "#NFLPlayoffOutfitMen",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#FootballGameOutfitMenWinter"
+      ],
+      "alt_text": "Man in an orange Surtain Broncos jersey over a black quarter-zip with black boots and a beanie outside a stadium",
+      "board": "Game Day Outfits for Men",
+      "section": "NFL Playoffs",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-16-2",
+      "title": "Lawrence Jaguars Jersey With a Clean White Henley 🐆",
+      "description": "Trevor Lawrence's teal Jaguars jersey over a white waffle-knit henley, with light wash jeans, white high-tops and a black beanie. An NFL playoff outfit for men that keeps the jersey front and centre without looking like a costume. Easy to copy this weekend.",
+      "hashtags": [
+        "#NFLPlayoffOutfitMen",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#NFLFanGear"
+      ],
+      "alt_text": "Man in a teal Lawrence Jaguars jersey over a white henley with light jeans and white high-top sneakers",
+      "board": "Game Day Outfits for Men",
+      "section": "NFL Playoffs",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-16-3",
+      "title": "Black-and-Gold Playoff Fit: Watt Steelers Jersey Over a Hoodie 🖤",
+      "description": "T.J. Watt's black Steelers jersey over a grey textured hoodie, with blue slim jeans, brown lace-up boots and thermal touchscreen gloves. Cold weather football game layers that still read as a real outfit. Playoff season is the time to wear it.",
+      "hashtags": [
+        "#NFLPlayoffOutfitMen",
+        "#ColdWeatherOutfit",
+        "#FootballGameOutfitMenWinter",
+        "#JerseyOutfitMen"
+      ],
+      "alt_text": "Man in a black Watt Steelers jersey over a grey hoodie with jeans, brown boots and gloves at a cold tailgate",
+      "board": "Game Day Outfits for Men",
+      "section": "NFL Playoffs",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-16-4",
+      "title": "Nabers Giants Jersey Layered With a Scarf and Chelsea Boots 💙",
+      "description": "Malik Nabers' royal Giants jersey over a dark grey quarter-zip sweater, with black barrel-leg jeans, brown Chelsea boots and a plaid tassel scarf. A dressed-up jersey fit for the playoff watch party, still easy to wear to the game.",
+      "hashtags": [
+        "#NFLPlayoffOutfitMen",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#NFLStreetwearOutfitMen"
+      ],
+      "alt_text": "Man in a royal Nabers Giants jersey over a grey quarter-zip with black jeans, Chelsea boots and a plaid scarf",
+      "board": "Game Day Outfits for Men",
+      "section": "NFL Playoffs",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-16-5",
+      "title": "Hubbard Panthers Jersey Fit That Doesn't Look Like a Costume 🏈",
+      "description": "Chuba Hubbard's black Panthers jersey over a white graphic long sleeve, with khaki twill pants, white sneakers and a plush-lined slouchy beanie. Easy football fan style for a cold watch party or the game itself, with the playoff race heating up.",
+      "hashtags": [
+        "#NFLPlayoffOutfitMen",
+        "#GameDayFitMen",
+        "#SundayFitFootballFan",
+        "#JerseyOutfitMen"
+      ],
+      "alt_text": "Man in a black Hubbard Panthers jersey over a white long sleeve with khakis, white sneakers and a beanie",
+      "board": "Game Day Outfits for Men",
+      "section": "NFL Playoffs",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "outfit",
+      "id": "gameday/gameday-dec-16-6",
+      "title": "Stafford Rams Jersey Under a Puffer Vest for the Cold 🏈",
+      "description": "Matthew Stafford's royal Rams jersey over a black waffle hoodie, with black cargo pants, a navy puffer vest and white sneakers. Layers that handle a chilly tailgate without hiding the jersey. Fan gear that still looks like an outfit.",
+      "hashtags": [
+        "#NFLPlayoffOutfitMen",
+        "#TailgateOutfitMen",
+        "#NFLFanGear",
+        "#JerseyOutfitMen"
+      ],
+      "alt_text": "Man in a royal Stafford Rams jersey over a black hoodie with a navy puffer vest, cargo pants and sneakers",
+      "board": "Game Day Outfits for Men",
+      "section": "NFL Playoffs",
+      "section_locked": true,
+      "disclosure": "As a SHEIN and Fanatics affiliate, I earn from qualifying purchases. Prices may change."
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16/jersey",
+      "title": "Patrick Surtain II Denver Broncos Nike Game Jersey in Orange 🧡",
+      "description": "The Nike Team Game jersey in Broncos orange with Patrick Surtain II's name and number. Officially licensed and roomy enough to layer a quarter-zip underneath on a cold game day. Tap through to see the full outfit it anchors.",
+      "hashtags": [
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Orange Denver Broncos Patrick Surtain II Nike Team Game jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16-2/jersey",
+      "title": "Trevor Lawrence Jacksonville Jaguars Nike Game Jersey in Teal 🐆",
+      "description": "The Nike Team Game jersey in Jaguars teal with Trevor Lawrence's name and number. Officially licensed, with room for a henley or hoodie underneath. Tap through to see the full playoff outfit it anchors.",
+      "hashtags": [
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Teal Jacksonville Jaguars Trevor Lawrence Nike Team Game jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16-3/jersey",
+      "title": "T.J. Watt Pittsburgh Steelers Nike Game Jersey in Black 🖤",
+      "description": "The Nike Team Game jersey in Steelers black with T.J. Watt's name and number. Officially licensed and easy to layer over a hoodie for a cold game day. See the full outfit it anchors.",
+      "hashtags": [
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Black Pittsburgh Steelers T.J. Watt Nike Team Game jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16-4/jersey",
+      "title": "Malik Nabers New York Giants Nike Game Jersey in Royal 💙",
+      "description": "The Nike Team Game jersey in Giants royal with Malik Nabers' name and number. Officially licensed, and it pairs with a quarter-zip and dark jeans for a dressed-up game day look. Tap through for the full outfit.",
+      "hashtags": [
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Royal New York Giants Malik Nabers Nike Team Game jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16-5/jersey",
+      "title": "Chuba Hubbard Carolina Panthers Nike Game Jersey in Black 🏈",
+      "description": "The Nike Team Game jersey in Panthers black with Chuba Hubbard's name and number. Officially licensed, with room for a long sleeve underneath on a cold game day. Tap through for the full outfit.",
+      "hashtags": [
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Black Carolina Panthers Chuba Hubbard Nike Team Game jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16-6/jersey",
+      "title": "Matthew Stafford Los Angeles Rams Nike Game Jersey in Royal 🏈",
+      "description": "The Nike Team Game jersey in Rams royal with Matthew Stafford's name and number. Officially licensed and roomy enough to layer a hoodie and puffer vest for a chilly tailgate. See the full outfit.",
+      "hashtags": [
+        "#NFLFanGear",
+        "#JerseyOutfitMen",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Royal Los Angeles Rams Matthew Stafford Nike Team Game jersey",
+      "board": "Game Day Outfits for Men",
+      "section": "Team Gear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16-3/lace-up-boots",
+      "title": "Under CA$50: Brown High-Top Lace-Up Boots for Cold Game Days 🥾",
+      "description": "CA$46 brown textured leather high-top boots with metal eyelets and a thick sole. Dresses up jeans on a cold game day and works for weekday winter wear too. Part of the Watt Steelers playoff outfit.",
+      "hashtags": [
+        "#MensWinterBoots",
+        "#ColdWeatherOutfit",
+        "#GameDayFitMen",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Men's brown textured leather high-top lace-up boots with a thick sole",
+      "board": "Men's Fall & Winter Style Essentials",
+      "section": "Footwear",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16-4/plaid-tassel-scarf",
+      "title": "Under CA$10: Plaid Tassel Scarf That Finishes a Winter Fit 🧣",
+      "description": "CA$9.75 black and grey plaid scarf with tassel ends. Adds texture to a plain coat and keeps your neck warm all winter, tailgate included. Part of the Nabers Giants playoff outfit.",
+      "hashtags": [
+        "#MensWinterScarf",
+        "#WinterOutfitsMen",
+        "#Under10Finds",
+        "#GameDayFitMen"
+      ],
+      "alt_text": "Men's black and grey plaid tassel scarf",
+      "board": "Men's Accessories & Hats",
+      "section": "Under $15",
+      "section_locked": true
+    },
+    {
+      "type": "product",
+      "id": "gameday/gameday-dec-16/quarter-zip",
+      "title": "Under CA$25: Black Fleece Quarter-Zip That Layers Under Anything 🖤",
+      "description": "CA$23 black fleece quarter-zip pullover that sits easily under a jersey, a coat or on its own. Warm, plain and easy to wear with jeans or joggers. Part of the Surtain Broncos playoff outfit.",
+      "hashtags": [
+        "#MensFallSweaters",
+        "#LayeredOutfitsMen",
+        "#ColdWeatherOutfit",
+        "#ShopThisLook"
+      ],
+      "alt_text": "Men's black fleece quarter-zip pullover",
+      "board": "Men's Fall & Winter Style Essentials",
+      "section": "Sweaters & Layers",
+      "section_locked": true
+    }
+  ]
+}
