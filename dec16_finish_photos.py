@@ -25,7 +25,7 @@ for row in csv.DictReader(open("dec16_pending_photos.csv")):
     d = os.path.dirname(row["page"]); slug = r["slug"]; raw = None
     if a.local:
         for ext in ("jpg", "jpeg", "png", "webp", "gif", "jfif"):
-            p = os.path.join(a.local, f"{slug}.{ext}")
+            p = os.path.join(a.local, f"{row['record_id'].split('/')[1]}.{ext}")
             if os.path.exists(p): raw = open(p, "rb").read(); break
     if raw is None and row["image_url"]:
         try:
