@@ -2,7 +2,7 @@
  "batch": "valentines-2027",
  "start_date": "2026-12-21",
  "hashtags_first": true,
- "note": "DRAFT. Valentine's Gifts for Him 2027: V01-V13 plus ten reused Christmas-guide items (N197 N183 N196 N193 N66 N190 N199 N78 A33 A42). No prices anywhere. start_date is an assumption (Jesse to confirm; the push ramps from about Jan 7 and Pinterest caps scheduled pins). Pins link to valentines-guide/#<id>, media valentines-2027/pins/<id>_val.jpg. type 'valentine' is not built into make_pinterest_csv.py yet: it needs a branch that sets link/media/AI line from the tile (V13 and any ai_image:false item: real photo, no AI line; Fanatics-only disclosure). Section is by price tier; the five date night outfit pieces (V04 V06 V11 N78 A33) could go to 'Date Night Outfit Pieces' instead (Jesse's call).",
+ "note": "DRAFT. Valentine's Gifts for Him 2027: V01-V13 plus ten reused Christmas-guide items (N197 N183 N196 N193 N66 N190 N199 N78 A33 A42). No prices anywhere. Pins link to valentines-guide/#<id>, media valentines-2027/pins/<id>_val.jpg. type 'valentine' is not built into make_pinterest_csv.py yet: it needs a branch that sets link/media/AI line from the tile (V13 and any ai_image:false item: real photo, no AI line; Fanatics-only disclosure). Section is by price tier, except the five date night outfit pieces (V04 V06 V11 N78 A33), which go to 'Date Night Outfit Pieces' (Jesse confirmed Dec 16). Start date 2026-12-21 confirmed. V09 G-Shock stays as is.",
  "pins": [
   {
    "type": "valentine",
@@ -77,7 +77,7 @@
    ],
    "alt_text": "Quarter-zip cable knit sweater, a date night outfit piece for men",
    "board": "Valentine's Gifts for Him 2027",
-   "section": "$25–$60",
+   "section": "Date Night Outfit Pieces",
    "keywords": [
     "valentines day gifts for men",
     "valentines gifts for boyfriend",
@@ -117,7 +117,7 @@
    ],
    "alt_text": "Slim stretch jeans for men, a date night outfit piece",
    "board": "Valentine's Gifts for Him 2027",
-   "section": "$25–$60",
+   "section": "Date Night Outfit Pieces",
    "keywords": [
     "valentines day gifts for men",
     "valentines gifts for boyfriend",
@@ -217,7 +217,7 @@
    ],
    "alt_text": "Black button-down shirt in big and tall sizes, a date night outfit piece",
    "board": "Valentine's Gifts for Him 2027",
-   "section": "$25–$60",
+   "section": "Date Night Outfit Pieces",
    "keywords": [
     "valentines day gifts for men",
     "valentines gifts for boyfriend",
@@ -417,7 +417,7 @@
    ],
    "alt_text": "Levi's denim trucker jacket, a date night outfit piece for men",
    "board": "Valentine's Gifts for Him 2027",
-   "section": "$60–$100",
+   "section": "Date Night Outfit Pieces",
    "keywords": [
     "valentines day gifts for men",
     "valentines gifts for boyfriend",
@@ -437,7 +437,7 @@
    ],
    "alt_text": "Blundstone 1308 dress Chelsea boots, a date night outfit piece for men",
    "board": "Valentine's Gifts for Him 2027",
-   "section": "Splurge $100+",
+   "section": "Date Night Outfit Pieces",
    "keywords": [
     "valentines day gifts for men",
     "valentines gifts for boyfriend",
