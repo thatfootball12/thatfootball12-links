@@ -569,27 +569,34 @@ def generate_webp(thumb_rel, width=THUMB_TARGET_WIDTH, original_rel=None):
 
 
 def gift_guide_remote_images():
-    """(errors, warnings) for item 13: an image on gift-guide/index.html
-    loaded from another site is an error unless its card is in
+    """(errors, warnings) for item 13: an image on gift-guide/index.html (or
+    valentines-guide/index.html, which follows the same rule with no
+    allowlist) loaded from another site is an error unless its card is in
     GIFT_GUIDE_REMOTE_ALLOWLIST. An allowlisted card that no longer has a
     remote image (or no longer exists) is a warning: take it off the list."""
-    page = os.path.join(REPO, gift_guide.PAGE.replace("/", os.sep))
-    if not os.path.isfile(page):
-        return [], []
-    with open(page, encoding="utf-8") as f:
-        content = f.read()
-    errors, remote_cards = [], set()
-    for card in GG_CARD_RE.finditer(content):
-        urls = GG_IMAGE_URL_RE.findall(card.group(0))
-        if not urls:
+    errors, warnings = [], []
+    for rel in gift_guide.PAGES:
+        page = os.path.join(REPO, rel.replace("/", os.sep))
+        if not os.path.isfile(page):
             continue
-        remote_cards.add(card.group(1))
-        if card.group(1) not in GIFT_GUIDE_REMOTE_ALLOWLIST:
-            errors += [f"{card.group(1)}: {u}" for u in urls]
-    outside = GG_IMAGE_URL_RE.findall(GG_CARD_RE.sub("", content))
-    errors += [f"(not in a card): {u}" for u in outside]
-    warnings = [f"{cid}: on the allowlist but its image is no longer remote; remove it"
-                for cid in sorted(GIFT_GUIDE_REMOTE_ALLOWLIST - remote_cards)]
+        with open(page, encoding="utf-8") as f:
+            content = f.read()
+        main = rel == gift_guide.PAGE
+        allow = GIFT_GUIDE_REMOTE_ALLOWLIST if main else set()
+        prefix = "" if main else rel.split("/")[0] + " "
+        remote_cards = set()
+        for card in GG_CARD_RE.finditer(content):
+            urls = GG_IMAGE_URL_RE.findall(card.group(0))
+            if not urls:
+                continue
+            remote_cards.add(card.group(1))
+            if card.group(1) not in allow:
+                errors += [f"{prefix}{card.group(1)}: {u}" for u in urls]
+        outside = GG_IMAGE_URL_RE.findall(GG_CARD_RE.sub("", content))
+        errors += [f"{prefix}(not in a card): {u}" for u in outside]
+        if main:
+            warnings = [f"{cid}: on the allowlist but its image is no longer remote; remove it"
+                        for cid in sorted(GIFT_GUIDE_REMOTE_ALLOWLIST - remote_cards)]
     return errors, warnings
 
 

@@ -63,7 +63,7 @@ CONTENT_RE = re.compile(r'\bcontent="([^"]*)"', re.I)
 
 # Pages this script writes the block into: exact paths, plus prefixes.
 WRITE_PAGES = {"index.html", "products/index.html", "generator/index.html",
-               "gift-guide/index.html", "privacy/index.html"}
+               "gift-guide/index.html", "valentines-guide/index.html", "privacy/index.html"}
 WRITE_PREFIXES = ("outfits/", "videos/")
 # Never checked: not content pages.
 SKIP = {"googlec6449ad50316914e.html", "archive/index.html"}
