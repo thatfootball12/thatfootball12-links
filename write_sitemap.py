@@ -129,7 +129,7 @@ def _entries():
         ("pages", "products/index.html", ["products/index.html", "products.json"]),
         ("pages", "generator/index.html", ["generator/index.html", "generator.json"]),
     ]
-    for rel in ("gift-guide/index.html", "privacy/index.html", "work-with-me/index.html"):
+    for rel in ("gift-guide/index.html", "valentines-guide/index.html", "privacy/index.html", "work-with-me/index.html"):
         if os.path.isfile(_abs(rel)):
             entries.append(("pages", rel, [rel]))
     for rel in _rel_glob("blog/index.html") + _rel_glob("blog/*/index.html"):

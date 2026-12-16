@@ -424,5 +424,79 @@ class GiftRealPhotoTests(unittest.TestCase):
         self.assertTrue(p["ai"])
         self.assertTrue(p["media"].endswith("holiday-2026/pins/N185_gift.jpg"))
 
+class ValentinePinTests(unittest.TestCase):
+    """Type "valentine": a tile on valentines-guide/ (reads the repo, no network)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(m.SETTINGS_JSON, encoding="utf-8") as f:
+            cls.settings = json.load(f)
+
+    def resolve(self, id_):
+        p = {"type": "valentine", "id": id_}
+        problems = []
+        ok = m.resolve(p, [], {}, self.settings, problems, [])
+        return p, ok, problems
+
+    def test_amazon_tile(self):
+        p, ok, problems = self.resolve("V01")
+        self.assertTrue(ok, problems)
+        self.assertEqual(p["media"], SITE + "valentines-2027/pins/V01_val.jpg")
+        self.assertEqual(p["link"], SITE + "valentines-guide/#V01")
+        self.assertTrue(p["ai"] and p["has_amazon"])
+        self.assertEqual(p["retailers"], {"Amazon"})
+
+    def test_reused_tile(self):
+        p, ok, problems = self.resolve("N197")
+        self.assertTrue(ok, problems)
+        self.assertEqual(p["media"], SITE + "valentines-2027/pins/N197_val.jpg")
+
+    def test_fanatics_tile_has_no_ai_line_and_fanatics_disclosure(self):
+        p, ok, problems = self.resolve("V13")
+        self.assertTrue(ok, problems)
+        self.assertFalse(p["ai"] or p["has_amazon"])
+        self.assertEqual(p["retailers"], {"Fanatics"})
+        p["items"] = [{"retailer": "Fanatics"}]
+        self.assertEqual(m.disclosure(p, self.settings),
+                         "As a Fanatics affiliate, I earn from qualifying purchases. Prices may change.")
+
+    def test_amazon_disclosure_names_amazon_only(self):
+        p, _, _ = self.resolve("V01")
+        p["items"] = [{"retailer": "Amazon"}]
+        self.assertIn("Amazon Associate", m.disclosure(p, self.settings))
+        # Same wording every Amazon pin gets (pin_settings.json "disclosure")
+        self.assertEqual(m.disclosure(p, self.settings), self.settings["disclosure"])
+
+    def test_unknown_tile_fails(self):
+        _, ok, problems = self.resolve("V99")
+        self.assertFalse(ok)
+        self.assertTrue(problems)
+
+    def test_utm_tags_keep_fragment(self):
+        p, _, _ = self.resolve("V13")
+        url = m.utm_link(p, "2026-12-21")
+        self.assertTrue(url.endswith("#V13"))
+        self.assertEqual(url.count("?"), 1)
+        q = query(url)
+        self.assertEqual(q["utm_content"], "valentines-guide-v13")
+        self.assertEqual(q["utm_term"], "gift")
+        self.assertEqual(q["utm_campaign"], "2026-12-21")
+        problems = []
+        p["link"] = url
+        m.validate_utm([p], "2026-12-21", problems)
+        self.assertEqual(problems, [])
+
+    def test_cap(self):
+        problems = []
+        pins = [{"type": "valentine", "id": f"V{i}", "title": "", "description": "", "hashtags": [],
+                 "board": "", "section": "", "retailers": set(), "ai": False, "has_amazon": False,
+                 "items": []} for i in range(m.MAX_SCHEDULED + 1)]
+        try:
+            m.validate(pins, self.settings, problems, [], __import__("datetime").date(2026, 12, 21))
+        except Exception:
+            pass   # the pins are bare; only the cap message matters here
+        self.assertTrue(any("caps scheduled pins" in x for x in problems))
+
+
 if __name__ == "__main__":
     unittest.main()

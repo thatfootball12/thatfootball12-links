@@ -466,6 +466,8 @@ def targets():
     out["index.html"] = (None, "home", "a.link-card, a.affiliate-banner", "home")
     if os.path.isfile(_abs("gift-guide/index.html")):
         out["gift-guide/index.html"] = (None, "gift-guide", "a.gg-shop", "gift-guide")
+    if os.path.isfile(_abs("valentines-guide/index.html")):  # same tile markup as the gift guide
+        out["valentines-guide/index.html"] = (None, "valentines-guide", "a.gg-shop", "gift-guide")
     for rel in _rel_glob("outfits/*/*/index.html") + _rel_glob("videos/*/*/index.html"):
         campaign_dir = os.path.dirname(_abs(rel))
         if glob.glob(os.path.join(campaign_dir, "*", "index.html")):

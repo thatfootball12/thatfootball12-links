@@ -1,0 +1,1458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- analytics:start -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+</script>
+<!-- Google tag (gtag.js) with Consent Mode v2: everything denied by default, analytics_storage granted only after Accept. See add_analytics.py. -->
+<script>
+(function () {
+  var ID = 'G-E3HV1TFPEN', KEY = 'tf12_consent', VERSION = 3, MAX_AGE = 365 * 864e5;
+  var PRIVACY = '../privacy/', LABELS = { granted: 'Accepted', denied: 'Declined' };
+  var bar = null;
+  function stored() {
+    try {
+      var c = JSON.parse(localStorage.getItem(KEY));
+      if (c && c.v === VERSION && Date.now() - c.ts < MAX_AGE && LABELS[c.choice]) return c.choice;
+    } catch (e) {}
+    return null;
+  }
+  function store(choice) {
+    try { localStorage.setItem(KEY, JSON.stringify({ v: VERSION, choice: choice, ts: Date.now() })); } catch (e) {}
+  }
+  // Consent Mode v2: every signal starts denied, then a stored Accept
+  // grants analytics_storage (only) before config sends the page_view.
+  // gtag.js loads for everyone; while analytics_storage is denied it sets
+  // no cookies and sends cookieless pings. Ad signals stay denied always.
+  var initial = stored();
+  gtag('consent', 'default', { analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', wait_for_update: 500 });
+  if (initial === 'granted') gtag('consent', 'update', { analytics_storage: 'granted' });
+  gtag('js', new Date());
+  gtag('config', ID);
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+  document.head.appendChild(s);
+  function clearCookies() {
+    var host = location.hostname;
+    document.cookie.split(';').forEach(function (c) {
+      var name = c.split('=')[0].trim();
+      if (!/^_ga(_|$)/.test(name)) return;
+      ['', host, '.' + host].forEach(function (d) {
+        document.cookie = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + (d ? '; domain=' + d : '');
+      });
+    });
+  }
+  // Affiliate banners (the homepage's Moosehill/Awin one): an empty
+  // [data-tf12-awin] box gets its image and link only after Accept.
+  function banners(on) {
+    var els = document.querySelectorAll('[data-tf12-awin]');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      el.innerHTML = '';
+      el.hidden = !on;
+      if (!on) continue;
+      var a = document.createElement('a'), img = document.createElement('img');
+      a.className = 'affiliate-banner';
+      a.href = el.getAttribute('data-tf12-awin-href');
+      a.target = '_blank';
+      a.rel = 'nofollow sponsored noopener';
+      img.alt = el.getAttribute('data-tf12-awin-alt') || '';
+      img.width = 300;
+      img.height = 250;
+      img.src = el.getAttribute('data-tf12-awin');
+      a.appendChild(img);
+      el.appendChild(a);
+    }
+  }
+  function showStatus() {
+    var choice = stored(), els = document.querySelectorAll('[data-tf12-consent-status]');
+    for (var i = 0; i < els.length; i++) els[i].textContent = LABELS[choice] || 'Not chosen yet';
+    if (bar) bar.querySelector('.tf12-consent-now').hidden = !choice;
+  }
+  function hide() {
+    if (!bar) return;
+    bar.hidden = true;
+    document.body.style.paddingBottom = '';
+  }
+  function show(focus) {
+    if (!bar) {
+      bar = document.createElement('div');
+      bar.className = 'tf12-consent';
+      bar.setAttribute('role', 'region');
+      bar.setAttribute('aria-label', 'Cookie choice');
+      bar.innerHTML = '<p>We use Google Analytics to count visits and see which pages and products get checked out. If you decline, we only receive anonymous counts with no cookies. Accept to also allow the Moosehill banner from Awin. <a href="' + PRIVACY + '">Privacy policy</a></p>' +
+        '<p class="tf12-consent-now">Current choice: <b data-tf12-consent-status></b></p>' +
+        '<div class="tf12-consent-btns"><button type="button" data-tf12-choice="denied">Decline</button>' +
+        '<button type="button" data-tf12-choice="granted">Accept</button></div>';
+      document.body.appendChild(bar);
+    }
+    bar.hidden = false;
+    showStatus();
+    pad();
+    if (focus) bar.querySelector('button').focus();
+  }
+  function pad() {
+    if (bar && !bar.hidden) document.body.style.paddingBottom = (bar.offsetHeight + 24) + 'px';
+  }
+  window.addEventListener('resize', pad);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(pad);
+  function choose(choice) {
+    store(choice);
+    hide();
+    showStatus();
+    banners(choice === 'granted');
+    gtag('consent', 'update', { analytics_storage: choice });
+    if (choice !== 'granted') clearCookies();
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target && e.target.closest ? e.target.closest('[data-tf12-choice], [data-tf12-consent-open]') : null;
+    if (!t) return;
+    if (t.hasAttribute('data-tf12-consent-open')) show(true);
+    else choose(t.getAttribute('data-tf12-choice'));
+  });
+  function ready() {
+    showStatus();
+    if (initial === 'granted') banners(true);
+    if (!initial) show(false);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ready);
+  else ready();
+})();
+</script>
+<style>
+  .tf12-consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:560px;margin:0 auto;padding:14px 16px;background:#18140F;color:#F3EFE6;border:1px solid #2A2620;border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.55);font:13px/1.5 'Poppins',system-ui,sans-serif;text-align:left;}
+  .tf12-consent[hidden],.tf12-consent [hidden]{display:none;}
+  .tf12-consent p{margin:0 0 12px;font-size:13px;line-height:1.5;color:#F3EFE6;}
+  .tf12-consent a{color:#D4A017;}
+  .tf12-consent .tf12-consent-now{color:#B8B2A4;}
+  .tf12-consent-btns{display:flex;gap:10px;}
+  .tf12-consent-btns button{flex:1 1 0;min-height:44px;padding:10px 12px;border:1px solid #F3EFE6;border-radius:8px;background:transparent;color:#F3EFE6;font:600 14px/1 'Oswald',system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer;}
+  .tf12-consent-btns button:hover,.tf12-consent-btns button:focus-visible{background:#F3EFE6;color:#0D0D0D;}
+  body{flex-wrap:wrap;align-content:flex-start;}
+  .tf12-foot{flex:0 0 100%;margin-top:32px;text-align:center;font:11px/1.6 'Poppins',system-ui,sans-serif;color:#B8B2A4;}
+  .tf12-foot p{max-width:520px;margin:0 auto 4px;font-size:11px;line-height:1.6;color:#B8B2A4;}
+  .tf12-foot .tf12-foot-links{font-size:13px;}
+  .tf12-foot a,.tf12-foot button{display:inline-block;padding:6px 4px;color:#B8B2A4;text-decoration:underline;text-underline-offset:2px;}
+  .tf12-foot button{background:none;border:0;font:inherit;cursor:pointer;}
+  .tf12-foot a:hover,.tf12-foot button:hover{color:#D4A017;}
+</style>
+<script>
+(function () {
+  var P = null, C = "valentines-guide", SEL = "a.gg-shop", T = "gift-guide";
+  var SKIP = /(^|\.)(tiktok\.com|instagram\.com|pin\.it|pinterest\.[a-z.]+)$/;
+  function retailer(host) {
+    if (/(^|\.)amazon\.|(^|\.)amzn\.to$/.test(host)) return 'Amazon';
+    if (/(^|\.)shein\.com$/.test(host)) return 'SHEIN';
+    if (/(^|\.)awin1\.com$|(^|\.)tidd\.ly$/.test(host)) return 'Awin';
+    if (/(^|\.)93n6tx\.net$/.test(host)) return 'Fanatics';
+    if (/(^|\.)tee\.pub$|(^|\.)teepublic\.com$/.test(host)) return 'TeePublic';
+    if (/(^|\.)redbubble\.com$/.test(host)) return 'Redbubble';
+    return host;
+  }
+  // The outbound destination without its query string or fragment, which
+  // is where affiliate tags live (Amazon ?tag=, Awin's ids). An Awin
+  // cread.php link reports the merchant page it forwards to (ued).
+  function linkUrl(a) {
+    var u = a;
+    try {
+      if (/(^|\.)awin1\.com$/.test(a.hostname)) {
+        var ued = new URL(a.href).searchParams.get('ued');
+        if (ued) u = new URL(ued);
+      }
+    } catch (err) {}
+    return u.protocol + '//' + u.hostname + u.pathname;
+  }
+  function linkParams(a) {
+    var host = a.hostname.replace(/^www\./, '');
+    if (SKIP.test(host)) return null;
+    var t = a.querySelector('.link-text'), img = a.querySelector('img[alt]');
+    var name = (t ? t.textContent : img ? img.alt : a.textContent).replace(/\s+/g, ' ').trim();
+    var slug = name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    return { retailer: retailer(host), product_id: C + '/' + slug, product_name: name };
+  }
+  function track(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    var a = e.target && e.target.closest ? e.target.closest(SEL) : null;
+    if (!a || !/^https?:$/.test(a.protocol)) return;
+    var base = P || linkParams(a);
+    if (!base) return;
+    var params = {}, k;
+    for (k in base) params[k] = base[k];
+    params.link_url = linkUrl(a);
+    params.link_domain = a.hostname.replace(/^www\./, '');
+    params.outbound = true;
+    params.page_path = location.pathname;
+    params.page_type = T;
+    try { gtag('event', 'affiliate_click', params); } catch (err) {}
+  }
+  document.addEventListener('click', track);
+  document.addEventListener('auxclick', track);
+})();
+</script>
+<script>
+(function () {
+  function track(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return;
+    var a = e.target && e.target.closest ? e.target.closest('a[data-work-location]') : null;
+    if (!a) return;
+    try { gtag('event', 'work_with_me_click', { location: a.getAttribute('data-work-location') }); } catch (err) {}
+  }
+  document.addEventListener('click', track);
+  document.addEventListener('auxclick', track);
+})();
+</script>
+<!-- analytics:end -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>23 Valentine&#x27;s Day Gifts for Men 2027 (Canada) | ThatFootball12</title>
+<meta name="description" content="23 Valentine&#x27;s Day gift ideas for men, from scratch-off date cards to cologne, watches and headphones. Shop by price, plus date night outfit pieces." />
+<meta property="og:title" content="Valentine's Day Gifts for Men 2027" />
+<meta property="og:description" content="23 Valentine&#x27;s Day gift ideas for men, from scratch-off date cards to cologne, watches and headphones. Shop by price, plus date night outfit pieces." />
+<meta property="og:image" content="https://thatfootball12.github.io/thatfootball12-links/valentines-guide/img/V09_casio-g-shock-ga-2100-500.jpg" />
+<!-- canonical:start -->
+<link rel="canonical" href="https://thatfootball12.github.io/thatfootball12-links/valentines-guide/">
+<meta property="og:url" content="https://thatfootball12.github.io/thatfootball12-links/valentines-guide/">
+<!-- canonical:end -->
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="ThatFootball12" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Valentine's Day Gifts for Men 2027" />
+<meta name="twitter:description" content="23 Valentine&#x27;s Day gift ideas for men, from scratch-off date cards to cologne, watches and headphones. Shop by price, plus date night outfit pieces." />
+<meta name="twitter:image" content="https://thatfootball12.github.io/thatfootball12-links/valentines-guide/img/V09_casio-g-shock-ga-2100-500.jpg" />
+<!-- fonts:start -->
+<link rel="preload" href="../assets/fonts/web/anton-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/web/poppins-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/web/anton-400-latin.woff2) format('woff2');}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/fonts/web/oswald-latin.woff2) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/web/poppins-400-latin.woff2) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:500;font-display:swap;src:url(../assets/fonts/web/poppins-500-latin.woff2) format('woff2');}
+@font-face{font-family:'Poppins';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/web/poppins-600-latin.woff2) format('woff2');}
+</style>
+<!-- fonts:end -->
+<style>
+  :root{
+    --ink:#0D0D0D;
+    --panel:#18140F;
+    --panel-line:#2A2620;
+    --gold:#D4A017;
+    --crimson:#C8102E;
+    --bone:#F3EFE6;
+    --bone-dim:#B8B2A4;
+    --bar:0px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--ink);
+    color:var(--bone);
+    font-family:'Poppins',sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    padding:32px 16px 64px;
+    background-image:
+      radial-gradient(circle at 15% 0%, rgba(212,160,23,0.08), transparent 40%),
+      radial-gradient(circle at 90% 20%, rgba(200,16,46,0.08), transparent 45%);
+  }
+  .wrap{width:100%;max-width:480px;min-width:0;}
+  @media (min-width:768px){
+    .wrap{max-width:1080px;}
+  }
+  .hero{
+    width:100%;
+    height:220px;
+    background-size:cover;
+    background-position:center;
+    border-radius:16px;
+    margin-bottom:28px;
+    border:3px solid var(--panel-line);
+    box-shadow:0 10px 30px rgba(0,0,0,0.6);
+  }
+  @media (min-width:768px){
+    .hero{height:260px;}
+  }
+  header{text-align:center;margin-bottom:20px;}
+  .badge{
+    display:inline-flex;align-items:center;gap:8px;
+    border:1px solid var(--panel-line);
+    padding:5px 14px;border-radius:999px;
+    font-family:'Oswald',sans-serif;
+    font-size:11px;letter-spacing:2px;text-transform:uppercase;
+    color:var(--gold);margin-bottom:14px;
+  }
+  .badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--crimson);display:inline-block;}
+  h1{
+    font-family:'Anton',sans-serif;
+    font-size:40px;
+    letter-spacing:1px;
+    line-height:1;
+    color:var(--bone);
+    text-transform:uppercase;
+  }
+  h1 span{color:var(--gold);}
+  @media (min-width:768px){
+    h1{font-size:52px;}
+  }
+  .tagline{
+    font-family:'Oswald',sans-serif;
+    font-weight:500;
+    font-size:13px;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:var(--bone-dim);
+    margin-top:10px;
+  }
+  .back{
+    display:block;
+    text-align:center;
+    margin-bottom:20px;
+    color:var(--gold);
+    font-size:13px;
+    text-decoration:none;
+  }
+
+  /* Filter chips (who he is) and price-tier jump links. One row each that
+     scrolls sideways on phones; the bar sticks to the top on every width. */
+  .catnav{
+    position:sticky;top:0;z-index:10;
+    background:var(--panel);
+    border:1px solid var(--panel-line);
+    border-radius:12px;
+    padding:10px 0;
+    margin-bottom:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.45);
+  }
+  .chip-row{
+    display:flex;
+    flex-wrap:nowrap;
+    gap:7px;
+    overflow-x:auto;
+    padding:2px 12px;
+    scrollbar-width:none;
+    -webkit-overflow-scrolling:touch;
+  }
+  .chip-row::-webkit-scrollbar{display:none;}
+  /* Swipe hint: fades the right edge while a row has more to scroll to. */
+  .chip-row.fade-right{
+    -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);
+    mask-image:linear-gradient(to right,#000 calc(100% - 40px),transparent);
+  }
+  @media (min-width:768px){
+    .chip-row{flex-wrap:wrap;justify-content:center;overflow-x:visible;}
+  }
+  .chip-row + .chip-row{margin-top:8px;padding-top:8px;border-top:1px solid var(--panel-line);}
+  .chip{
+    flex:0 0 auto;
+    display:inline-flex;
+    align-items:center;
+    min-height:38px;
+    font-family:'Oswald',sans-serif;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.3px;
+    text-transform:uppercase;
+    white-space:nowrap;
+    padding:7px 14px;
+    border-radius:999px;
+    border:1px solid var(--panel-line);
+    background:var(--ink);
+    color:var(--bone-dim);
+    text-decoration:none;
+    transition:background .15s ease, border-color .15s ease, color .15s ease;
+  }
+  .chip:hover{border-color:var(--gold);color:var(--bone);}
+  .chip:focus-visible,.jump:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+  .chip.active{background:var(--gold);border-color:var(--gold);color:var(--ink);}
+  .jump-label{
+    flex:0 0 auto;align-self:center;
+    font-family:'Oswald',sans-serif;font-size:10px;font-weight:600;
+    letter-spacing:1.5px;text-transform:uppercase;color:var(--bone-dim);
+  }
+  .jump{
+    flex:0 0 auto;
+    display:inline-flex;align-items:center;
+    min-height:32px;
+    padding:5px 11px;
+    border-radius:6px;
+    font-family:'Oswald',sans-serif;
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.3px;
+    white-space:nowrap;
+    color:var(--gold);
+    text-decoration:none;
+  }
+  .jump:hover{background:#1F1A13;}
+  .jump[hidden]{display:none;}
+
+  /* Search: sits above the sticky bar (not in it), so the bar stays the
+     same height on phones. The term lives only in the input: it's never
+     written to the URL or sent to analytics. */
+  .gg-search{margin-bottom:12px;}
+  .gg-search-label{
+    display:block;margin-bottom:6px;
+    font-family:'Oswald',sans-serif;font-size:12px;font-weight:600;
+    letter-spacing:1.5px;text-transform:uppercase;color:var(--bone-dim);
+  }
+  .gg-search-box{position:relative;}
+  #gg-q{
+    width:100%;height:40px;
+    padding:0 40px 0 14px;
+    border:1px solid var(--panel-line);border-radius:10px;
+    background:var(--panel);color:var(--bone);
+    font:16px/1.2 'Poppins',sans-serif;
+    -webkit-appearance:none;appearance:none;
+  }
+  #gg-q::placeholder{color:var(--bone-dim);opacity:.8;}
+  #gg-q::-webkit-search-cancel-button{display:none;}
+  #gg-q:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold);}
+  .gg-clear{
+    position:absolute;top:2px;right:2px;
+    width:36px;height:36px;
+    border:0;border-radius:8px;background:transparent;
+    color:var(--bone-dim);font-size:22px;line-height:1;cursor:pointer;
+  }
+  .gg-clear[hidden]{display:none;}
+  .gg-clear:hover{color:var(--bone);}
+  .gg-clear:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
+  .gg-count{margin-top:6px;font-size:12px;color:var(--bone-dim);min-height:18px;}
+  .gg-none{
+    text-align:center;font-size:14px;line-height:1.6;color:var(--bone-dim);
+    padding:22px 16px;margin-bottom:26px;
+    background:var(--panel);border:1px solid var(--panel-line);border-radius:12px;
+  }
+  .gg-none[hidden]{display:none;}
+
+  .section{
+    background:var(--panel);
+    border:1px solid var(--panel-line);
+    border-radius:12px;
+    padding:16px;
+    margin-bottom:26px;
+    scroll-margin-top:calc(var(--bar) + 12px);
+  }
+  @media (min-width:768px){
+    .section{padding:22px;}
+  }
+  .section[hidden]{display:none;}
+  .section h2{
+    font-family:'Oswald',sans-serif;
+    font-size:17px;
+    font-weight:600;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin-bottom:16px;
+    text-align:center;
+  }
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0,1fr));
+    gap:12px;
+  }
+  @media (min-width:768px){
+    .grid{grid-template-columns:repeat(3, minmax(0,1fr));gap:16px;}
+  }
+  @media (min-width:1024px){
+    .grid{grid-template-columns:repeat(4, minmax(0,1fr));}
+  }
+  .card-tile{
+    display:flex;
+    flex-direction:column;
+    background:var(--ink);
+    border:1px solid var(--panel-line);
+    border-radius:12px;
+    overflow:hidden;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .card-tile:hover{border-color:var(--gold);transform:translateY(-3px);}
+  .card-tile[hidden]{display:none;}
+  .thumb-wrap{position:relative;}
+  .thumb-wrap picture{display:block;}
+  .card-thumb{
+    width:100%;
+    height:auto;
+    aspect-ratio:2/3;
+    object-fit:cover;
+    display:block;
+    background:var(--panel);
+    border-bottom:1px solid var(--panel-line);
+  }
+  .card-thumb.ph{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:18px 14px;
+    text-align:center;
+    background:
+      radial-gradient(circle at 50% 38%, rgba(212,160,23,.16), transparent 60%),
+      var(--ink);
+    box-shadow:inset 0 0 0 1px var(--panel-line), inset 0 0 0 7px var(--ink), inset 0 0 0 8px rgba(212,160,23,.55);
+  }
+  .ph-name{
+    font-family:'Anton',sans-serif;
+    font-size:20px;
+    line-height:1.15;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    color:var(--gold);
+  }
+  .tier-badge{
+    position:absolute;
+    top:6px;left:6px;
+    font-family:'Oswald',sans-serif;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:0.5px;
+    text-transform:uppercase;
+    padding:3px 7px;
+    border-radius:6px;
+    background:var(--crimson);
+    color:#FFFFFF;
+  }
+  .card-body{padding:10px 12px 12px;flex:1 1 auto;display:flex;flex-direction:column;}
+  .card-meta{
+    margin-bottom:4px;
+    font-family:'Oswald',sans-serif;
+    font-size:9px;
+    font-weight:600;
+    letter-spacing:1px;
+    text-transform:uppercase;
+  }
+  .retailer{color:var(--bone-dim);}
+  .prod-name{
+    font-size:12px;
+    font-weight:500;
+    line-height:1.35;
+    margin-bottom:10px;
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+  }
+  a.gg-shop{
+    margin-top:auto;
+    padding:6px 8px;
+    text-align:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:38px;
+    border-radius:8px;
+    background:var(--gold);
+    color:var(--ink);
+    font-family:'Oswald',sans-serif;
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    text-decoration:none;
+    transition:filter .15s ease;
+  }
+  a.gg-shop:hover{filter:brightness(1.08);}
+  a.gg-shop:focus-visible{outline:2px solid var(--bone);outline-offset:2px;}
+  .byline{
+    font-size:12px;
+    color:var(--bone-dim);
+    margin-top:12px;
+  }
+  .intro{margin-bottom:18px;}
+  .intro p{font-size:14px;line-height:1.65;color:var(--bone);margin-bottom:12px;}
+  .toc{
+    background:var(--panel);
+    border:1px solid var(--panel-line);
+    border-radius:12px;
+    padding:14px 16px;
+    margin-bottom:18px;
+  }
+  .toc-title{
+    font-family:'Oswald',sans-serif;font-size:12px;font-weight:600;
+    letter-spacing:1.5px;text-transform:uppercase;color:var(--bone-dim);
+    margin-bottom:8px;
+  }
+  .toc ol{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;}
+  .toc a{
+    display:inline-block;padding:4px 0;
+    color:var(--gold);font-size:14px;text-decoration:none;
+  }
+  .toc a:hover{text-decoration:underline;}
+  .toc a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+  .more-ideas{list-style:none;}
+  .more-ideas a{
+    display:inline-block;padding:4px 0;
+    color:var(--gold);font-size:14px;text-decoration:none;
+  }
+  .more-ideas a:hover{text-decoration:underline;}
+  .more-ideas a:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+  .guide{scroll-margin-top:calc(var(--bar) + 12px);}
+  .card-tile{scroll-margin-top:calc(var(--bar) + 12px);}
+  .guide > p,.guide p{font-size:14px;line-height:1.65;color:var(--bone);}
+  .personas{display:grid;gap:12px;}
+  @media (min-width:768px){
+    .personas{grid-template-columns:repeat(2, minmax(0,1fr));gap:16px;}
+  }
+  .persona,.faq-item{
+    background:var(--ink);
+    border:1px solid var(--panel-line);
+    border-radius:12px;
+    padding:14px 16px;
+    scroll-margin-top:calc(var(--bar) + 12px);
+  }
+  .faq-item + .faq-item{margin-top:12px;}
+  .persona h3,.faq-item h3{
+    font-family:'Oswald',sans-serif;
+    font-size:16px;
+    font-weight:600;
+    letter-spacing:.5px;
+    color:var(--bone);
+    margin-bottom:6px;
+  }
+  .persona .picks{margin-top:8px;color:var(--bone-dim);}
+  .persona .picks strong{color:var(--gold);font-weight:600;}
+  .best-for{
+    font-family:'Oswald',sans-serif;
+    font-size:11px;
+    font-weight:600;
+    letter-spacing:.5px;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:-4px 0 6px;
+  }
+  .blurb{font-size:12px;line-height:1.55;color:var(--bone-dim);margin-bottom:12px;}
+  @media (min-width:768px){
+    .blurb{font-size:13px;}
+  }
+  .disclosure{
+    text-align:center;font-size:12px;line-height:1.6;color:var(--bone-dim);
+    max-width:640px;margin:0 auto;
+  }
+  footer{margin-top:40px;text-align:center;}
+  .fine-print{
+    margin-top:26px;font-size:10.5px;color:var(--bone-dim);
+    font-family:'Poppins',sans-serif;line-height:1.6;
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto;}
+    .card-tile,.card-tile:hover{transition:none;transform:none;}
+  }
+  .card-thumb.sq{aspect-ratio:1/1;}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://thatfootball12.github.io/thatfootball12-links/valentines-guide/#article",
+   "headline": "Valentine's Day Gifts for Men 2027: 23 Gifts He'll Actually Use",
+   "description": "23 Valentine's Day gift ideas for men, from scratch-off date cards to cologne, watches and headphones. Shop by price, plus date night outfit pieces.",
+   "author": {
+    "@type": "Person",
+    "name": "Jesse",
+    "url": "https://thatfootball12.github.io/thatfootball12-links/"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "name": "ThatFootball12",
+    "url": "https://thatfootball12.github.io/thatfootball12-links/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://thatfootball12.github.io/thatfootball12-links/assets/icons/icon-192.png"
+    }
+   },
+   "datePublished": "2026-12-21",
+   "dateModified": "2026-12-21",
+   "image": "https://thatfootball12.github.io/thatfootball12-links/valentines-guide/img/V09_casio-g-shock-ga-2100-500.jpg",
+   "mainEntityOfPage": "https://thatfootball12.github.io/thatfootball12-links/valentines-guide/"
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://thatfootball12.github.io/thatfootball12-links/valentines-guide/#gifts",
+   "name": "Valentine's Day Gifts for Men 2027: 23 Gifts",
+   "numberOfItems": 23,
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "All Natural Shop Scratch-Off Date Night Cards",
+     "url": "https://www.amazon.com/dp/B08YWP5QRF?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "VGWON Infinity-Knot Leather Bracelet",
+     "url": "https://www.amazon.ca/dp/B0HQZSHQD4?tag=thatfootballg-ca-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "THEMANCODE Solid Cologne, 4-Pack",
+     "url": "https://www.amazon.com/dp/B0FCFHCJ3L?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Icymay Quarter-Zip Cable Knit Sweater",
+     "url": "https://www.amazon.ca/dp/B0HMHR11BJ?tag=thatfootballg-ca-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "Honnesserry Hat, Scarf and Gloves Set",
+     "url": "https://www.amazon.com/dp/B08DRD25YY?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Urban Star Slim Stretch Jeans",
+     "url": "https://www.amazon.ca/dp/B0GRDX915Y?tag=thatfootballg-ca-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Sony WH-1000XM4C Headphones, Black",
+     "url": "https://www.amazon.com/dp/B0HFB8N519?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "Ray-Ban Meta (Gen 3) Wayfarer Smart Glasses, Matte Black",
+     "url": "https://www.amazon.com/dp/B0D8DJZZM8?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 9,
+     "name": "Casio G-Shock GA-2100",
+     "url": "https://www.amazon.com/dp/B07WGJ1JNW?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 10,
+     "name": "Versace Eros Eau de Toilette, 50 ml",
+     "url": "https://www.amazon.com/dp/B00EXW6SJS?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 11,
+     "name": "Double Pump Big and Tall Button-Down Shirt, Black",
+     "url": "https://www.amazon.ca/dp/B0CCPBBBX4?tag=thatfootballg-ca-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 12,
+     "name": "OZERO Leather Touchscreen Gloves",
+     "url": "https://www.amazon.ca/dp/B07JBY9G5M?tag=thatfootballg-ca-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 13,
+     "name": "Josh Allen Buffalo Bills Player Hype T-Shirt, Black",
+     "url": "https://fanatics.93n6tx.net/c/7453047/3363646/9663?prodsku=203787445&u=https%3A%2F%2Fwww.fanatics.ca%2Fen%2Fnfl%2Fbuffalo-bills%2Ft-shirts%2Fjosh-allen-buffalo-bills-player-hype-t-shirt-black%2Fo-1350%2Bt-36264656%2Bd-08880257%2Bf-356922425%2Bz-9-993514687&intsrc=APIG_28213"
+    },
+    {
+     "@type": "ListItem",
+     "position": 14,
+     "name": "Viking Revolution Solid Cologne Set, Variety (4 x 0.5 oz)",
+     "url": "https://www.amazon.com/dp/B0B9DC2M89?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 15,
+     "name": "BULL GUARD RFID Leather Bifold Wallet, Western Brown",
+     "url": "https://www.amazon.com/dp/B07H2MVRV3?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 16,
+     "name": "RockDove Men's Sherpa Lined Memory Foam Clog Slipper",
+     "url": "https://www.amazon.com/dp/B07VG887Z7?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 17,
+     "name": "Carhartt Men's Iconic A18 Watch Cap Beanie",
+     "url": "https://www.amazon.com/dp/B07QNS3HZJ?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 18,
+     "name": "Nautica Voyage Eau de Toilette",
+     "url": "https://www.amazon.ca/dp/B000P22TIY?tag=thatfootballg-ca-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 19,
+     "name": "Timex Men's Easy Reader 38mm Watch (blue dial, black leather strap)",
+     "url": "https://www.amazon.com/dp/B0977QVRJS?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 20,
+     "name": "Tiege Hanley Essential Men's Skin Care Set, 30-Day, 4 Piece",
+     "url": "https://www.amazon.com/dp/B071NHHX8G?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 21,
+     "name": "Levi's Trucker Jacket",
+     "url": "https://www.amazon.ca/dp/B077TDS2G6?tag=thatfootballg-ca-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 22,
+     "name": "Blundstone 1308 Dress Chelsea",
+     "url": "https://www.amazon.com/dp/B00BXLSJC6?tag=thatfootbal01-20"
+    },
+    {
+     "@type": "ListItem",
+     "position": 23,
+     "name": "Orient Bambino V4 Automatic",
+     "url": "https://www.amazon.ca/dp/B01N5RFHLF?tag=thatfootballg-ca-20"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://thatfootball12.github.io/thatfootball12-links/valentines-guide/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What's a good Valentine's Day gift for a man?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Something he will use or wear: a watch, a scent, a cozy layer, headphones, or a set of scratch-off date cards if he would rather have a night out than a thing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are good Valentine's Day gifts for men under $25?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Our Under $25 section has scratch-off date cards, a solid cologne set, a leather bracelet, a leather bifold wallet, a Carhartt beanie and sherpa-lined slippers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What should he wear on a Valentine's Day date?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Check the Date Night Outfit Pieces section: a cable knit quarter-zip, slim stretch jeans, a button-down (including big and tall sizes) and a Levi's trucker jacket or Blundstone Chelsea boots to finish it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do these gifts ship to Canada?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most do. Links go to Amazon.ca or Amazon.com, and one to Fanatics.ca. Amazon.ca and Fanatics.ca show Canadian dollars; Amazon.com shows US dollars and tells you whether it ships to your address. Check delivery dates well before February 14."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why are some product photos illustrations?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most Amazon product images on this page are AI-generated illustrations of the product. Always check the retailer listing for the real photos before you buy. The Fanatics tee uses the real product photo."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://thatfootball12.github.io/thatfootball12-links/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Valentine's Day Gifts for Him",
+     "item": "https://thatfootball12.github.io/thatfootball12-links/valentines-guide/"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- favicons:start -->
+<link rel="icon" href="../assets/icons/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icons/icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/icons/apple-touch-icon.png">
+<!-- favicons:end -->
+</head>
+<body>
+<div class="wrap">
+
+  <div class="hero" style="background-image: url('../cover.jpg');"></div>
+
+  <a class="back" href="../">← Back to Home</a>
+
+  <header>
+    <div class="badge">ThatFootball12 Gift Guide</div>
+    <h1>Valentine's Day Gifts for Men 2027: <span>23 Gifts He'll Actually Use</span></h1>
+    <p class="byline">By Jesse, ThatFootball12 · <time datetime="2026-12-21">Updated December 2026</time></p>
+  </header>
+
+  <div class="intro">
+    <p>Valentine's Day gifts for him do not have to be flowers and a card. This guide covers 23 ideas, sorted by budget: scratch-off date cards and cologne sets under $25, cozy layers and gloves, watches, headphones and smart glasses for the splurge, and a short list of date night outfit pieces.</p>
+    <p>Every pick links to Amazon.ca, Amazon.com or Fanatics.ca. Some links go to Amazon.ca only, so they work best for Canadian shoppers. Prices change often, so check the price on the retailer page.</p>
+  </div>
+
+  <nav class="toc" aria-labelledby="toc-title">
+    <p class="toc-title" id="toc-title">In this guide</p>
+    <ol>
+      <li><a href="#under-25">Gifts Under $25</a></li>
+      <li><a href="#25-60">Gifts $25–60</a></li>
+      <li><a href="#60-100">Gifts $60–100</a></li>
+      <li><a href="#splurge">Splurge Gifts $100+</a></li>
+      <li><a href="#date-night">Date Night Outfit Pieces</a></li>
+      <li><a href="#how-we-picked">How we picked</a></li>
+      <li><a href="#more-gift-ideas">More gift ideas</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </nav>
+
+  <div class="gg-search">
+    <label class="gg-search-label" for="gg-q">Search gifts</label>
+    <div class="gg-search-box">
+      <input id="gg-q" type="search" placeholder="Try watch, cologne, jeans…" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" maxlength="60">
+      <button type="button" class="gg-clear" aria-label="Clear search" hidden>×</button>
+    </div>
+    <p class="gg-count" role="status" aria-live="polite">23 gifts</p>
+  </div>
+
+  <nav class="catnav" aria-label="Jump to a section">
+    <div class="chip-row" aria-label="Jump to a price range">
+      <span class="jump-label">Jump to</span>
+      <a class="jump" href="#under-25">Under $25</a>
+      <a class="jump" href="#25-60">$25–60</a>
+      <a class="jump" href="#60-100">$60–100</a>
+      <a class="jump" href="#splurge">$100+</a>
+      <a class="jump" href="#date-night">Date night</a>
+    </div>
+  </nav>
+
+  <main id="gifts">
+    <p class="gg-none" hidden></p>
+    <section class="section tier" id="under-25" aria-labelledby="under-25-title">
+      <h2 id="under-25-title"><span aria-hidden="true">💌</span> Gifts Under $25</h2>
+      <div class="grid">
+        <article class="card-tile" data-id="V01" data-tags="" id="V01">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V01_scratch-off-date-night-cards-500.webp"><img class="card-thumb sq" src="img/V01_scratch-off-date-night-cards-500.jpg" alt="Scratch-off date night cards on a table (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">Under $25</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">All Natural Shop Scratch-Off Date Night Cards</h3>
+            <p class="best-for">Best for: the couple stuck in a dinner-and-a-movie rut</p>
+            <p class="blurb">Scratch-off date cards that pick the night for you, so nobody has to decide. A low-cost gift that turns into a plan.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B08YWP5QRF?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop All Natural Shop Scratch-Off Date Night Cards on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>All Natural Shop Scratch-Off Date Night Cards</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="V02" data-tags="" id="V02">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V02_vgwon-infinity-knot-leather-bracelet-500.webp"><img class="card-thumb sq" src="img/V02_vgwon-infinity-knot-leather-bracelet-500.jpg" alt="Infinity-knot leather bracelet (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">Under $25</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">VGWON Infinity-Knot Leather Bracelet</h3>
+            <p class="best-for">Best for: the guy who likes a simple, wearable gift</p>
+            <p class="blurb">A leather bracelet with an infinity-knot design, a small Valentine&#x27;s Day nod he can wear every day.</p>
+            <a class="gg-shop" href="https://www.amazon.ca/dp/B0HQZSHQD4?tag=thatfootballg-ca-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop VGWON Infinity-Knot Leather Bracelet on Amazon.ca (opens in a new tab)">Shop on Amazon.ca<span class="link-text" hidden>VGWON Infinity-Knot Leather Bracelet</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="V03" data-tags="" id="V03">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V03_themancode-solid-cologne-4-pack-500.webp"><img class="card-thumb sq" src="img/V03_themancode-solid-cologne-4-pack-500.jpg" alt="Four-pack of solid cologne (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">Under $25</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">THEMANCODE Solid Cologne, 4-Pack</h3>
+            <p class="best-for">Best for: the guy who wants to try a few scents</p>
+            <p class="blurb">Four solid (balm-style) colognes in one pack. Small enough for a pocket or gym bag, and an easy way to try a few scents.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B0FCFHCJ3L?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop THEMANCODE Solid Cologne, 4-Pack on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>THEMANCODE Solid Cologne, 4-Pack</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="N197" data-tags="" id="N197">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/N197_viking-revolution-solid-cologne-set-500.webp"><img class="card-thumb" src="img/N197_viking-revolution-solid-cologne-set-500.jpg" alt="Viking Revolution Solid Cologne Set, Variety (4 x 0.5 oz), gift idea (AI-generated illustration)" width="500" height="745" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">Under $25</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Viking Revolution Solid Cologne Set, Variety (4 x 0.5 oz)</h3>
+            <p class="best-for">Best for: the guy who wants to try a few scents</p>
+            <p class="blurb">Four solid (balm-style) colognes, easy to apply. Travel-size sampler suits gifting. Pocket-friendly for any occasion.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B0B9DC2M89?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Viking Revolution Solid Cologne Set, Variety (4 x 0.5 oz) on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Viking Revolution Solid Cologne Set, Variety (4 x 0.5 oz)</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="N183" data-tags="" id="N183">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/N183_bull-guard-rfid-leather-bifold-wallet-500.webp"><img class="card-thumb" src="img/N183_bull-guard-rfid-leather-bifold-wallet-500.jpg" alt="BULL GUARD RFID Leather Bifold Wallet, Western Brown, gift idea (AI-generated illustration)" width="500" height="745" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">Under $25</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">BULL GUARD RFID Leather Bifold Wallet, Western Brown</h3>
+            <p class="best-for">Best for: the guy whose wallet is falling apart</p>
+            <p class="blurb">Genuine cow leather bifold. RFID blocking protects card data. Several card slots plus a see-through ID window.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B07H2MVRV3?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop BULL GUARD RFID Leather Bifold Wallet, Western Brown on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>BULL GUARD RFID Leather Bifold Wallet, Western Brown</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="N196" data-tags="" id="N196">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/N196_rockdove-sherpa-lined-memory-foam-clog-slipper-500.webp"><img class="card-thumb" src="img/N196_rockdove-sherpa-lined-memory-foam-clog-slipper-500.jpg" alt="RockDove Men&#x27;s Sherpa Lined Memory Foam Clog Slipper, gift idea (AI-generated illustration)" width="500" height="745" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">Under $25</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">RockDove Men&#x27;s Sherpa Lined Memory Foam Clog Slipper</h3>
+            <p class="best-for">Best for: the guy who wants easy slip-on slippers</p>
+            <p class="blurb">Open-back clog style, easy on and off. Felt upper with warm sherpa lining. Memory foam insole for cushioning.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B07VG887Z7?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop RockDove Men&#x27;s Sherpa Lined Memory Foam Clog Slipper on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>RockDove Men&#x27;s Sherpa Lined Memory Foam Clog Slipper</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="N193" data-tags="" id="N193">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/N193_carhartt-a18-watch-cap-beanie-500.webp"><img class="card-thumb" src="img/N193_carhartt-a18-watch-cap-beanie-500.jpg" alt="Carhartt Men&#x27;s Iconic A18 Watch Cap Beanie, gift idea (AI-generated illustration)" width="500" height="745" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">Under $25</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Carhartt Men&#x27;s Iconic A18 Watch Cap Beanie</h3>
+            <p class="best-for">Best for: the guy who wants a classic beanie</p>
+            <p class="blurb">Classic fold-up cuff beanie with the sewn-on Carhartt patch. Thick, stretchy acrylic rib knit that stays soft. One size fits most; adjustable cuff for warmth.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B07QNS3HZJ?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Carhartt Men&#x27;s Iconic A18 Watch Cap Beanie on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Carhartt Men&#x27;s Iconic A18 Watch Cap Beanie</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section tier" id="25-60" aria-labelledby="25-60-title">
+      <h2 id="25-60-title"><span aria-hidden="true">🎁</span> Gifts $25–60</h2>
+      <div class="grid">
+        <article class="card-tile" data-id="V05" data-tags="" id="V05">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V05_honnesserry-hat-scarf-gloves-set-500.webp"><img class="card-thumb sq" src="img/V05_honnesserry-hat-scarf-gloves-set-500.jpg" alt="Winter hat, scarf and gloves set (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Honnesserry Hat, Scarf and Gloves Set</h3>
+            <p class="best-for">Best for: the guy who is always cold</p>
+            <p class="blurb">A matching winter hat, scarf and gloves set, ready to give as one gift.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B08DRD25YY?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Honnesserry Hat, Scarf and Gloves Set on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Honnesserry Hat, Scarf and Gloves Set</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="V12" data-tags="" id="V12">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V12_ozero-leather-touchscreen-gloves-500.webp"><img class="card-thumb sq" src="img/V12_ozero-leather-touchscreen-gloves-500.jpg" alt="Leather touchscreen gloves (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">OZERO Leather Touchscreen Gloves</h3>
+            <p class="best-for">Best for: the guy who needs gloves that work with his phone</p>
+            <p class="blurb">Leather gloves with touchscreen-friendly fingertips, so he can use his phone without taking them off.</p>
+            <a class="gg-shop" href="https://www.amazon.ca/dp/B07JBY9G5M?tag=thatfootballg-ca-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop OZERO Leather Touchscreen Gloves on Amazon.ca (opens in a new tab)">Shop on Amazon.ca<span class="link-text" hidden>OZERO Leather Touchscreen Gloves</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="V13" data-tags="" id="V13">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V13_josh-allen-buffalo-bills-player-hype-t-shirt-black-500.webp"><img class="card-thumb sq" src="img/V13_josh-allen-buffalo-bills-player-hype-t-shirt-black-500.jpg" alt="Black Josh Allen Buffalo Bills player hype t-shirt" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer fanatics">Fanatics.ca</span></div>
+            <h3 class="prod-name">Josh Allen Buffalo Bills Player Hype T-Shirt, Black</h3>
+            <p class="best-for">Best for: the Buffalo Bills fan</p>
+            <p class="blurb">A black Josh Allen player hype tee in Buffalo Bills colours from Fanatics.ca. Check the size chart before you order.</p>
+            <a class="gg-shop" href="https://fanatics.93n6tx.net/c/7453047/3363646/9663?prodsku=203787445&amp;u=https%3A%2F%2Fwww.fanatics.ca%2Fen%2Fnfl%2Fbuffalo-bills%2Ft-shirts%2Fjosh-allen-buffalo-bills-player-hype-t-shirt-black%2Fo-1350%2Bt-36264656%2Bd-08880257%2Bf-356922425%2Bz-9-993514687&amp;intsrc=APIG_28213" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Josh Allen Buffalo Bills Player Hype T-Shirt, Black on Fanatics.ca (opens in a new tab)">Shop on Fanatics.ca<span class="link-text" hidden>Josh Allen Buffalo Bills Player Hype T-Shirt, Black</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="N66" data-tags="" id="N66">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/N66_nautica-voyage-eau-de-toilette-500.webp"><img class="card-thumb" src="img/N66_nautica-voyage-eau-de-toilette-500.jpg" alt="Nautica Voyage men&#x27;s eau de toilette bottle, fresh everyday cologne gift for him (AI-generated illustration)" width="500" height="745" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Nautica Voyage Eau de Toilette</h3>
+            <p class="best-for">Best for: the guy who wants a signature scent</p>
+            <p class="blurb">Nautica Voyage is a fresh, light everyday cologne that's been a best-seller for years, with over 140,000 reviews. It's an easy, affordable way to give him a signature scent that works for the office and weekends.</p>
+            <a class="gg-shop" href="https://www.amazon.ca/dp/B000P22TIY?tag=thatfootballg-ca-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Nautica Voyage Eau de Toilette on Amazon.ca (opens in a new tab)">Shop on Amazon.ca<span class="link-text" hidden>Nautica Voyage Eau de Toilette</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="N190" data-tags="" id="N190">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/N190_timex-easy-reader-38mm-watch-blue-dial-500.webp"><img class="card-thumb" src="img/N190_timex-easy-reader-38mm-watch-blue-dial-500.jpg" alt="Timex Men&#x27;s Easy Reader 38mm Watch (blue dial, black leather strap), gift idea (AI-generated illustration)" width="500" height="745" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Timex Men&#x27;s Easy Reader 38mm Watch (blue dial, black leather strap)</h3>
+            <p class="best-for">Best for: the guy who likes a classic dial</p>
+            <p class="blurb">Blue dial in a 38mm silver-tone case. Adjustable genuine leather strap. Brass case with mineral glass crystal.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B0977QVRJS?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Timex Men&#x27;s Easy Reader 38mm Watch (blue dial, black leather strap) on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Timex Men&#x27;s Easy Reader 38mm Watch (blue dial, black leather strap)</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="N199" data-tags="" id="N199">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/N199_tiege-hanley-essential-skin-care-set-500.webp"><img class="card-thumb" src="img/N199_tiege-hanley-essential-skin-care-set-500.jpg" alt="Tiege Hanley Essential Men&#x27;s Skin Care Set, 30-Day, 4 Piece, gift idea (AI-generated illustration)" width="500" height="745" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Tiege Hanley Essential Men&#x27;s Skin Care Set, 30-Day, 4 Piece</h3>
+            <p class="best-for">Best for: the guy starting a skincare routine</p>
+            <p class="blurb">Four-piece routine: wash, scrub, moisturizer and more. Hydrates, smooths and protects skin. 30-day supply makes a ready gift set.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B071NHHX8G?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Tiege Hanley Essential Men&#x27;s Skin Care Set, 30-Day, 4 Piece on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Tiege Hanley Essential Men&#x27;s Skin Care Set, 30-Day, 4 Piece</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section tier" id="60-100" aria-labelledby="60-100-title">
+      <h2 id="60-100-title"><span aria-hidden="true">❤️</span> Gifts $60–100</h2>
+      <div class="grid">
+        <article class="card-tile" data-id="V10" data-tags="" id="V10">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V10_versace-eros-eau-de-toilette-50ml-500.webp"><img class="card-thumb sq" src="img/V10_versace-eros-eau-de-toilette-50ml-500.jpg" alt="Bottle of Versace Eros eau de toilette (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$60–100</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Versace Eros Eau de Toilette, 50 ml</h3>
+            <p class="best-for">Best for: the guy who wears a date night scent</p>
+            <p class="blurb">Versace Eros eau de toilette in the 50 ml bottle. Fragrance is often non-returnable, so check the return policy first.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B00EXW6SJS?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Versace Eros Eau de Toilette, 50 ml on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Versace Eros Eau de Toilette, 50 ml</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section tier" id="splurge" aria-labelledby="splurge-title">
+      <h2 id="splurge-title"><span aria-hidden="true">✨</span> Splurge Gifts $100+</h2>
+      <div class="grid">
+        <article class="card-tile" data-id="V07" data-tags="" id="V07">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V07_sony-wh-1000xm4c-headphones-black-500.webp"><img class="card-thumb sq" src="img/V07_sony-wh-1000xm4c-headphones-black-500.jpg" alt="Black Sony over-ear headphones (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$100+</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Sony WH-1000XM4C Headphones, Black</h3>
+            <p class="best-for">Best for: the guy who lives in his headphones</p>
+            <p class="blurb">Sony&#x27;s wireless noise-cancelling headphones in black. Check the listing for the exact model and what&#x27;s in the box.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B0HFB8N519?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Sony WH-1000XM4C Headphones, Black on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Sony WH-1000XM4C Headphones, Black</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="V08" data-tags="" id="V08">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V08_ray-ban-meta-gen-3-wayfarer-smart-glasses-500.webp"><img class="card-thumb sq" src="img/V08_ray-ban-meta-gen-3-wayfarer-smart-glasses-500.jpg" alt="Matte black Ray-Ban Meta smart glasses (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$100+</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Ray-Ban Meta (Gen 3) Wayfarer Smart Glasses, Matte Black</h3>
+            <p class="best-for">Best for: the tech-loving guy</p>
+            <p class="blurb">These are smart glasses, not plain Wayfarers: a built-in camera and open-ear audio in a Wayfarer frame. Matte black with grey lenses, standard fit. Check the listing for features and sizing.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B0D8DJZZM8?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Ray-Ban Meta (Gen 3) Wayfarer Smart Glasses, Matte Black on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Ray-Ban Meta (Gen 3) Wayfarer Smart Glasses, Matte Black</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="V09" data-tags="" id="V09">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V09_casio-g-shock-ga-2100-500.webp"><img class="card-thumb sq" src="img/V09_casio-g-shock-ga-2100-500.jpg" alt="Casio G-Shock GA-2100 watch (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$100+</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Casio G-Shock GA-2100</h3>
+            <p class="best-for">Best for: the guy who wants a tough everyday watch</p>
+            <p class="blurb">The slim octagonal G-Shock GA-2100 with an analog-digital face. Check the seller and listing details before you buy.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B07WGJ1JNW?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Casio G-Shock GA-2100 on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Casio G-Shock GA-2100</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="A42" data-tags="" id="A42">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/A42_orient-bambino-500.webp"><img class="card-thumb" src="img/A42_orient-bambino-500.jpg" alt="Orient Bambino V4 Automatic (AI-generated illustration)" width="500" height="750" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$100+</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Orient Bambino V4 Automatic</h3>
+            <p class="best-for">Best for: his first real watch</p>
+            <p class="blurb">The Orient Bambino V4, a classic automatic dress watch with a grey sunburst dial, rose-gold accents and a tan suede strap. Watch fans love it as an affordable first mechanical watch.</p>
+            <a class="gg-shop" href="https://www.amazon.ca/dp/B01N5RFHLF?tag=thatfootballg-ca-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Orient Bambino V4 Automatic on Amazon.ca (opens in a new tab)">Shop on Amazon.ca<span class="link-text" hidden>Orient Bambino V4 Automatic</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section tier" id="date-night" aria-labelledby="date-night-title">
+      <h2 id="date-night-title"><span aria-hidden="true">🍷</span> Date Night Outfit Pieces</h2>
+      <div class="grid">
+        <article class="card-tile" data-id="V04" data-tags="" id="V04">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V04_icymay-quarter-zip-cable-knit-sweater-500.webp"><img class="card-thumb sq" src="img/V04_icymay-quarter-zip-cable-knit-sweater-500.jpg" alt="Quarter-zip cable knit sweater (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Icymay Quarter-Zip Cable Knit Sweater</h3>
+            <p class="best-for">Best for: the guy who needs a date night layer</p>
+            <p class="blurb">A cable knit quarter-zip that sits over a collared shirt for dinner. It has only a handful of reviews so far, so read the latest ones for fit.</p>
+            <a class="gg-shop" href="https://www.amazon.ca/dp/B0HMHR11BJ?tag=thatfootballg-ca-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Icymay Quarter-Zip Cable Knit Sweater on Amazon.ca (opens in a new tab)">Shop on Amazon.ca<span class="link-text" hidden>Icymay Quarter-Zip Cable Knit Sweater</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="V06" data-tags="" id="V06">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V06_urban-star-slim-stretch-jeans-500.webp"><img class="card-thumb sq" src="img/V06_urban-star-slim-stretch-jeans-500.jpg" alt="Slim stretch jeans (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Urban Star Slim Stretch Jeans</h3>
+            <p class="best-for">Best for: the guy who wants an easy date night base</p>
+            <p class="blurb">Slim-fit stretch jeans for dinner, drinks or a movie. Check the size chart and recent reviews for fit.</p>
+            <a class="gg-shop" href="https://www.amazon.ca/dp/B0GRDX915Y?tag=thatfootballg-ca-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Urban Star Slim Stretch Jeans on Amazon.ca (opens in a new tab)">Shop on Amazon.ca<span class="link-text" hidden>Urban Star Slim Stretch Jeans</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="V11" data-tags="" id="V11">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/V11_double-pump-big-and-tall-button-down-black-500.webp"><img class="card-thumb sq" src="img/V11_double-pump-big-and-tall-button-down-black-500.jpg" alt="Black button-down shirt (AI-generated illustration)" width="500" height="500" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$25–60</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Double Pump Big and Tall Button-Down Shirt, Black</h3>
+            <p class="best-for">Best for: the big and tall guy (XXL to 6XL)</p>
+            <p class="blurb">A black button-down made for big and tall sizes, XXL and up. Check the fabric and size chart on the listing.</p>
+            <a class="gg-shop" href="https://www.amazon.ca/dp/B0CCPBBBX4?tag=thatfootballg-ca-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Double Pump Big and Tall Button-Down Shirt, Black on Amazon.ca (opens in a new tab)">Shop on Amazon.ca<span class="link-text" hidden>Double Pump Big and Tall Button-Down Shirt, Black</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="N78" data-tags="" id="N78">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/N78_levi-s-trucker-jacket-500.webp"><img class="card-thumb" src="img/N78_levi-s-trucker-jacket-500.jpg" alt="Levi&#x27;s blue denim trucker jacket for men, classic layering piece gift idea (AI-generated illustration)" width="500" height="745" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$60–100</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Levi's Trucker Jacket</h3>
+            <p class="best-for">Best for: the layering guy</p>
+            <p class="blurb">The Levi's Trucker jacket, the original denim jacket in a stretch wash. It layers over a hoodie in fall and a tee in spring, and it's one of those pieces a guy keeps for a decade.</p>
+            <a class="gg-shop" href="https://www.amazon.ca/dp/B077TDS2G6?tag=thatfootballg-ca-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Levi&#x27;s Trucker Jacket on Amazon.ca (opens in a new tab)">Shop on Amazon.ca<span class="link-text" hidden>Levi's Trucker Jacket</span></a>
+          </div>
+        </article>
+        <article class="card-tile" data-id="A33" data-tags="" id="A33">
+          <div class="thumb-wrap">
+            <picture><source type="image/webp" srcset="img/A33_blundstone-chelsea-500.webp"><img class="card-thumb" src="img/A33_blundstone-chelsea-500.jpg" alt="Blundstone 1308 Dress Chelsea (AI-generated illustration)" width="500" height="750" loading="lazy" decoding="async"></picture>
+            <span class="tier-badge">$100+</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span class="retailer amazon">Amazon</span></div>
+            <h3 class="prod-name">Blundstone 1308 Dress Chelsea</h3>
+            <p class="best-for">Best for: the guy who wants one boot for everything</p>
+            <p class="blurb">The Blundstone 1308 dress Chelsea boot, rugged enough for snowy sidewalks and polished enough for date night. Famous for lasting years. A true investment gift.</p>
+            <a class="gg-shop" href="https://www.amazon.com/dp/B00BXLSJC6?tag=thatfootbal01-20" target="_blank" rel="sponsored nofollow noopener" aria-label="Shop Blundstone 1308 Dress Chelsea on Amazon.com (opens in a new tab)">Shop on Amazon.com<span class="link-text" hidden>Blundstone 1308 Dress Chelsea</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="section guide" id="how-we-picked" aria-labelledby="how-we-picked-title">
+      <h2 id="how-we-picked-title">How we picked</h2>
+      <p>We're a men's style and football fan account, not a lab, so we did not wear-test every item. We picked gifts a guy will actually wear or use, from brands and products with solid buyer reviews, and flagged the few with few reviews or fit quirks. Product photos are mostly AI-generated illustrations, so check the retailer listing for real photos. We show price ranges rather than exact prices because they change often.</p>
+    </section>
+    <section class="section guide" id="more-gift-ideas" aria-labelledby="more-gift-ideas-title">
+      <h2 id="more-gift-ideas-title">More gift ideas</h2>
+      <ul class="more-ideas">
+        <li><a href="../outfits/date-night/">Date night outfits for men</a></li>
+        <li><a href="../gift-guide/">Christmas gifts for men 2026</a></li>
+      </ul>
+    </section>
+    <section class="section guide" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">FAQ</h2>
+      <div class="faq-item">
+        <h3>What&#x27;s a good Valentine&#x27;s Day gift for a man?</h3>
+        <p>Something he will use or wear: a watch, a scent, a cozy layer, headphones, or a set of scratch-off date cards if he would rather have a night out than a thing.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What are good Valentine&#x27;s Day gifts for men under $25?</h3>
+        <p>Our Under $25 section has scratch-off date cards, a solid cologne set, a leather bracelet, a leather bifold wallet, a Carhartt beanie and sherpa-lined slippers.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What should he wear on a Valentine&#x27;s Day date?</h3>
+        <p>Check the Date Night Outfit Pieces section: a cable knit quarter-zip, slim stretch jeans, a button-down (including big and tall sizes) and a Levi&#x27;s trucker jacket or Blundstone Chelsea boots to finish it.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do these gifts ship to Canada?</h3>
+        <p>Most do. Links go to Amazon.ca or Amazon.com, and one to Fanatics.ca. Amazon.ca and Fanatics.ca show Canadian dollars; Amazon.com shows US dollars and tells you whether it ships to your address. Check delivery dates well before February 14.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Why are some product photos illustrations?</h3>
+        <p>Most Amazon product images on this page are AI-generated illustrations of the product. Always check the retailer listing for the real photos before you buy. The Fanatics tee uses the real product photo.</p>
+      </div>
+    </section>
+    <p class="disclosure">As an Amazon Associate and Fanatics affiliate, I earn from qualifying purchases. Prices and availability may change. Some product images are AI-generated illustrations.</p>
+  </main>
+  <footer>
+    <div class="fine-print">
+      As an Amazon Associate and Fanatics affiliate, ThatFootball12 earns from qualifying purchases made through links on this site. Prices and availability may have changed since this was published; check the retailer page for current details.
+    </div>
+  </footer>
+</div>
+<script>
+(function () {
+  // #gameday / #office / #old-money / #homebody load with that filter applied (Pinterest
+  // pins link to them); #under-25 etc. are plain section anchors.
+  // The search box ANDs with the chip. Its text stays in memory only: it is
+  // never written to the URL or passed to gtag, so it can't reach analytics.
+  var FILTERS = {};
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var sections = document.querySelectorAll('section.tier');
+  var nav = document.querySelector('.catnav');
+  var input = document.getElementById('gg-q');
+  var clearBtn = document.querySelector('.gg-clear');
+  var countEl = document.querySelector('.gg-count');
+  var noneEl = document.querySelector('.gg-none');
+  var current = '', query = '', timer = null;
+
+  function norm(t) {
+    t = String(t || '');
+    if (t.normalize) t = t.normalize('NFD').replace(/[̀-ͯ]/g, '');
+    return t.toLowerCase().replace(/[‘’ʼ]/g, "'").replace(/\s+/g, ' ').trim();
+  }
+
+  var cards = document.querySelectorAll('section.tier .card-tile');
+  var hay = [];
+  for (var h = 0; h < cards.length; h++) {
+    var parts = cards[h].querySelectorAll('.prod-name, .best-for, .blurb');
+    var text = '';
+    for (var p = 0; p < parts.length; p++) text += ' ' + parts[p].textContent;
+    hay.push(norm(text));
+  }
+
+  function chipLabel(f) {
+    for (var i = 0; i < chips.length; i++) {
+      if (chips[i].getAttribute('data-filter') === f) return chips[i].textContent.trim();
+    }
+    return '';
+  }
+
+  function render() {
+    var f = current, words = query ? query.split(' ') : [];
+    for (var i = 0; i < chips.length; i++) {
+      var on = chips[i].getAttribute('data-filter') === f;
+      chips[i].classList.toggle('active', on);
+      if (on) chips[i].setAttribute('aria-current', 'true'); else chips[i].removeAttribute('aria-current');
+    }
+    var inChip = 0, shown = 0, k = 0;
+    for (var s = 0; s < sections.length; s++) {
+      var list = sections[s].querySelectorAll('.card-tile'), inSection = 0;
+      for (var c = 0; c < list.length; c++, k++) {
+        var tags = (list[c].getAttribute('data-tags') || '').split(' ');
+        var show = !f || tags.indexOf(f) !== -1;
+        if (show) inChip++;
+        for (var w = 0; show && w < words.length; w++) {
+          if (hay[k].indexOf(words[w]) === -1) show = false;
+        }
+        list[c].hidden = !show;
+        if (show) inSection++;
+      }
+      sections[s].hidden = inSection === 0;
+      var jump = nav.querySelector('.jump[href="#' + sections[s].id + '"]');
+      if (jump) jump.hidden = inSection === 0;
+      shown += inSection;
+    }
+    var label = f ? chipLabel(f) + ' gifts' : 'gifts';
+    var count = (f || query) ? shown + ' of ' + inChip + ' ' + label : cards.length + ' gifts';
+    if (countEl.textContent !== count) countEl.textContent = count;
+    noneEl.hidden = shown > 0;
+    if (!shown) {
+      noneEl.textContent = query
+        ? 'No ' + (f ? chipLabel(f) + ' ' : '') + 'gifts match “' + input.value.trim() + '”. Try another word or clear the search.'
+        : 'No gifts here yet.';
+    }
+    clearBtn.hidden = !input.value;
+    fades();
+  }
+
+  function fades() {
+    var rows = nav.querySelectorAll('.chip-row');
+    for (var r = 0; r < rows.length; r++) {
+      var row = rows[r];
+      row.classList.toggle('fade-right', row.scrollWidth - row.clientWidth - row.scrollLeft > 1);
+    }
+  }
+  var chipRows = nav.querySelectorAll('.chip-row');
+  for (var cr = 0; cr < chipRows.length; cr++) {
+    chipRows[cr].addEventListener('scroll', fades, { passive: true });
+  }
+
+  function apply(f) {
+    current = f;
+    render();
+  }
+
+  function setQuery(now) {
+    clearTimeout(timer);
+    var run = function () { query = norm(input.value.slice(0, 60)); render(); };
+    if (now) run(); else timer = setTimeout(run, 150);
+  }
+
+  input.value = '';  // memory only: never restore a term from a previous visit
+  input.addEventListener('input', function () { setQuery(false); });
+  input.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && input.value) { input.value = ''; setQuery(true); }
+    else if (e.key === 'Enter') { setQuery(true); input.blur(); }
+  });
+  clearBtn.addEventListener('click', function () {
+    input.value = '';
+    setQuery(true);
+    input.focus();
+  });
+
+  function fromHash() {
+    var h;
+    try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { return null; }
+    return FILTERS[h] ? h : null;
+  }
+
+  for (var i = 0; i < chips.length; i++) {
+    chips[i].addEventListener('click', function (e) {
+      e.preventDefault();
+      var f = this.getAttribute('data-filter');
+      history.replaceState(null, '', f ? '#' + f : location.pathname + location.search);
+      apply(f);
+    });
+  }
+  window.addEventListener('hashchange', function () {
+    var f = fromHash();
+    if (f !== null) apply(f);
+  });
+
+  function measure() {
+    document.documentElement.style.setProperty('--bar', nav.offsetHeight + 'px');
+  }
+  window.addEventListener('resize', measure);
+  window.addEventListener('resize', fades);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fades);
+  measure();
+
+  apply(fromHash() || '');
+})();
+</script>
+<!-- site-footer:start -->
+<div class="tf12-foot">
+  <p class="tf12-foot-links"><a href="../gift-guide/">Holiday Gift Guide</a> · <a href="../work-with-me/" data-work-location="footer">Work with me</a> · <a href="../privacy/">Privacy</a> · <button type="button" data-tf12-consent-open>Cookie settings</button></p>
+</div>
+<!-- site-footer:end -->
+</body>
+</html>

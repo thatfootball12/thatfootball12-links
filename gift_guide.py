@@ -39,16 +39,27 @@ import re
 REPO = os.path.dirname(os.path.abspath(__file__))
 PAGE = "gift-guide/index.html"
 PIN_DIR = "holiday-2026/pins"
+# The Valentine's Day guide (valentines-guide/index.html) works the same way:
+# its listings carry detail_page_url "valentines-guide/index.html" and name
+# their pin with "valentine_pin" (valentines-2027/pins/<pin>_val.jpg, made by
+# make_valentine_pin.py). Campaign valentines-2027 sits in generator.json
+# "unthemed" and the ids in categories.json "hidden", like holiday-2026.
+VALENTINE_PAGE = "valentines-guide/index.html"
+VALENTINE_PIN_DIR = "valentines-2027/pins"
+PAGES = (PAGE, VALENTINE_PAGE)
 
 
 def listing_only(p):
-    return p.get("detail_page_url") == PAGE
+    return p.get("detail_page_url") in PAGES
 
 
 def pin_image(p):
     """Repo-relative path of the record's holiday pin image, or None:
     <pin>_gift.jpg (make_gift_pin.py) when it exists, else
     <pin>_holiday.png (the older hand-made pins)."""
+    vpin = p.get("valentine_pin")
+    if vpin:
+        return f"{VALENTINE_PIN_DIR}/{vpin}_val.jpg"
     pin = p.get("holiday_pin")
     if not pin:
         return None
@@ -58,9 +69,9 @@ def pin_image(p):
     return f"{PIN_DIR}/{pin}_holiday.png"
 
 
-def page_links():
-    """Every gift guide tile's shop link."""
-    path = os.path.join(REPO, PAGE.replace("/", os.sep))
+def page_links(page=PAGE):
+    """Every tile's shop link on a guide page (the gift guide by default)."""
+    path = os.path.join(REPO, page.replace("/", os.sep))
     if not os.path.isfile(path):
         return set()
     with open(path, encoding="utf-8") as f:
@@ -123,14 +134,14 @@ def audit(products):
     guide, a listing that shows on products/ or has a price, an Amazon
     listing whose asin isn't in its link, an Awin listing with no
     merchant, or a named pin image that's missing (on any record)."""
-    links = page_links()
+    links = {pg: page_links(pg) for pg in PAGES}
     hidden = hidden_ids()
     out = []
     for p in products:
         if listing_only(p):
             url = p.get("outbound_url") or ""
-            if url not in links:
-                out.append(f"{p['id']}: its link is no longer on {PAGE}")
+            if url not in links[p["detail_page_url"]]:
+                out.append(f"{p['id']}: its link is no longer on {p['detail_page_url']}")
             if p["id"] not in hidden:
                 out.append(f"{p['id']}: gift guide listing not in categories.json hidden")
             if p.get("price") is not None:
