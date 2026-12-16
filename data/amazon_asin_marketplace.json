@@ -65,6 +65,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B00EXW6SJS": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
  "B00GAO8S68": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -377,6 +383,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B07JBY9G5M": {
+  "marketplace": "ca",
+  "note": "not on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
  "B07K6WDR2Z": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -509,6 +521,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B07WGJ1JNW": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
  "B07WJ3FPBP": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -593,6 +611,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B08DRD25YY": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
  "B08F3GH9LB": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -664,6 +688,12 @@
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B08YWP5QRF": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
  },
  "B08ZNZ9NFT": {
   "marketplace": "com",
@@ -971,6 +1001,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0CCPBBBX4": {
+  "marketplace": "ca",
+  "note": "not on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
  "B0CDGTXW6Y": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -1120,6 +1156,12 @@
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B0D8DJZZM8": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
  },
  "B0D9VVTHYS": {
   "marketplace": "ca",
@@ -1283,6 +1325,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0FCFHCJ3L": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
  "B0FCY6MHPD": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -1403,6 +1451,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0GRDX915Y": {
+  "marketplace": "ca",
+  "note": "not on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
  "B0GRTX78X6": {
   "marketplace": "com",
   "note": "on amazon.com",
@@ -1439,6 +1493,12 @@
   "checked": "2026-12-01",
   "source": "existing link"
  },
+ "B0HFB8N519": {
+  "marketplace": "com",
+  "note": "on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
  "B0HFSJ1JVD": {
   "marketplace": "com",
   "note": "already linked on amazon.com",
@@ -1462,5 +1522,17 @@
   "note": "already linked on amazon.com",
   "checked": "2026-12-01",
   "source": "existing link"
+ },
+ "B0HMHR11BJ": {
+  "marketplace": "ca",
+  "note": "not on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
+ },
+ "B0HQZSHQD4": {
+  "marketplace": "ca",
+  "note": "not on amazon.com",
+  "checked": "2026-12-16",
+  "source": "manual check on amazon.com"
  }
 }
