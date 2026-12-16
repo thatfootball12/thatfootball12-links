@@ -59,6 +59,12 @@ PINS = {
     "V04": ("Date Night Layer", "Quarter-Zip Cable Knit Sweater"),
     "V05": ("The Cold-Weather Set", "Hat, Scarf and Gloves Set"),
     "V06": ("Dark Wash, Easy Fit", "Urban Star Slim Stretch Jeans"),
+    "V07": ("Tune Out, Tune In", "Sony WH-1000XM4C Headphones"),
+    "V08": ("A Tech Gift He'll Wear", "Ray-Ban Meta Smart Glasses"),
+    "V09": ("Tough Enough for Him", "Casio G-Shock GA-2100"),
+    "V10": ("A Scent Worth Splurging On", "Versace Eros Eau de Toilette"),
+    "V11": ("Date Night Button-Down", "Black Button-Down Shirt"),  # under review: big & tall sizes only
+    "V12": ("Gloves He'll Keep", "OZERO Leather Touchscreen Gloves"),
 }
 
 
