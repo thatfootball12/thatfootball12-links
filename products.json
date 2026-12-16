@@ -33345,8 +33345,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/3kgzKk",
-    "image": null,
-    "image_pending": true,
+    "image": "outfits/gameday/gameday-dec-14-19/jersey/jersey.jpg",
+    "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-dec-14-19/jersey/index.html",
     "campaign": "gameday-dec-14-19",
     "theme": "gameday",
@@ -33356,6 +33356,8 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
+    "thumbnail": "outfits/gameday/gameday-dec-14-19/jersey/jersey-424.jpg",
+    "thumbnail_webp": "outfits/gameday/gameday-dec-14-19/jersey/jersey-424.webp",
     "ai_image": false
   },
   {
@@ -33468,8 +33470,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/gRY5N0",
-    "image": null,
-    "image_pending": true,
+    "image": "outfits/gameday/gameday-dec-14-20/jersey/jersey.jpg",
+    "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-dec-14-20/jersey/index.html",
     "campaign": "gameday-dec-14-20",
     "theme": "gameday",
@@ -33479,6 +33481,8 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
+    "thumbnail": "outfits/gameday/gameday-dec-14-20/jersey/jersey-424.jpg",
+    "thumbnail_webp": "outfits/gameday/gameday-dec-14-20/jersey/jersey-424.webp",
     "ai_image": false
   },
   {
@@ -33590,8 +33594,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/6kmzq3",
-    "image": null,
-    "image_pending": true,
+    "image": "outfits/gameday/gameday-dec-14-21/jersey/jersey.jpg",
+    "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-dec-14-21/jersey/index.html",
     "campaign": "gameday-dec-14-21",
     "theme": "gameday",
@@ -33601,6 +33605,8 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
+    "thumbnail": "outfits/gameday/gameday-dec-14-21/jersey/jersey-424.jpg",
+    "thumbnail_webp": "outfits/gameday/gameday-dec-14-21/jersey/jersey-424.webp",
     "ai_image": false
   },
   {
@@ -33739,8 +33745,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/OY7EyW",
-    "image": null,
-    "image_pending": true,
+    "image": "outfits/gameday/gameday-dec-14-22/jersey/jersey.jpg",
+    "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-dec-14-22/jersey/index.html",
     "campaign": "gameday-dec-14-22",
     "theme": "gameday",
@@ -33750,6 +33756,8 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
+    "thumbnail": "outfits/gameday/gameday-dec-14-22/jersey/jersey-424.jpg",
+    "thumbnail_webp": "outfits/gameday/gameday-dec-14-22/jersey/jersey-424.webp",
     "ai_image": false
   },
   {
@@ -33836,8 +33844,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/4aXMgn",
-    "image": null,
-    "image_pending": true,
+    "image": "outfits/gameday/gameday-dec-14-23/jersey/jersey.jpg",
+    "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-dec-14-23/jersey/index.html",
     "campaign": "gameday-dec-14-23",
     "theme": "gameday",
@@ -33847,6 +33855,8 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
+    "thumbnail": "outfits/gameday/gameday-dec-14-23/jersey/jersey-424.jpg",
+    "thumbnail_webp": "outfits/gameday/gameday-dec-14-23/jersey/jersey-424.webp",
     "ai_image": false
   },
   {
@@ -33936,8 +33946,8 @@
     "currency_source": "manual",
     "retailer": "Fanatics",
     "outbound_url": "https://fanatics.93n6tx.net/yZYo1v",
-    "image": null,
-    "image_pending": true,
+    "image": "outfits/gameday/gameday-dec-14-24/jersey/jersey.jpg",
+    "image_pending": false,
     "detail_page_url": "outfits/gameday/gameday-dec-14-24/jersey/index.html",
     "campaign": "gameday-dec-14-24",
     "theme": "gameday",
@@ -33947,6 +33957,8 @@
     "discount_percent": null,
     "week": "dec-14",
     "inflated_original": false,
+    "thumbnail": "outfits/gameday/gameday-dec-14-24/jersey/jersey-424.jpg",
+    "thumbnail_webp": "outfits/gameday/gameday-dec-14-24/jersey/jersey-424.webp",
     "ai_image": false
   },
   {
