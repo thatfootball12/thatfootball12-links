@@ -1,0 +1,59 @@
+{
+ "batch": "dec-14c",
+ "week_start": "2026-12-14",
+ "hashtags_first": true,
+ "note": "Dec 14 batch C: 3 outfit pins (formal-dec-14-3, formal-dec-14-4, casual-dec-14-4) built from existing products. All outfit pins use AI images.",
+ "pins": [
+  {
+   "type": "outfit",
+   "id": "formal/formal-dec-14-3",
+   "title": "The Christmas Party Fit With Actual Presence 🎄",
+   "description": "A velvet blazer over a ribbed turtleneck with black pleated trousers and suede Chelsea boots. Dressed up enough for the office party, easy enough to wear all night. Holiday party outfit men are everywhere this week.",
+   "hashtags": [
+    "#ChristmasPartyOutfitMen",
+    "#HolidayPartyOutfit",
+    "#DapperMensOutfits",
+    "#OutfitIdeasMen"
+   ],
+   "alt_text": "Man in a velvet blazer, turtleneck and Chelsea boots at a Christmas party",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "Holiday Party Style",
+   "section_locked": true,
+   "publish": "2026-12-18T19:00"
+  },
+  {
+   "type": "outfit",
+   "id": "casual/casual-dec-14-4",
+   "title": "Red Plaid Done Right This Winter 🔥",
+   "description": "A red plaid flannel under a grey wool-blend jacket with loose jeans, Chelsea boots and a black beanie. Winter weekend layers for Canadian cold that look chosen, not thrown on. Flannel season hasn't peaked yet.",
+   "hashtags": [
+    "#FlannelShirtOutfitsMen",
+    "#WinterOutfitsMen",
+    "#ColdWeatherOutfit",
+    "#OutfitIdeasMen"
+   ],
+   "alt_text": "Man in a red plaid flannel under a grey jacket with jeans, boots and a beanie",
+   "board": "Fall Casual Outfits for Men",
+   "section": "Splurge Worthy ($50+)",
+   "section_locked": true,
+   "publish": "2026-12-19T11:00"
+  },
+  {
+   "type": "outfit",
+   "id": "formal/formal-dec-14-4",
+   "title": "Christmas at the In-Laws, Handled 🕯️",
+   "description": "A shawl-collar cardigan over a crisp dress shirt, with a merino scarf and dark brown Chelsea boots. Looks put together for family dinner and is still comfortable after the second helping. Works with trousers you already own.",
+   "hashtags": [
+    "#ChristmasOutfitMen",
+    "#HolidayPartyOutfit",
+    "#MensChristmasPartyOutfit",
+    "#OutfitIdeasMen"
+   ],
+   "alt_text": "Man in a cable cardigan, dress shirt and scarf at a holiday dinner table",
+   "board": "Life Events & Special Occasions Outfits for Men",
+   "section": "Christmas & Family Gatherings",
+   "section_locked": true,
+   "publish": "2026-12-20T17:00"
+  }
+ ]
+}
