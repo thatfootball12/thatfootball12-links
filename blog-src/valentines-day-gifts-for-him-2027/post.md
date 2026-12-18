@@ -16,8 +16,6 @@ related:
 
 *Updated December 2026. Hero image created with AI.*
 
-Valentine's Day is February 14, which means every guy is about to get a gift he didn't ask for or, worse, nothing at all. Skip both. These Valentine's Day gifts for him are sorted by budget, so you can jump to your number and be done before the second intermission.
-
 As we come closer to the holiday season, it won't be long before Valentine's Day is upon us. Whether you want to get ahead or need some ideas to save toward, here are some excellent Valentine's Day gifts for him, picks he'll love almost as much as he loves you.
 
 This is the short list: ten gifts sorted by budget, plus five date night outfit pieces. Want more picks? See the [full Valentine's gift guide](/valentines-guide/). [Follow the Valentine's Gifts for Him 2027 board on Pinterest](https://pin.it/5mlQMuJoc). The outfit pieces at the end are the same ones we route to the Date Night Outfit Pieces section of our Valentine's Gifts for Him 2027 board on Pinterest.
