@@ -18,16 +18,16 @@ related:
 
 Valentine's Day is February 14, which means every guy is about to get a gift he didn't ask for or, worse, nothing at all. Skip both. These Valentine's Day gifts for him are sorted by budget, so you can jump to your number and be done before the second intermission.
 
-JESSE LINE: add your own opening line here (personal, short, fan-authentic).
+As we come closer to the holiday season, it won't be long before Valentine's Day is upon us. Whether you want to get ahead or need some ideas to save toward, here are some excellent Valentine's Day gifts for him, picks he'll love almost as much as he loves you.
 
 The picks below come from our [Valentine's gift guide](/valentines-guide/), and the date night outfit pieces at the end are the same ones we route to the Date Night Outfit Pieces section of our Valentine's Gifts for Him 2027 board on Pinterest. Want more ideas? Browse the full [Christmas gift guide](/gift-guide/) too.
 
 **At a glance:**
 
-- Under $25: solid cologne set, RFID wallet, sherpa slippers, Carhartt beanie
-- $25–$60: Nautica Voyage, Timex Easy Reader, Tiege Hanley skin care set
-- $60–$100: Versace Eros
-- Splurge $100+: Orient Bambino, Casio G-Shock, Ray-Ban Meta glasses
+- Under $25: solid cologne set, RFID wallet, sherpa slippers, valet tray, hand warmers
+- $25–$60: Carhartt beanie, Nautica Voyage, Timex Easy Reader, Tiege Hanley skin care set, Philips OneBlade, Tommy Hilfiger scarf, Kiehl's Body Fuel
+- $60–$100: Versace Eros, Fossil wallet, engraved tungsten ring, Hickey Freeman cashmere scarf
+- Splurge $100+: Orient Bambino, Casio G-Shock, Ray-Ban Meta glasses, Miabella Cuban chain, Aran Crafts half-zip
 - Date night outfit pieces: jeans, sweater, button-down, trucker jacket, Chelsea boots
 
 ## Under $25
@@ -58,13 +58,21 @@ Open-back clog slippers with a felt upper, warm sherpa lining and a memory foam 
 
 [Shop on Amazon.com](https://www.amazon.com/dp/B07VG887Z7?tag=thatfootbal01-20)
 
-### Carhartt Men's Iconic A18 Watch Cap Beanie
+### Vixdonos Leather Valet / Key Tray
 
-![Carhartt A18 watch cap beanie with the sewn-on patch, a Valentine's Day gift for him](beanie.jpg "Image created with AI.") {small}
+![Black leather valet tray for keys, wallet and watch, a Valentine's Day gift for him](valet-tray.jpg "Image created with AI.") {small}
 
-A classic fold-up cuff beanie in a thick, stretchy rib knit with the sewn-on Carhartt patch. One size fits most, and the cuff adjusts for warmth, so no sizing guesswork. **Best for:** the guy who wants a classic beanie.
+A leather valet tray for keys, wallet, watch and change, so everything lands in one place at the end of the day. A small, grown-up gift that makes a dresser or desk look more put-together. **Best for:** the office guy.
 
-[Shop on Amazon.com](https://www.amazon.com/dp/B07QNS3HZJ?tag=thatfootbal01-20)
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B07TBG17BW?tag=thatfootballg-ca-20)
+
+### ropelux Rechargeable Hand Warmers (2-pack, 6400mAh)
+
+![Two rechargeable hand warmers, a Valentine's Day gift for him](hand-warmers.jpg "Image created with AI.") {small}
+
+Two rechargeable hand warmers with big 6400mAh batteries. Toss them in his pockets for cold games, walks and commutes. **Best for:** the cold-hands guy.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B0FSKK9G5F?tag=thatfootballg-ca-20)
 
 ## $25–$60
 
@@ -94,6 +102,38 @@ A four-piece routine with a wash, scrub, moisturizer and more, in a 30-day suppl
 
 [Shop on Amazon.com](https://www.amazon.com/dp/B071NHHX8G?tag=thatfootbal01-20)
 
+### Carhartt Men's Iconic A18 Watch Cap Beanie
+
+![Carhartt A18 watch cap beanie with the sewn-on patch, a Valentine's Day gift for him](beanie.jpg "Image created with AI.") {small}
+
+A classic fold-up cuff beanie in a thick, stretchy rib knit with the sewn-on Carhartt patch. One size fits most, and the cuff adjusts for warmth, so no sizing guesswork. **Best for:** the guy who wants a classic beanie.
+
+[Shop on Amazon.com](https://www.amazon.com/dp/B07QNS3HZJ?tag=thatfootbal01-20)
+
+### Philips OneBlade 360 Face & Body
+
+![Philips OneBlade 360 trimmer and shaver, a grooming gift for him](oneblade.jpg "Image created with AI.") {small}
+
+The OneBlade 360 trims, edges and shaves on face and body with one tool. It's fast and easy, which is why it's a go-to for guys who keep a short beard or stubble. **Best for:** the low-effort groomer.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B0DQYMK71L?tag=thatfootballg-ca-20)
+
+### Tommy Hilfiger Vertical Global Stripe Scarf
+
+![Red striped Tommy Hilfiger scarf, a Valentine's Day gift for him](tommy-scarf.jpg "Image created with AI.") {small}
+
+The Global Stripe scarf in Primary Red Multi adds a hit of red to a plain winter coat, and it's an easy gift when you don't know his size. **Best for:** the guy with a plain black coat.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B0C9N27TPL?tag=thatfootballg-ca-20)
+
+### Kiehl's Body Fuel All-in-One
+
+![Kiehl's Body Fuel all-in-one wash, a Valentine's Day gift for him](kiehls.jpg "Image created with AI.") {small}
+
+An all-in-one wash for hair and body. One bottle, no routine needed. **Best for:** the guy with no skincare routine.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B00VWK6YBQ?tag=thatfootballg-ca-20)
+
 ## $60–$100
 
 JESSE LINE: add your own line about the mid-range gift here.
@@ -106,17 +146,41 @@ The 50 ml bottle of Versace Eros, a date night scent that feels like a step up f
 
 [Shop on Amazon.com](https://www.amazon.com/dp/B00EXW6SJS?tag=thatfootbal01-20)
 
+### Fossil Derrick RFID Leather Bifold
+
+![Fossil Derrick leather bifold wallet in vintage brown, a Valentine's Day gift for him](fossil-wallet.jpg "Image created with AI.") {small}
+
+The Fossil Derrick leather bifold with RFID protection, in vintage brown. Slim, classic and rated by thousands of buyers. **Best for:** any guy.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B00XOXFOWO?tag=thatfootballg-ca-20)
+
+### Engraved Tungsten Ring
+
+![Tungsten carbide ring with gold-tone and silver edges, a sentimental Valentine's Day gift](tungsten-ring.jpg "Image created with AI.") {small}
+
+A tungsten carbide ring with gold-tone and silver edges that can be engraved with a name or date. Tungsten is highly scratch-resistant. Engraved items take longer to arrive, so order early. **Best for:** a sentimental gift.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B07R54NKNQ?tag=thatfootballg-ca-20)
+
+### Hickey Freeman Cashmere Scarf
+
+![Black Hickey Freeman cashmere scarf, a Valentine's Day gift for him](cashmere-scarf.jpg "Image created with AI.") {small}
+
+A Hickey Freeman scarf in 100% Italian cashmere, ultra-soft and timeless in black. A small gift that feels genuinely luxurious. **Best for:** the guy who has everything.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B0758KFFPM?tag=thatfootballg-ca-20)
+
 ## Splurge $100+
 
 For the year you want to win Valentine's Day outright. Check each listing's current price first, since these move around.
 
 ### Orient Bambino V4 Automatic
 
-![Orient Bambino V4 automatic dress watch with a grey sunburst dial and tan suede strap](bambino.jpg "Image created with AI.") {small}
-
 A classic automatic dress watch with a grey sunburst dial, rose-gold accents and a tan suede strap. Watch fans love it as an affordable first mechanical watch. **Best for:** his first real watch.
 
-[Shop on Amazon.ca](https://www.amazon.ca/dp/B01N5RFHLF?tag=thatfootballg-ca-20)
+{{product gift-guides/holiday-2026/orient-bambino-v4-automatic}}
+
+Image created with AI.
 
 ### Casio G-Shock GA-2100
 
@@ -133,6 +197,22 @@ The slim, octagonal G-Shock with an analog-digital face, built for a guy who is 
 These are smart glasses, not plain Wayfarers: a built-in camera and open-ear audio in a Wayfarer frame. Check the listing for features and sizing. **Best for:** the tech-loving guy.
 
 [Shop on Amazon.com](https://www.amazon.com/dp/B0D8DJZZM8?tag=thatfootbal01-20)
+
+### Miabella Sterling Silver Cuban Chain
+
+![Sterling silver Cuban link chain, a Valentine's Day gift for him](cuban-chain.jpg "Image created with AI.") {small}
+
+A Miabella 7mm Cuban link chain in Italian-made 925 sterling silver, the step up from steel. A gift that lasts. **Best for:** the jewellery guy.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B07RMZC5JX?tag=thatfootballg-ca-20)
+
+### Aran Crafts Cable Knit Half-Zip
+
+![Cable knit half-zip sweater with a Celtic knot band, a Valentine's Day gift for him](half-zip.jpg "Image created with AI.") {small}
+
+A cable-knit half-zip with a Celtic knot band, rich in texture and heritage. It's the splurge sweater on our list. **Best for:** the sweater guy.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B07DWB6X8H?tag=thatfootballg-ca-20)
 
 ## Date Night Outfit Pieces
 
@@ -166,19 +246,19 @@ A black button-down made for big and tall sizes, XXL and up. Check the fabric an
 
 ### Levi's Trucker Jacket
 
-![Levi's Trucker denim jacket in a stretch wash, a date night outfit piece for men](trucker.jpg "Image created with AI.") {small}
-
 The original denim jacket in a stretch wash. It layers over a hoodie in fall and a tee in spring, and it's the kind of piece a guy keeps for a decade. **Best for:** the layering guy.
 
-[Shop on Amazon.ca](https://www.amazon.ca/dp/B077TDS2G6?tag=thatfootballg-ca-20)
+{{product gift-guides/holiday-2026/levi-s-trucker-jacket}}
+
+Image created with AI.
 
 ### Blundstone 1308 Dress Chelsea
 
-![Blundstone 1308 dress Chelsea boots in brown leather, a date night outfit piece for men](chelsea.jpg "Image created with AI.") {small}
-
 A dress Chelsea boot rugged enough for snowy sidewalks and polished enough for date night, and famous for lasting years. It's an investment gift. **Best for:** the guy who wants one boot for everything.
 
-[Shop on Amazon.com](https://www.amazon.com/dp/B00BXLSJC6?tag=thatfootbal01-20)
+{{product gift-guides/holiday-2026/blundstone-1308-dress-chelsea}}
+
+Image created with AI.
 
 ## Order early
 
@@ -192,7 +272,7 @@ As an Amazon Associate and SHEIN affiliate, ThatFootball12 earns from qualifying
 
 ### What are good Valentine's Day gifts for him?
 
-Pick by budget. Under $25, a solid cologne set, an RFID wallet, slippers or a Carhartt beanie. In the middle, Nautica Voyage cologne, a Timex watch or a Tiege Hanley skin care set. For a splurge, an Orient Bambino or a G-Shock.
+Pick by budget. Under $25, a solid cologne set, an RFID wallet, slippers or a valet tray. In the middle, a Carhartt beanie, Nautica Voyage cologne, a Timex watch or a Tiege Hanley skin care set. For a splurge, an Orient Bambino or a G-Shock.
 
 ### What should a guy wear on Valentine's Day?
 
@@ -200,7 +280,7 @@ Dark slim jeans, a knit or quarter-zip over a collared shirt, a trucker jacket a
 
 ### What is a good Valentine's gift for a boyfriend or husband under $25?
 
-A solid cologne set, an RFID leather wallet, sherpa-lined slippers or a Carhartt beanie. All four are practical, and none of them needs a size.
+A solid cologne set, an RFID leather wallet, sherpa-lined slippers, a leather valet tray or rechargeable hand warmers. All five are practical, and none of them needs a size.
 
 ### When should I order Valentine's Day gifts?
 
