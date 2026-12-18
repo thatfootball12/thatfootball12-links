@@ -24,10 +24,10 @@ The picks below come from our [Valentine's gift guide](/valentines-guide/), and 
 
 **At a glance:**
 
-- Under $25: solid cologne set, RFID wallet, sherpa slippers, valet tray, hand warmers
-- $25–$60: Carhartt beanie, Nautica Voyage, Timex Easy Reader, Tiege Hanley skin care set, Philips OneBlade, Tommy Hilfiger scarf, Kiehl's Body Fuel
-- $60–$100: Versace Eros, Fossil wallet, engraved tungsten ring, Hickey Freeman cashmere scarf
-- Splurge $100+: Orient Bambino, Casio G-Shock, Ray-Ban Meta glasses, Miabella Cuban chain, Aran Crafts half-zip
+- Under $25: solid cologne set, RFID wallet, sherpa slippers, valet tray, hand warmers, Nautica Voyage
+- $25–$60: Carhartt beanie, Timex Easy Reader, Tiege Hanley skin care set, Philips OneBlade, Tommy Hilfiger scarf, Kiehl's Body Fuel, OZERO touchscreen gloves
+- $60–$100: Versace Eros, Fossil wallet, engraved tungsten ring, Hickey Freeman cashmere scarf, Bellroy hip pack, Lacoste sneaker, Merino.tech half-zip
+- Splurge $100+: Orient Bambino, Casio G-Shock, Ray-Ban Meta glasses, Miabella Cuban chain, Aran Crafts half-zip, Cole Haan loafer
 - Date night outfit pieces: jeans, sweater, button-down, trucker jacket, Chelsea boots
 
 ## Under $25
@@ -74,10 +74,6 @@ Two rechargeable hand warmers with big 6400mAh batteries. Toss them in his pocke
 
 [Shop on Amazon.ca](https://www.amazon.ca/dp/B0FSKK9G5F?tag=thatfootballg-ca-20)
 
-## $25–$60
-
-A little more room means a gift that feels picked on purpose.
-
 ### Nautica Voyage Eau de Toilette
 
 ![Nautica Voyage eau de toilette bottle, a fresh everyday cologne gift for him](nautica.jpg "Image created with AI.") {small}
@@ -85,6 +81,10 @@ A little more room means a gift that feels picked on purpose.
 A fresh, light everyday cologne that has been a best-seller for years, with over 140,000 reviews on Amazon when we last checked. It works for the office and the weekend, so it's an easy way to hand him a signature scent. **Best for:** the guy who wants a signature scent.
 
 [Shop on Amazon.ca](https://www.amazon.ca/dp/B000P22TIY?tag=thatfootballg-ca-20)
+
+## $25–$60
+
+A little more room means a gift that feels picked on purpose.
 
 ### Timex Men's Easy Reader 38mm Watch (blue dial, black leather strap)
 
@@ -134,6 +134,14 @@ An all-in-one wash for hair and body. One bottle, no routine needed. **Best for:
 
 [Shop on Amazon.ca](https://www.amazon.ca/dp/B00VWK6YBQ?tag=thatfootballg-ca-20)
 
+### OZERO Leather Touchscreen Gloves
+
+![Leather touchscreen gloves, a Valentine's Day gift for him](gloves.jpg "Image created with AI.") {small}
+
+Leather gloves with touchscreen-friendly fingertips, so he can use his phone without taking them off. **Best for:** the guy who needs gloves that work with his phone.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B07JBY9G5M?tag=thatfootballg-ca-20)
+
 ## $60–$100
 
 JESSE LINE: add your own line about the mid-range gift here.
@@ -169,6 +177,30 @@ A tungsten carbide ring with gold-tone and silver edges that can be engraved wit
 A Hickey Freeman scarf in 100% Italian cashmere, ultra-soft and timeless in black. A small gift that feels genuinely luxurious. **Best for:** the guy who has everything.
 
 [Shop on Amazon.ca](https://www.amazon.ca/dp/B0758KFFPM?tag=thatfootballg-ca-20)
+
+### Bellroy Venture Hip Pack
+
+![Slim water-resistant Bellroy Venture hip pack, a Valentine's Day gift for him](bellroy.jpg "Image created with AI.") {small}
+
+A slim, water-resistant sling for phone, wallet and keys, with clean design and quality materials. Ideal for travel days and game days. **Best for:** the minimalist traveller.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B0D3FWG2V7?tag=thatfootballg-ca-20)
+
+### Lacoste Court Base Sneaker
+
+![White leather Lacoste Court Base sneaker, a Valentine's Day gift for him](lacoste.jpg "Image created with AI.") {small}
+
+A minimal white leather sneaker with a small crocodile logo. A designer-label gift that goes with everything. **Best for:** the clean-sneaker guy.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B0DQ2JVBCT?tag=thatfootballg-ca-20)
+
+### Merino.tech Merino Half-Zip
+
+![Merino wool half-zip sweater, a Valentine's Day gift for him](merino-half-zip.jpg "Image created with AI.") {small}
+
+A half-zip in 100% merino wool that's warm and breathable, so it works as a base layer or on its own. An easy gift for travel and cold commutes. **Best for:** the layering guy.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B0BDMZZB95?tag=thatfootballg-ca-20)
 
 ## Splurge $100+
 
@@ -213,6 +245,14 @@ A Miabella 7mm Cuban link chain in Italian-made 925 sterling silver, the step up
 A cable-knit half-zip with a Celtic knot band, rich in texture and heritage. It's the splurge sweater on our list. **Best for:** the sweater guy.
 
 [Shop on Amazon.ca](https://www.amazon.ca/dp/B07DWB6X8H?tag=thatfootballg-ca-20)
+
+### Cole Haan Hawthorne Penny Loafer
+
+![Cole Haan Hawthorne penny loafers in British tan, a Valentine's Day gift for him](loafer.jpg "Image created with AI.") {small}
+
+Penny loafers in British tan that work with chinos on weekends and suits for weddings. A classic shoe that never goes out of style. **Best for:** the old-money guy.
+
+[Shop on Amazon.ca](https://www.amazon.ca/dp/B08DFJKYJS?tag=thatfootballg-ca-20)
 
 ## Date Night Outfit Pieces
 
@@ -272,7 +312,7 @@ As an Amazon Associate and SHEIN affiliate, ThatFootball12 earns from qualifying
 
 ### What are good Valentine's Day gifts for him?
 
-Pick by budget. Under $25, a solid cologne set, an RFID wallet, slippers or a valet tray. In the middle, a Carhartt beanie, Nautica Voyage cologne, a Timex watch or a Tiege Hanley skin care set. For a splurge, an Orient Bambino or a G-Shock.
+Pick by budget. Under $25, a solid cologne set, an RFID wallet, slippers, a valet tray or Nautica Voyage cologne. In the middle, a Carhartt beanie, a Timex watch or a Tiege Hanley skin care set. For a splurge, an Orient Bambino or a G-Shock.
 
 ### What should a guy wear on Valentine's Day?
 
@@ -280,7 +320,7 @@ Dark slim jeans, a knit or quarter-zip over a collared shirt, a trucker jacket a
 
 ### What is a good Valentine's gift for a boyfriend or husband under $25?
 
-A solid cologne set, an RFID leather wallet, sherpa-lined slippers, a leather valet tray or rechargeable hand warmers. All five are practical, and none of them needs a size.
+A solid cologne set, an RFID leather wallet, sherpa-lined slippers, a leather valet tray, rechargeable hand warmers or Nautica Voyage cologne. All six are practical, and none of them needs a size.
 
 ### When should I order Valentine's Day gifts?
 

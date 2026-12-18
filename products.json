@@ -37524,7 +37524,8 @@
     "asin": "B077TDS2G6",
     "thumbnail": "gift-guide/img/N78_levi-s-trucker-jacket-424.jpg",
     "thumbnail_webp": "gift-guide/img/N78_levi-s-trucker-jacket-424.webp",
-    "ai_image": true
+    "ai_image": true,
+    "amazon_store": "ca-only"
   },
   {
     "id": "gift-guides/holiday-2026/blundstone-1308-dress-chelsea",
@@ -37560,7 +37561,7 @@
     "currency": null,
     "currency_source": null,
     "retailer": "Amazon",
-    "outbound_url": "https://www.amazon.ca/dp/B01N5RFHLF?tag=thatfootballg-ca-20",
+    "outbound_url": "https://www.amazon.com/dp/B01N5RFHLF?tag=thatfootbal01-20",
     "image": "gift-guide/img/A42_orient-bambino-500.jpg",
     "image_pending": false,
     "detail_page_url": "gift-guide/index.html",
@@ -37573,6 +37574,7 @@
     "asin": "B01N5RFHLF",
     "thumbnail": "gift-guide/img/A42_orient-bambino-424.jpg",
     "thumbnail_webp": "gift-guide/img/A42_orient-bambino-424.webp",
-    "ai_image": true
+    "ai_image": true,
+    "amazon_store": "com"
   }
 ]
