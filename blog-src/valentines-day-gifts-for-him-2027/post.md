@@ -80,7 +80,7 @@ A classic fold-up cuff beanie in a thick, stretchy rib knit with the sewn-on Car
 
 ## $60–$100
 
-JESSE LINE: add your own line about the mid-range gift here.
+This is the sweet spot: a step up from the stocking-stuffer stuff, without needing to dip into the savings. Think gifts that look like you put real thought in.
 
 ### Versace Eros Eau de Toilette, 50 ml
 
@@ -132,7 +132,7 @@ See the [full Valentine's gift guide](/valentines-guide/) for more picks.
 
 Not sure what to wear on Valentine's Day? Keep it simple: dark jeans, a knit, a collared shirt, a jacket and boots that can handle a snowy sidewalk. These are the five pieces we route to the Date Night Outfit Pieces section of the Valentine's board, and they work as gifts for him or as what you put on yourself. For full looks, see our [date night outfits](/outfits/date-night/).
 
-JESSE LINE: add your own line about what you'd wear on the night here.
+Getting him a gift is half of it. The other half is making sure the guy shows up looking like he's got it together. Here's a date night fit built from pieces he can wear all winter.
 
 ### Urban Star Slim Stretch Jeans
 
