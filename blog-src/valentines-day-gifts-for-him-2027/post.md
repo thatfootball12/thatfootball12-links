@@ -22,15 +22,15 @@ This is the short list: ten gifts sorted by budget, plus five date night outfit 
 
 **At a glance:**
 
-- Under $25: Nautica Voyage cologne, RockDove sherpa slippers
-- $25–$60: Timex Easy Reader, Tiege Hanley skin care set, Carhartt A18 beanie
+- Under $25: Nautica Voyage cologne
+- $25–$60: Timex Easy Reader, Tiege Hanley skin care set, Carhartt A18 beanie, RockDove sherpa slippers
 - $60–$100: Versace Eros, engraved tungsten ring
 - Splurge $100+: Orient Bambino, Casio G-Shock, Ray-Ban Meta glasses
 - Date night outfit pieces: jeans, sweater, button-down, trucker jacket, Chelsea boots
 
 ## Under $25
 
-You don't need a big budget to be thoughtful. Two easy picks that are hard to get wrong.
+You don't need a big budget to be thoughtful. One easy pick that's hard to get wrong.
 
 ### Nautica Voyage Eau de Toilette
 
@@ -39,14 +39,6 @@ You don't need a big budget to be thoughtful. Two easy picks that are hard to ge
 A fresh, light everyday cologne that has been a best-seller for years, with over 140,000 reviews on Amazon when we last checked. It works for the office and the weekend, so it's an easy way to hand him a signature scent. **Best for:** the guy who wants a signature scent.
 
 [Shop on Amazon.ca](https://www.amazon.ca/dp/B000P22TIY?tag=thatfootballg-ca-20)
-
-### RockDove Men's Sherpa Lined Memory Foam Clog Slipper
-
-![Sherpa-lined clog slippers in grey felt, a cozy Valentine's Day gift for him](slippers.jpg "Image created with AI.") {small}
-
-Open-back clog slippers with a felt upper, warm sherpa lining and a memory foam insole. They slip on and off, which is the whole point of a night in. **Best for:** the guy who wants easy slip-on slippers.
-
-[Shop on Amazon.com](https://www.amazon.com/dp/B07VG887Z7?tag=thatfootbal01-20)
 
 ## $25–$60
 
@@ -75,6 +67,14 @@ A four-piece routine with a wash, scrub, moisturizer and more, in a 30-day suppl
 A classic fold-up cuff beanie in a thick, stretchy rib knit with the sewn-on Carhartt patch. One size fits most, and the cuff adjusts for warmth, so no sizing guesswork. **Best for:** the guy who wants a classic beanie.
 
 [Shop on Amazon.com](https://www.amazon.com/dp/B07QNS3HZJ?tag=thatfootbal01-20)
+
+### RockDove Men's Sherpa Lined Memory Foam Clog Slipper
+
+![Sherpa-lined clog slippers in grey felt, a cozy Valentine's Day gift for him](slippers.jpg "Image created with AI.") {small}
+
+Open-back clog slippers with a felt upper, warm sherpa lining and a memory foam insole. They slip on and off, which is the whole point of a night in. **Best for:** the guy who wants easy slip-on slippers.
+
+[Shop on Amazon.com](https://www.amazon.com/dp/B07VG887Z7?tag=thatfootbal01-20)
 
 ## $60–$100
 
@@ -186,7 +186,7 @@ As an Amazon Associate and SHEIN affiliate, ThatFootball12 earns from qualifying
 
 ### What are good Valentine's Day gifts for him?
 
-Pick by budget. Under $25, Nautica Voyage cologne or sherpa-lined slippers. In the middle, a Timex watch, a Tiege Hanley skin care set or a Carhartt beanie. Around $60 to $100, Versace Eros or an engraved tungsten ring. For a splurge, an Orient Bambino, a G-Shock or Ray-Ban Meta glasses.
+Pick by budget. Under $25, Nautica Voyage cologne. In the middle, a Timex watch, a Tiege Hanley skin care set, a Carhartt beanie or sherpa-lined slippers. Around $60 to $100, Versace Eros or an engraved tungsten ring. For a splurge, an Orient Bambino, a G-Shock or Ray-Ban Meta glasses.
 
 ### What should a guy wear on Valentine's Day?
 
@@ -194,7 +194,7 @@ Dark slim jeans, a knit or quarter-zip over a collared shirt, a trucker jacket a
 
 ### What is a good Valentine's gift for a boyfriend or husband under $25?
 
-Nautica Voyage cologne is a fresh, easy everyday scent, and sherpa-lined slippers suit a night in. For more ideas, see the [full Valentine's gift guide](/valentines-guide/).
+Nautica Voyage cologne is a fresh, easy everyday scent that works for the office and the weekend. For more ideas, see the [full Valentine's gift guide](/valentines-guide/).
 
 ### When should I order Valentine's Day gifts?
 
