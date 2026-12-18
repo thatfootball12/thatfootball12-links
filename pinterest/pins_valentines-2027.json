@@ -2,7 +2,7 @@
  "batch": "valentines-2027",
  "start_date": "2026-12-21",
  "hashtags_first": true,
- "note": "DRAFT. Valentine's Gifts for Him 2027: V01-V13 plus ten reused Christmas-guide items (N197 N183 N196 N193 N66 N190 N199 N78 A33 A42). No prices anywhere. Pins link to valentines-guide/#<id>, media valentines-2027/pins/<id>_val.jpg. type 'valentine' is not built into make_pinterest_csv.py yet: it needs a branch that sets link/media/AI line from the tile (V13 and any ai_image:false item: real photo, no AI line; Fanatics-only disclosure). Section is by price tier, except the five date night outfit pieces (V04 V06 V11 N78 A33), which go to 'Date Night Outfit Pieces' (Jesse confirmed Dec 16). Start date 2026-12-21 confirmed. V09 G-Shock stays as is.",
+ "note": "DRAFT. Valentine's Gifts for Him 2027: V01-V13 plus ten reused Christmas-guide items (N197 N183 N196 N193 N66 N190 N199 N78 A33 A42). No prices anywhere. Pins link to valentines-guide/#<id>, media valentines-2027/pins/<id>_val.jpg. type 'valentine' is not built into make_pinterest_csv.py yet: it needs a branch that sets link/media/AI line from the tile (V13 and any ai_image:false item: real photo, no AI line; Fanatics-only disclosure). Section is by price tier, except the five date night outfit pieces (V04 V06 V11 N78 A33), which go to 'Date Night Outfit Pieces' (Jesse confirmed Dec 16). Start date 2026-12-21 confirmed. V09 G-Shock stays as is. The nine products pinned Dec 19-20 (N66 N196 N193 N190 N199 V10 A42 V09 V08) moved to pins_valentines-dec-19.json.",
  "pins": [
   {
    "type": "valentine",
@@ -146,66 +146,6 @@
   },
   {
    "type": "valentine",
-   "id": "V08",
-   "title": "Not Just Wayfarers: Ray-Ban Meta Smart Glasses for the Tech Guy 🕶️",
-   "description": "These are smart glasses, not plain Wayfarers: a built-in camera and open-ear audio in a classic Wayfarer frame, in matte black with grey lenses. A splurge-worthy Valentine's gift for the tech-loving guy. Read the listing for features and fit before you buy.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#TechGifts",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Ray-Ban Meta smart glasses in matte black, a tech gift for men",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "Splurge $100+",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
-   "id": "V09",
-   "title": "Tough Enough for Him: The G-Shock GA-2100 ⌚",
-   "description": "The G-Shock GA-2100 is the slim octagonal one with an analog-digital face, easy to wear with a hoodie or a button-down. Built for daily wear, so it's a gift that gets used. A splurge-worthy Valentine's pick. Check the seller and listing details before you order.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#MensWatches",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Casio G-Shock GA-2100 watch, a Valentine's Day gift for men",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "Splurge $100+",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
-   "id": "V10",
-   "title": "A Scent Worth Splurging On: Versace Eros for Date Night ✨",
-   "description": "Versace Eros eau de toilette in the 50 ml bottle is the kind of date night scent he'll reach for on purpose. Fragrance is often non-returnable, so double-check it's the one he'd want before you order. A confident Valentine's Day gift for him.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#MensFragrance",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Bottle of Versace Eros eau de toilette, a Valentine's gift idea for men",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "$60–$100",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
    "id": "V11",
    "title": "Big and Tall Button-Down for Date Night: XXL to 6XL, Finally 🖤",
    "description": "A black button-down made for big and tall sizes, XXL and up, so date night outfits don't start with a fit compromise. Check the fabric and size chart on the listing before you order. Dress it up with dark jeans for Valentine's Day.",
@@ -306,106 +246,6 @@
   },
   {
    "type": "valentine",
-   "id": "N196",
-   "title": "A Cozy Night In: Sherpa-Lined Slippers He'll Live In 🧦",
-   "description": "Open-back clog slippers with a warm sherpa lining and a memory foam insole, easy on and off. For the homebody who'd happily skip the restaurant for a quiet night in. A comfy Valentine's gift he'll use all winter.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#CozyNightIn",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Sherpa-lined clog slippers for men, a cozy Valentine's Day gift",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "Under $25",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
-   "id": "N193",
-   "title": "Keep Him Warm: The Classic Carhartt Watch Cap 🧢",
-   "description": "The classic fold-up Carhartt beanie with the sewn-on patch, in a thick, stretchy knit with an adjustable cuff. Goes with every winter jacket he owns. A simple, useful Valentine's gift for the guy who lives in a toque.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#WinterStyle",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Carhartt knit watch cap beanie, a winter Valentine's Day gift for men",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "Under $25",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
-   "id": "N66",
-   "title": "A Date Night Scent: Nautica Voyage 🌊",
-   "description": "Nautica Voyage is a fresh, light everyday cologne that works for the office and for date night. A safe, easy way to give him a signature scent. A thoughtful Valentine's Day gift that doesn't take a lot of guessing.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#MensFragrance",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Bottle of Nautica Voyage eau de toilette, a Valentine's gift for men",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "$25–$60",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
-   "id": "N190",
-   "title": "Time Well Spent: A Timex Easy Reader Watch ⌚",
-   "description": "A classic blue-dial Timex Easy Reader in a 38mm silver-tone case with a black leather strap. Clean enough for date night, easy enough for every day. A simple Valentine's Day gift for the guy who likes a traditional watch.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#MensWatches",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Timex Easy Reader 38mm watch with blue dial and black leather strap",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "$25–$60",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
-   "id": "N199",
-   "title": "A Little Self-Care: Tiege Hanley Skin Care Set for Him 🧼",
-   "description": "A four-piece skin care routine for the guy who's never had one: wash, scrub, moisturizer and more, in a 30-day set. A thoughtful Valentine's gift that comes ready to give. Check the listing for what's in the box.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#MensSkincare",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Tiege Hanley men's skin care set, a Valentine's Day gift idea",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "$25–$60",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
    "id": "N78",
    "title": "Date Night Denim: The Levi's Trucker Jacket 💙",
    "description": "The Levi's trucker jacket, the original denim jacket in a stretch wash. Layer it over a hoodie or a tee, or dress it up with a dark shirt for dinner. A piece he'll keep for years. A date night outfit staple and a Valentine's gift.",
@@ -438,26 +278,6 @@
    "alt_text": "Blundstone 1308 dress Chelsea boots, a date night outfit piece for men",
    "board": "Valentine's Gifts for Him 2027",
    "section": "Date Night Outfit Pieces",
-   "keywords": [
-    "valentines day gifts for men",
-    "valentines gifts for boyfriend",
-    "valentines gifts for husband"
-   ]
-  },
-  {
-   "type": "valentine",
-   "id": "A42",
-   "title": "A Watch to Remember: The Orient Bambino Automatic ⌚",
-   "description": "The Orient Bambino V4 is a classic automatic dress watch with a grey sunburst dial, rose-gold accents and a tan suede strap. A first real watch for the guy who'd appreciate one. A Valentine's gift that lasts.",
-   "hashtags": [
-    "#ValentinesDay",
-    "#MensWatches",
-    "#GiftsForHim",
-    "#ShopThisLook"
-   ],
-   "alt_text": "Orient Bambino V4 automatic dress watch with grey sunburst dial",
-   "board": "Valentine's Gifts for Him 2027",
-   "section": "Splurge $100+",
    "keywords": [
     "valentines day gifts for men",
     "valentines gifts for boyfriend",
