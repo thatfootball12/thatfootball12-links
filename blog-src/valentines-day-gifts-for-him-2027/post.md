@@ -5,8 +5,8 @@ date: 2026-12-18
 updated: 2026-12-18
 category: Gift guides
 search_phrase: valentine's day gifts for him
-hero: hero.jpg
-hero_alt: Scratch-off date night cards on a table, a Valentine's Day gift idea for him (AI-generated illustration)
+hero: nautica.jpg
+hero_alt: Nautica Voyage eau de toilette bottle on a dark wooden shelf in front of a lit fireplace and a grey knit blanket (AI-generated illustration)
 draft: true
 related:
   - /valentines-guide/
@@ -14,7 +14,7 @@ related:
   - /outfits/date-night/
 ---
 
-*Updated December 2026*
+*Updated December 2026. Hero image created with AI.*
 
 Valentine's Day is February 14, which means every guy is about to get a gift he didn't ask for or, worse, nothing at all. Skip both. These Valentine's Day gifts for him are sorted by budget, so you can jump to your number and be done before the second intermission.
 
