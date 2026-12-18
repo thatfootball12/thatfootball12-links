@@ -7,7 +7,7 @@ category: Gift guides
 search_phrase: valentine's day gifts for him
 hero: nautica.jpg
 hero_alt: Nautica Voyage eau de toilette bottle on a dark wooden shelf in front of a lit fireplace and a grey knit blanket (AI-generated illustration)
-draft: true
+draft: false
 related:
   - /valentines-guide/
   - /gift-guide/
